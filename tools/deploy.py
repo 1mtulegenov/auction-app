@@ -1,5 +1,5 @@
 import json,hashlib,glob,sys,datetime,os
-os.chdir('/home/user/auction-app')
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 q,r=sys.argv[1],sys.argv[2]
 idx=json.load(open('data/index.json'))
 for k,v in [a.split('=') for a in sys.argv[3:]]:
