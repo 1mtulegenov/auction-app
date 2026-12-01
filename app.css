@@ -675,3 +675,5 @@ main{overflow-x:clip}
 .mc-rows>:first-child{border-top:0}.mc-rows span{color:var(--muted);min-width:0}.mc-rows b{white-space:nowrap;text-align:right}
 .mc-c{width:100%;background:none;border-left:0;border-right:0;border-bottom:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .mc-c span{color:inherit}.mc-c small{display:block;color:var(--muted);font-size:12px;font-weight:400}
+
+.sheet-h h2 .h-vin{display:block;font-weight:500;color:var(--muted,#888);margin-top:2px;cursor:pointer;word-break:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

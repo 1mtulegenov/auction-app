@@ -1405,7 +1405,7 @@ function detail(k) {
     + '</div></div>';
   const pos = S.tab === 'lots' ? LOTS_CUR.indexOf(x) : -1;
   const nav = pos < 0 ? '' : '<span class="d-nav"><button data-act="lot-prev" aria-label="' + T('Предыдущий лот') + '"' + (pos ? '' : ' disabled') + '>‹</button><span>' + (pos + 1) + '/' + LOTS_CUR.length + '</span><button data-act="lot-next" aria-label="' + T('Следующий лот') + '"' + (pos < LOTS_CUR.length - 1 ? '' : ' disabled') + '>›</button></span>';
-  openSheet(T('Лот ') + E(x.run), html, true, nav);
+  openSheet(T('Лот ') + E(x.run) + (x.vin ? '<small class="h-vin vin" data-act="copy" data-v="' + E(x.vin) + '" title="' + T('Скопировать VIN') + '">' + E(x.vin) + '</small>' : ''), html, true, nav);
   calc(x); obdThumbs(x); inspLoad(x); priceRange(x);
 }
 /* ---------- ошибки OBD: скриншот ThinkDiag у машины, коды распознаются в приложении, пояснения из справочника obd.js ---------- */
