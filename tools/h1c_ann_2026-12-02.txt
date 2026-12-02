@@ -1,0 +1,339 @@
+D-0001||
+D-0002||
+D-0007||
+D-0003||
+D-0008||
+D-0005||
+D-0004||
+D-0006||
+D-0011||
+D-0015||
+D-0016||
+D-0010||
+D-0014||
+D-0012||
+D-0013||
+D-0009||
+D-0017||
+D-0027|Structural Damage|
+D-0021||
+D-0023||
+D-0026|Rebuilt Tite; (A)Insurance Loss; Ins Total Loss|
+D-0025||
+D-0022|Rebuilt Title|
+D-0024|Rebuilt Title; Ins Loss|
+D-0036||
+D-0035|Canadian Vehicle|
+D-0033|(A)Insurance Title; Ins Total Loss|Automotive Remarketing Inc.
+D-0030||
+D-0031||Automotive Remarketing Inc.
+D-0028||
+D-0032|Z2; Shop Wont Start|Automotive Remarketing Inc.
+D-0029|(A)Structural Damage|
+D-0049||
+D-0047||
+D-0038||
+D-0050||
+D-0041||
+D-0048||
+D-0037||
+D-0046||
+D-0053||
+D-0054||
+D-0051|As Is|
+D-0057||
+D-0058||
+D-0052||
+D-0056||
+D-0055|(A)Rebuilt|
+D-0061||
+D-0100|Ins Total Loss; Hail Damage|
+D-0068|(A)Structural Damage|
+D-0066||
+D-0059||
+D-0092||
+D-0067|(A)Structural Damage|
+D-0091||
+D-0101|No Guarantee On Miles/Year|
+D-0112||
+D-0121|Structural Damage|
+D-0111||
+D-0114||
+D-0115||
+D-0108||
+D-0113||
+D-0127||
+D-0122||
+D-0125||
+D-0124||
+D-0123||
+D-0141||
+D-0142||
+D-0126||
+D-0161|Ins Loss|
+D-0163||
+D-0166||
+D-0164||
+D-0149||
+D-0144|(A)Structural Damage|
+D-0162||
+D-0143||
+D-0177||
+D-0176|(A)Not Actual Miles; Rebuilt Title; (A)Bonded|
+D-0179||
+D-0178||
+D-0172||
+D-0181||
+D-0180||
+D-0171||
+D-0182||
+D-0201||
+D-0185||
+D-0183||
+D-0202|(A)Not Actual Miles; Rebuilt Title; Ins Loss|
+D-0200||
+D-0184||
+D-0203||
+D-0211||
+D-0206||
+D-0205||
+D-0208|(A)Insurance Title|
+D-0210||
+D-0204||
+D-0207||
+D-0209||
+D-0215|(A)Structural Damage|
+D-0401||
+D-0212|(A)Structural Damage|
+E-0002||
+E-0001||
+D-0213|(A)Insurance Title|
+D-0214||
+E-0003||
+E-0007||
+E-0011||
+E-0012||
+E-0009||
+E-0006|(A)Insurance Title; Ins Total Loss|
+E-0008|(A)Structural Damage|
+E-0013||
+E-0010||
+E-0014||
+E-0028||
+E-0017||
+E-0026||
+E-0016||
+E-0018||
+E-0027||
+E-0029||
+E-0036||
+E-0031||
+E-0035||
+E-0034||
+E-0030||
+E-0032|Canadian Import|
+E-0050||
+E-0033||
+E-0053||
+E-0051||
+E-0056||
+E-0054||
+E-0052|Bust Head Light|
+E-0058||
+E-0057||
+E-0055|Structural Damage No Arb|
+E-0062||
+E-0061||
+E-0063||
+E-0065||
+E-0064||
+E-0068||
+E-0066||
+E-0067||
+E-0078||
+E-0074||
+E-0080||
+E-0077||
+E-0079||
+E-0075||
+E-0071||
+E-0076||
+E-0082||
+E-0083||
+E-0081||
+E-0087||
+E-0086|Total Loss; Theft|
+E-0084||
+E-0085||
+E-0088||
+E-0090||
+E-0089||
+E-0096||
+E-0091||
+E-0093||
+E-0092||
+E-0094||
+E-0095||
+E-0106|Rebuilt Title; (A)Frame Damage; Ins Loss|
+E-0101||
+E-0104||
+E-0102||
+E-0103||
+E-0108||
+E-0105||
+E-0107||
+E-0113||
+E-0116||
+E-0112|Not Actual Miles|
+E-0109||
+E-0110||
+E-0115||
+E-0111||
+E-0114||
+E-0122||
+E-0117||
+E-0123||
+E-0121||
+E-0118||
+E-0119||
+E-0124||
+E-0125||
+E-0129||
+E-0130|No Arb|
+E-0126||
+E-0133||
+E-0131||
+E-0132||
+E-0128|(A)Hail Damage|
+E-0127||
+E-0139||
+E-0140|Theft|
+E-0134||
+E-0137||
+E-0138||
+E-0135||
+E-0136||
+E-0141||
+E-0147||
+E-0142||
+E-0155||
+E-0145||
+E-0143||
+E-0146||
+E-0149||
+E-0148||
+E-0158||
+E-0180||
+E-0179||
+E-0181||
+E-0157|(A)Structural Damage|
+E-0156||
+E-0169|No Arb|
+E-0190||
+E-0203||
+F-0002||
+E-0204|Verify Miles On Truck|
+F-0005||
+F-0001|Not Actual Miles; Theft|
+F-0003||
+E-0191||
+E-0202||
+F-0011|Not Actual Miles|
+F-0008|Key|
+F-0007||
+F-0015||
+F-0010|Theft|
+F-0012||
+F-0006||
+F-0014||
+F-0023||
+F-0029||
+F-0016||
+F-0020||
+F-0021||
+F-0022||
+F-0030||
+F-0019||
+F-0034||
+F-0033||
+F-0031||
+F-0037||
+F-0032||
+F-0038|Theft|
+F-0036||
+F-0035||
+F-0047|(A)Frame Damage|
+F-0040||
+F-0042||
+F-0039||
+F-0041|Alt Susp|
+F-0048||
+F-0050||
+F-0049|Green Light|
+F-0059||
+F-0060||
+F-0061||
+F-0064||
+F-0052||
+F-0057||
+F-0051||
+F-0058||
+F-0079||
+F-0080||
+F-0081||
+F-0084||
+F-0083||
+F-0078||
+F-0075||
+F-0082||
+F-0093||
+F-0087|(A)Structural Damage|
+F-0089||
+F-0091||
+F-0088||
+F-0090||
+F-0092||
+F-0085||
+F-0094||
+F-0095||
+F-0101|Not Actual Miles|
+F-0100||
+F-0098||
+F-0096||
+F-0097||
+F-0099||
+F-0125||
+F-0102||
+F-0121||
+F-0104||
+F-0105||
+F-0126||
+F-0103||
+F-0113||
+F-0129|Drive Per Seller|
+F-0128|(A)Structural Damage|
+F-0127||
+F-0130||
+F-0134||
+F-0132||
+F-0131||
+F-0133||
+F-0204||
+F-0206||
+F-0135||
+F-0203|(A)Not Actual Miles|
+F-0208|As Is|
+F-0209|As Is|
+F-0207||
+F-0205|(A)Not Actual Miles|
+F-0210||
+F-0211||
+F-0213|(A)Not Actual Miles; Ins Loss|
+F-0215|Rebuilt, As Is; (A)Total Loss|
+F-0216||
+F-0214||
+F-0217|As Is|
+F-0212|(A)Lemon Vehicle; As Is|
+F-0220|(A)Not Actual Miles|
+F-0219|(A)Total Loss; (A)Insurance Title; Ins Loss|
+F-0218|As Is; (A)Flood Damage; Rebuilt Title; Ins Loss|
