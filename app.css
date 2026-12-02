@@ -677,3 +677,4 @@ main{overflow-x:clip}
 .mc-c span{color:inherit}.mc-c small{display:block;color:var(--muted);font-size:12px;font-weight:400}
 
 .sheet-h h2 .h-vin{display:block;font-weight:500;color:var(--muted,#888);margin-top:2px;cursor:pointer;word-break:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc{font-size:13px}.pc.same{color:var(--good)}.pc.diff{color:var(--warn);font-weight:600}

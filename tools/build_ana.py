@@ -102,7 +102,7 @@ def past(vin):
         if not l or not dated[d].get('results'): continue
         s = l.get('ss') or ('sold' if l.get('fact') else 'none')
         if s == 'none': continue
-        out.append({'d': d, 'a': AN.get(l['auc'], l['auc']), 'run': l['run'], 'p': l.get('fact') or l.get('bnf'), 's': s})
+        out.append({'d': d, 'a': AN.get(l['auc'], l['auc']), 'run': l['run'], 'p': l.get('fact') or l.get('bnf'), 's': s, **({'cn': l['cons']} if l.get('cons') else {})})
     return out
 
 ANN = ann_load('tools/ana_ann_%s.txt' % date)

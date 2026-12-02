@@ -385,11 +385,19 @@ function pastHead(x) {
   if (no) parts.push(T('не продана') + ' ' + no + '×');
   return T('Уже была на торгах') + ' ' + P.length + '×' + (parts.length ? ' · ' + parts.join(', ') : '');
 }
-function pastLine(p) { return fmtDate(p.d) + ' · ' + E(p.a) + (p.run ? ', ' + T('лот') + ' ' + E(p.run) : '') + ' — ' + pastRes(p) + (p.q ? ' · ' + T('вероятно та же машина') : ''); }
+function pastCons(p, x) {
+  const n = s => String(s || '').trim().toLowerCase();
+  if (!x) return '';
+  if (p.cn && x.cons) return n(p.cn) === n(x.cons) ? '<br><span class="pc same">' + T('Тот же продавец: ') + E(x.cons) + '</span>' : '<br><span class="pc diff">' + T('Другой продавец: был ') + E(p.cn) + T(', сейчас ') + E(x.cons) + '</span>';
+  if (p.cn) return '<br><span class="pc">' + T('Продавец тогда: ') + E(p.cn) + T(', сейчас не указан') + '</span>';
+  if (x.cons) return '<br><span class="pc">' + T('Продавец сейчас: ') + E(x.cons) + T(', тогда не указан') + '</span>';
+  return '<br><span class="pc muted">' + T('Продавца аукцион не показывает') + '</span>';
+}
+function pastLine(p, x) { return fmtDate(p.d) + ' · ' + E(p.a) + (p.run ? ', ' + T('лот') + ' ' + E(p.run) : '') + ' — ' + pastRes(p) + (p.q ? ' · ' + T('вероятно та же машина') : '') + pastCons(p, x); }
 function seenLv(x) { const n = x.past ? x.past.length : 0; return n >= 3 ? 'sv3' : n === 2 ? 'sv2' : 'sv1'; }
 function pastCard(x) {
   if (!x.past || !x.past.length) return '';
-  return '<div class="seen-pv"><b>' + pastHead(x) + '</b>' + x.past.slice(-3).map(p => '<span>' + pastLine(p) + '</span>').join('') + '</div>';
+  return '<div class="seen-pv"><b>' + pastHead(x) + '</b>' + x.past.slice(-3).map(p => '<span>' + pastLine(p, x) + '</span>').join('') + '</div>';
 }
 function hotLine(x) {
   if (x.hist) return '';
@@ -1372,7 +1380,7 @@ function detail(k) {
   if (x.cr) info += '<p class="p acc">' + E(x.cr) + '</p>';
   if (hasAnn(x)) info += '<p class="p">' + T('Пометка аукциона: ') + hl(x) + '</p>';
   if (x.whyn) info += '<p class="p">' + T('Почему не в подборке: ') + (HOT_R.test(x.whyn) ? '<span class="hot-r">' + E(x.whyn) + '</span>' : HOT_Y.test(x.whyn) ? '<span class="hot-y">' + E(x.whyn) + '</span>' : E(x.whyn)) + '</p>';
-  if (x.past && x.past.length) { const lp = x.past.filter(p => p.p).slice(-1)[0]; info += '<div class="p seen ' + seenLv(x) + '"><b>' + pastHead(x) + '</b><ul>' + x.past.map(p => '<li>' + pastLine(p) + '</li>').join('') + '</ul>' + (lp && x.w && lp.p < .7 * x.w ? '<span class="wrn-t">' + T(' Последний итог намного ниже MMR: возможен скрытый дефект.') + '</span>' : '') + '</div>'; }
+  if (x.past && x.past.length) { const lp = x.past.filter(p => p.p).slice(-1)[0]; info += '<div class="p seen ' + seenLv(x) + '"><b>' + pastHead(x) + '</b><ul>' + x.past.map(p => '<li>' + pastLine(p, x) + '</li>').join('') + '</ul>' + (lp && x.w && lp.p < .7 * x.w ? '<span class="wrn-t">' + T(' Последний итог намного ниже MMR: возможен скрытый дефект.') + '</span>' : '') + '</div>'; }
   else if (x.prior) info += '<p class="p wrn">' + T('Уже была на торгах ') + fmtDate(x.prior.date) + T(' за ') + M(x.prior.price) + '.' + (x.w && x.prior.price < .7 * x.w ? T(' Это намного ниже MMR: возможен скрытый дефект.') : '') + '</p>';
   if (x.seen) info += '<p class="p wrn">' + T('Была в каталоге ') + E(x.seen) + T(': выставляется повторно.') + '</p>';
   if (x.hx) info += '<p class="p ' + (x.hxbad ? 'wrn' : '') + '"><b>' + T('История (AutoCheck):') + '</b> ' + E(x.hx) + '</p>';
