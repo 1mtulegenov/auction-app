@@ -388,7 +388,7 @@ function pastHead(x) {
 function pastCons(p, x) {
   const n = s => String(s || '').trim().toLowerCase();
   if (!x) return '';
-  if (p.cn && x.cons) return n(p.cn) === n(x.cons) ? '<br><span class="pc same">' + T('Тот же продавец: ') + E(x.cons) + '</span>' : '<br><span class="pc diff">' + T('Другой продавец: был ') + E(p.cn) + T(', сейчас ') + E(x.cons) + '</span>';
+  if (p.cn && x.cons) return (n(p.cn).startsWith(n(x.cons)) || n(x.cons).startsWith(n(p.cn))) ? '<br><span class="pc same">' + T('Тот же продавец: ') + E(x.cons) + '</span>' : '<br><span class="pc diff">' + T('Другой продавец: был ') + E(p.cn) + T(', сейчас ') + E(x.cons) + '</span>';
   if (p.cn) return '<br><span class="pc">' + T('Продавец тогда: ') + E(p.cn) + T(', сейчас не указан') + '</span>';
   if (x.cons) return '<br><span class="pc">' + T('Продавец сейчас: ') + E(x.cons) + T(', тогда не указан') + '</span>';
   return '<br><span class="pc muted">' + T('Продавца аукцион не показывает') + '</span>';

@@ -64,3 +64,8 @@ const B='https://1mtulegenov.github.io/auction-app/';eval(await (await fetch(B+'
 EDGE slug aaanorthhouston (пре-сейл aaanorthhouston-all). Пре-сейл + vdp_api_details/condition_report/announcements тем же JS, что для ANA → tools/anh_raw|detail|ann_<дата>.txt.
 `python3 tools/build_anh.py <дата> && python3 tools/merge_day.py <дата> tools/anh_out_<дата>.json "CarMax Conroe и AAA North Houston, вторник …" && python3 tools/apply_pro.py <дата>`, потом ретейл.
 MMR на EDGE у ANH нет (оценка по похожим и PMR). Неходячие: Non-Runner или drivable=No в отчёте (линия D у Credit Acceptance почти вся такая).
+
+## Продавец у повторных машин (поле past)
+Сборщики сами пишут в past продавца прошлого лота (cn), если он был в каталоге. После сборки любой даты: `python3 tools/apply_cons.py <дата>`.
+Если у прошлых лотов продавца нет: во вкладке EDGE `tools/cons_fetch.js` (`__consFetch(['<дата>'])`, ждать `window._consOut`, `__consShow()`, маркеры CNS…CNE) → tools/cons_<дата>.txt → `python3 tools/apply_cons.py <дата> tools/cons_<дата>.txt`.
+В карточке: «Тот же продавец» / «Другой продавец: был …, сейчас …». H1C продавцов на EDGE не показывает, у старых дат (до 12.11) продавец есть только в пост-сейле и не всегда.

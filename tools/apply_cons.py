@@ -33,7 +33,8 @@ for l in D['lots']:
         if cn: p['cn'] = cn; b += 1
         else: p.pop('cn', None)
         if cn and l.get('cons'):
-            if cn.strip().lower() == l['cons'].strip().lower(): same += 1
+            x, y = cn.strip().lower(), l['cons'].strip().lower()
+            if x.startswith(y) or y.startswith(x): same += 1
             else: diff += 1
 dirty.add(date)
 for d in dirty: json.dump(cache[d], open('data/%s.json' % d, 'w'), ensure_ascii=False, separators=(',', ':'))
