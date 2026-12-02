@@ -104,7 +104,7 @@ def past(vin):
         l = next((x for x in dated[d]['lots'] if x['auc'] + '|' + x['run'] == k), None)
         if not l or not dated[d].get('results'): continue
         s = l.get('ss') or ('sold' if l.get('fact') else 'none')
-        if s == 'none': continue
+        if s == 'none': s = 'nosale'  # итоги дня есть, а машины в пост-сейле нет: не продана
         out.append({'d': d, 'a': AN.get(l['auc'], l['auc']), 'run': l['run'], 'p': l.get('fact') or l.get('bnf'), 's': s, **({'cn': l['cons']} if l.get('cons') else {})})
     return out
 
