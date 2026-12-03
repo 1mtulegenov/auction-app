@@ -1,0 +1,823 @@
+A-0002|Frame Damage- Both A Pillars Dented|Mike Calvert Toyota
+A-0011||
+A-0013||
+A-0010||
+A-0012||
+A-0006||Mike Calvert Toyota
+A-0008||Mike Calvert Toyota
+A-0004||Mike Calvert Toyota
+A-0016||
+A-0020||
+A-0019||
+A-0018||
+A-0017|Not Actual Miles|
+A-0014||
+A-0023|Frame Damage...C Pillar Dent|
+A-0015||
+A-0027||The Khoury Automotive Group
+A-0026||The Khoury Automotive Group
+A-0030||The Khoury Automotive Group
+A-0029||The Khoury Automotive Group
+A-0025||
+A-0024||
+A-0031||Baker Nissan
+A-0028|Theft History|The Khoury Automotive Group
+A-0032||Baker Nissan
+A-0033||Baker Nissan
+A-0035||
+A-0038||Auto Boutique
+A-0034||
+A-0037||Auto Boutique
+A-0039||
+A-0036||Auto Boutique
+A-0043|Theft History|
+A-0048||
+A-0042||
+A-0047||
+B-0001||Tomball Ford
+B-0002||Tomball Ford
+A-0041||
+A-0040||
+B-0010||Tomball Ford
+B-0005||Tomball Ford
+B-0007||Tomball Ford
+B-0004||Tomball Ford
+B-0009|Structural Damage|Tomball Ford
+B-0006||Tomball Ford
+B-0008||Tomball Ford
+B-0003||Tomball Ford
+B-0013||Tomball Ford
+B-0017||Tomball Ford
+B-0015||Tomball Ford
+B-0014||Tomball Ford
+B-0011||Tomball Ford
+B-0012||Tomball Ford
+B-0016||Tomball Ford
+B-0018||Tomball Ford
+B-0024||Tomball Ford
+B-0023||Tomball Ford
+B-0025||Tomball Ford
+B-0026||Tomball Ford
+B-0020||Tomball Ford
+B-0019||Tomball Ford
+B-0022||Tomball Ford
+B-0021|Alt Suspension... Lifted|Tomball Ford
+B-0028||Keating Hyundai
+B-0027|Not Actual Miles|Keating Hyundai
+B-0033||Clear Lake Nissan
+B-0032||Clear Lake Nissan
+B-0030||Clear Lake Nissan
+B-0034||Clear Lake Nissan
+B-0031||Clear Lake Nissan
+B-0029||Keating Hyundai
+B-0036||Clear Lake Nissan
+B-0037||
+B-0040||Yaklin Ford
+B-0038||
+B-0041|Green Light|Yaklin Ford
+B-0039||Yaklin Ford
+B-0035||Clear Lake Nissan
+B-0042||Yaklin Ford
+B-0048||Yaklin Ford
+B-0044|Green Light|Yaklin Ford
+B-0043||Yaklin Ford
+B-0046||Yaklin Ford
+B-0050||Yaklin Ford
+B-0049||Yaklin Ford
+B-0045||Yaklin Ford
+B-0047|Green Light|Yaklin Ford
+B-0051||Yaklin Ford
+B-0057||Ron Carter Ford
+B-0058||Honda of Clear Lake
+B-0053||Ron Carter Ford
+B-0052||
+B-0056||Ron Carter Ford
+B-0054||Ron Carter Ford
+B-0055||Ron Carter Ford
+B-0064||Honda of Clear Lake
+B-0066||Honda of Clear Lake
+B-0060||Honda of Clear Lake
+B-0062||Honda of Clear Lake
+B-0063||Honda of Clear Lake
+B-0059||Honda of Clear Lake
+B-0061||Honda of Clear Lake
+B-0065|Green Light|Honda of Clear Lake
+B-0073||Southwest Infiniti
+B-0068||Honda of Clear Lake
+B-0075||Southwest Infiniti
+B-0077||Southwest Infiniti
+B-0067||Honda of Clear Lake
+B-0069||Honda of Clear Lake
+B-0074||Southwest Infiniti
+B-0076||Southwest Infiniti
+B-0078||John Eagle Acura
+B-0085||
+B-0082||John Eagle Acura
+B-0086||
+B-0081||John Eagle Acura
+B-0079||John Eagle Acura
+B-0080||John Eagle Acura
+B-0084||Clear Lake Infiniti
+B-0090|Not Actual Miles|
+B-0094||Superior Subaru of Houston
+B-0093||Superior Subaru of Houston
+B-0091||Superior Subaru of Houston
+B-0089||
+B-0087||Baker Nissan
+B-0092||Superior Subaru of Houston
+B-0088||Baker Nissan
+B-0101||
+B-0098||
+B-0099||
+B-0102||
+B-0096||Southwest Mitsubishi
+B-0100|Americas Certified|
+B-0095||Southwest Mitsubishi
+B-0097||Southwest Mitsubishi
+B-0106||
+B-0110||The Khoury Automotive Group
+B-0108||The Khoury Automotive Group
+B-0125||Tomball Ford
+B-0109|Americas Certified; Green Light|The Khoury Automotive Group
+B-0104||
+B-0103|Americas Certified|
+B-0105|Americas Certfied|
+B-0126||Tomball Ford
+B-0128||Tomball Ford
+B-0129||Tomball Ford
+B-0130||Tomball Ford
+B-0131||Tomball Ford
+B-0127||Tomball Ford
+C-0002||Westside Kia
+C-0001||Westside Kia
+C-0003||Westside Kia
+C-0004||Westside Kia
+C-0008||Westside Kia
+C-0010||Westside Kia
+C-0005||Westside Kia
+C-0009||Westside Kia
+C-0007||Westside Kia
+C-0006||Westside Kia
+C-0012||Westside Kia
+C-0021||Easy Honda
+C-0024|Frame Damaged|Easy Honda
+C-0018||Westside Kia
+C-0015||Westside Kia
+C-0023|Rebuilt Salvage Title; Insurance Loss/Total Loss; No Arb.|Easy Honda
+C-0025||Easy Honda
+C-0022|Rebuilt Salvage Title; Insurance Loss; No Arb.|Easy Honda
+C-0029||Bolton Ford
+C-0032||Bolton Ford
+C-0034||Bolton Ford
+C-0031||Bolton Ford
+C-0030||Bolton Ford
+C-0027||Easy Honda
+C-0026|Prev Titled/Registered To An Insurance Company; No Arb.|Easy Honda
+C-0033||Bolton Ford
+C-0035||Bolton Ford
+C-0043||Bolton Ford
+C-0036||Bolton Ford
+C-0038|Prev Local Government Use.|Bolton Ford
+C-0056||Gulf Coast Ford
+C-0053||Kramer Autoplex
+C-0052||Kramer Autoplex
+C-0055||Grubbs Volvo
+C-0060||Gulf Coast Ford
+C-0061||Gulf Coast Ford
+C-0057||Gulf Coast Ford
+C-0065||Davis Chevrolet
+C-0059||Gulf Coast Ford
+C-0058|Frame Damage|Gulf Coast Ford
+C-0064||Davis Chevrolet
+C-0066||Davis Chevrolet
+C-0081||
+C-0073||Group 1 Automotive
+C-0069||
+C-0083||
+C-0078||
+C-0075||
+C-0082||
+C-0077|Alt Suspension|
+C-0086||
+C-0087||
+C-0084||
+C-0091||
+C-0089||
+C-0085|Rebuilt Salvage Title; No Arb.|
+C-0088||
+C-0090||
+C-0094||West Houston Volkwagen
+C-0095||West Houston Volkwagen
+C-0092||
+C-0093||
+C-0096||West Houston Volkwagen
+C-0101||
+C-0102||
+C-0100|Powertrain Guarantee; Green Light|
+C-0103||
+C-0104||
+C-0109||
+C-0105||
+C-0107||Gillman Subaru
+C-0106||Gillman Subaru
+C-0110||
+C-0108||Gillman Subaru
+D-0001|7 Day Naaa Silver Certified|CPS Auto Finance
+D-0008|3 Day Motor & Tranny Guaranteed|CPS Auto Finance
+D-0004|7-Day Naaa Silver Certified|CPS Auto Finance
+D-0005|Green Light|CPS Auto Finance
+D-0006|Frame Damage|CPS Auto Finance
+D-0002|7day Naaa Silver Certified|CPS Auto Finance
+D-0007|3 Day Motor & Tranny Guaranteed|CPS Auto Finance
+D-0010|Frame Damage|CPS Auto Finance
+D-0017|Red Light|CPS Auto Finance
+D-0019|Red Light|CPS Auto Finance
+D-0021|Red Light|CPS Auto Finance
+D-0015|Red Light|CPS Auto Finance
+D-0020|Red Light|CPS Auto Finance
+D-0018|Red Light|CPS Auto Finance
+D-0016|Red Light|CPS Auto Finance
+D-0014|Frame Damage; Red Light|CPS Auto Finance
+D-0029|Greenlight|Dealer Direct
+D-0027|Red Light|CPS Auto Finance
+D-0023|Frame Damage; Red Light|CPS Auto Finance
+D-0026|Frame Damage; Red Light|CPS Auto Finance
+D-0024|Frame Damage; Red Light|CPS Auto Finance
+D-0025|Red Light|CPS Auto Finance
+D-0022|Frame Damage; Red Light|CPS Auto Finance
+D-0028|Green Light; Eng Noise|
+D-0030|Gold Certified|Lendbuzz
+D-0041|Green Light|Lendbuzz
+D-0031|Silver Certified|Lendbuzz
+D-0033|Silver Certified|Lendbuzz
+D-0032|Silver Certified|Lendbuzz
+D-0036|Redlight|Lendbuzz
+D-0034|Red Light|Lendbuzz
+D-0040|Green Light|Lendbuzz
+D-0042|Frame Damage; Green Light|Lendbuzz
+D-0044|Green Light; Structural Damage|Lendbuzz
+D-0049|Frame Damage; Green Light|Lendbuzz
+D-0047|Frame Damage; Green Light|Lendbuzz
+D-0048|Green Light|Lendbuzz
+D-0043|Red Light|Lendbuzz
+D-0045|Green Light; Structural Damage|Lendbuzz
+D-0046|Red Light|Lendbuzz
+D-0056|Frame Damage; Green Light|Lendbuzz
+D-0051|Green Light|Lendbuzz
+D-0052|Green Light|Lendbuzz
+D-0057|Green Light|Lendbuzz
+D-0054|Red Light|Lendbuzz
+D-0053|Frame Damage; Green Light|Lendbuzz
+D-0050|Green Light|Lendbuzz
+D-0055|Green Light|Lendbuzz
+D-0059|Red Light|Lendbuzz
+D-0067|Red Light|Lendbuzz
+D-0058|Frame Damage; Green Light|Lendbuzz
+D-0065|Red Light|Lendbuzz
+D-0068|Red Light|Lendbuzz
+D-0066|Frame Damage; Red Light|Lendbuzz
+D-0064|Red Light|Lendbuzz
+D-0063|Red Light|Lendbuzz
+D-0076||
+D-0075||
+D-0073|Red Light; Frame Damage; 3rd Party Seller|
+D-0077||
+D-0069|Silver Certified|defiSolutions
+D-0071|Overspray Repainted; Red Light; Exempt|
+D-0074|Green Light; Airbag Light On; 3rd Party Seller|
+D-0070|Frame Damage; Red Light|
+D-0080|Rebuilt Salvage Title; Total Loss; No Arb.|
+D-0078|Rebuilt Salvage Title; Prev Titled/Registered To An Insurance Company; No Arb.|
+D-0081||Primeritus
+D-0079|Bonded Title; No Arb.|
+D-0084|(A)Not Actual Miles|Primeritus
+D-0082||Primeritus
+D-0083||Primeritus
+D-0085|Frame Damage; Red Light|
+D-0093|Frame Damage; Actual Mileage; Rebuilt Salvage Title/ Ins Loss / No Arb.; Prev Titled/Registered To An Insurance Company|
+D-0088|Green Light|
+D-0094|Red Light; Structural Damage|
+D-0089|Green Light|
+D-0087|Red Light|South Bay Remarketing Services
+D-0090|Green Light|
+D-0095|Red Light|
+D-0086|Red Light|
+D-0096|Red Light|
+D-0104|Red Light|South Bay Remarketing Services
+D-0102|Red Light|
+D-0097|Red Light; Canadian Import|
+D-0103|Red Light|
+D-0099|Red Light; Structural Damage|
+D-0100|Red Light|
+D-0098|Red Light; No Cats|
+D-0111|Green Light|Strategic Asset Liquidation
+D-0106|Silver Certified|Strategic Asset Liquidation
+D-0107|Green Light|Strategic Asset Liquidation
+D-0105|Red Light|South Bay Remarketing Services
+D-0112|Green Light|Strategic Asset Liquidation
+D-0108|Green Light|Strategic Asset Liquidation
+D-0110|Green Light; Aftermarket Suspencion-Lift|Strategic Asset Liquidation
+D-0109|Greenlight|Strategic Asset Liquidation
+D-0114|Green Light|Strategic Asset Liquidation
+D-0115|Green Light|Strategic Asset Liquidation
+D-0113|Green Light|Strategic Asset Liquidation
+D-0117|Red Light|Strategic Asset Liquidation
+D-0120|Red Light|Strategic Asset Liquidation
+D-0119|Red Light|Strategic Asset Liquidation
+D-0118|Red Light|Strategic Asset Liquidation
+D-0116|Green Light; Caution Trans|Strategic Asset Liquidation
+D-0121|Red Light|Strategic Asset Liquidation
+D-0126|Green Light|Strategic Asset Liquidation
+D-0122|Red Light|Strategic Asset Liquidation
+D-0124|Frame; Red Light|Strategic Asset Liquidation
+E-0002|As-Is|Bridgecrest Credit
+D-0123|Red Light|Strategic Asset Liquidation
+E-0003|Frame Damage; Airbag Deployed; As-Is|Bridgecrest Credit
+D-0125|Red Light|Strategic Asset Liquidation
+E-0009|As-Is|Bridgecrest Credit
+E-0008|As-Is; Frame Damage|Bridgecrest Credit
+E-0010|As-Is|Bridgecrest Credit
+E-0006|Frame Damage; As-Is|Bridgecrest Credit
+E-0005|As-Is|Bridgecrest Credit
+E-0007|As-Is|Bridgecrest Credit
+E-0011|Silver Certified|Bridgecrest Credit
+E-0004|As-Is|Bridgecrest Credit
+E-0014|Silver Certified|Bridgecrest Credit
+E-0016|Silver Certified|Bridgecrest Credit
+E-0018|Silver Certified|Bridgecrest Credit
+E-0019|Silver Certified|Bridgecrest Credit
+E-0015|Silver Certified|Bridgecrest Credit
+E-0013|Silver Certified|Bridgecrest Credit
+E-0017|Silver Certified|Bridgecrest Credit
+E-0012|Green Light|Bridgecrest Credit
+E-0036|Green Light; Frame Damage|Bridgecrest Credit
+E-0037|Green Light; Eng Problem|Bridgecrest Credit
+E-0034|Green Light; Bad Cats|Bridgecrest Credit
+E-0033|Green Light; Frame Damage|Bridgecrest Credit
+E-0031|Green Light; Ac Inop|Bridgecrest Credit
+E-0035|Green Light; Trans Problem|Bridgecrest Credit
+E-0032|Green Light; Engine Problem|Bridgecrest Credit
+E-0020|Silver Certified|Bridgecrest Credit
+E-0039|Green Light; Abs Problem|Bridgecrest Credit
+E-0040|Green Light|Bridgecrest Credit
+E-0045|Green Light; Eng Problem|Bridgecrest Credit
+E-0038|Green Light|Bridgecrest Credit
+E-0044|Frame Damage; As-Is|Bridgecrest Credit
+E-0043|Green Light; Engine Problem|Bridgecrest Credit
+E-0041|Green Light; Eng Problem|Bridgecrest Credit
+E-0042|Green Light|Bridgecrest Credit
+E-0052|Green Light; Trans Problem|Bridgecrest Credit
+E-0053|Green Light; Frame Damage|Bridgecrest Credit
+E-0046|Green Light|Bridgecrest Credit
+E-0048|Green Light; Frame Damage|Bridgecrest Credit
+E-0049|Frame Damage; Green Light; Engine Problem|Bridgecrest Credit
+E-0047|Green Light; Trans Problem|Bridgecrest Credit
+E-0051|Green Light; Frame Damage|Bridgecrest Credit
+E-0050|Green Light; Trans Problem|Bridgecrest Credit
+E-0060|Green Light|Bridgecrest Credit
+E-0055|Green Light|Bridgecrest Credit
+E-0058|Green Light|Bridgecrest Credit
+E-0059|Green Light|Bridgecrest Credit
+E-0054|Green Light|Bridgecrest Credit
+E-0061|Green Light; Frame Damage|Bridgecrest Credit
+E-0056|Green Light|Bridgecrest Credit
+E-0057|Green Light|Bridgecrest Credit
+E-0063|Green Light; Eng Problem|Bridgecrest Credit
+E-0062|Green Light|Bridgecrest Credit
+E-0071|Green Light|Bridgecrest Credit
+E-0067|Green Light|Bridgecrest Credit
+E-0069|Green Light; Trans Problem|Bridgecrest Credit
+E-0064|Green Light|Bridgecrest Credit
+E-0068|Green Light; Adas Problem|Bridgecrest Credit
+E-0066|Green Light; Trans Problem|Bridgecrest Credit
+E-0079|As-Is|Bridgecrest Credit
+E-0084|As-Is|Bridgecrest Credit
+E-0072|Green Light|Bridgecrest Credit
+E-0078|As-Is|Bridgecrest Credit
+E-0081|As-Is|Bridgecrest Credit
+E-0082|As-Is|Bridgecrest Credit
+E-0083|As-Is|Bridgecrest Credit
+E-0080|As-Is|Bridgecrest Credit
+E-0087|As-Is|Bridgecrest Credit
+E-0088|As-Is|Bridgecrest Credit
+E-0092|As-Is|Bridgecrest Credit
+E-0085|As-Is|Bridgecrest Credit
+E-0086|As-Is|Bridgecrest Credit
+E-0089|As-Is|Bridgecrest Credit
+E-0090|As-Is|Bridgecrest Credit
+E-0091|As-Is|Bridgecrest Credit
+E-0100|As-Is|Bridgecrest Credit
+E-0097|As-Is; Frame Damage|Bridgecrest Credit
+E-0095|As-Is; Frame Damage|Bridgecrest Credit
+E-0094|As-Is; Frame Damage|Bridgecrest Credit
+E-0099|As-Is; Frame Damage|Bridgecrest Credit
+E-0093|As-Is|Bridgecrest Credit
+E-0098|As-Is; Frame Damage|Bridgecrest Credit
+E-0096|As-Is|Bridgecrest Credit
+E-0107|As-Is|Bridgecrest Credit
+E-0106|As-Is|Bridgecrest Credit
+E-0102|As-Is|Bridgecrest Credit
+E-0104|As-Is|Bridgecrest Credit
+E-0105|As-Is|Bridgecrest Credit
+E-0101|As-Is|Bridgecrest Credit
+E-0103|As-Is|Bridgecrest Credit
+E-0108|As-Is|Bridgecrest Credit
+E-0114||
+E-0115||
+E-0110|As-Is|Bridgecrest Credit
+E-0109|As-Is; Exempt|Bridgecrest Credit
+E-0116||
+E-0112|As-Is|Bridgecrest Credit
+E-0111|As-Is; Frame Damage|Bridgecrest Credit
+E-0113|As-Is|Bridgecrest Credit
+E-0120||
+E-0117||
+E-0122|Structural Damage|
+E-0124||Holman Remarketing
+E-0123||
+E-0118||
+E-0119||
+E-0121||
+E-0131||Holman Remarketing
+E-0129|Structure; Structural Damage|Holman Remarketing
+E-0127|Insurance Title; Rebuilt Salvage Title; Prev Titled/Registered To An Insurance Company; No Arb.|Holman Remarketing
+E-0128||Holman Remarketing
+E-0130||Holman Remarketing
+E-0132||Holman Remarketing
+E-0125||Holman Remarketing
+E-0126||Holman Remarketing
+E-0133||Holman Remarketing
+E-0134|Salvage Title; Insurance Loss; Prev Titled/Registered To An Insurance Company; No Arb.|Holman Remarketing
+E-0138||Holman Remarketing
+E-0136||Holman Remarketing
+E-0137||Holman Remarketing
+E-0135||Holman Remarketing
+E-0140||Holman Remarketing
+E-0139||Holman Remarketing
+E-0142||Holman Remarketing
+E-0144||Holman Remarketing
+E-0143||Holman Remarketing
+E-0141||Holman Remarketing
+EB-0001|Green Light|U-Haul Fleet Sales
+EB-0002|Silver Certified|
+EB-0003|Green Light; Engine Noise|
+E-0145||Holman Remarketing
+EB-0011|Green Light|United Community Credit Union
+EB-0008|Green Light; Engine Noise|
+EB-0004|Green Light|
+EB-0007|Frame Damage; Red Light|
+EB-0009|Green Light|
+EB-0005|Frame Dmg; Red Light|
+EB-0006|Red Light|
+EB-0010|Red Light|
+EB-0020|Green Light|U-Haul Fleet Sales
+EB-0012|Green Light|United Community Credit Union
+EB-0013|Red Light|United Community Credit Union
+EB-0014|Red Light|
+EB-0015|Green Light|U-Haul Fleet Sales
+EB-0017|Red Light|
+EB-0016|Frame Damage; Redlight|
+EB-0021|Red Light|
+EB-0024|Green Light|U-Haul Fleet Sales
+EB-0026|Green Light|U-Haul Fleet Sales
+EB-0028|Red Light|
+EB-0022|Red Light|
+EB-0023|Green Light|U-Haul Fleet Sales
+EB-0025|Green Light|U-Haul Fleet Sales
+EB-0027|Red Light; Hail Damage|
+EB-0029|Green Light|U-Haul Fleet Sales
+EB-0033|Green Light|Barco Rent-A-Truck
+EB-0035|Green Light|Barco Rent-A-Truck
+EB-0030|Green Light|Barco Rent-A-Truck
+EB-0036|Green Light|Barco Rent-A-Truck
+EB-0034|Green Light|Barco Rent-A-Truck
+EB-0032|Green Light|Barco Rent-A-Truck
+EB-0037|Insurance Loss; Prev Titled/Registered To An Insurance Company; Bonded Title; No Arb.|
+EB-0031|Green Light|Barco Rent-A-Truck
+EC-0001|Frame Damage; Exempt|NCS Vehicle Donations
+EB-0038|As-Is|Westlake Financial Services
+EB-0041|As-Is|Westlake Financial Services
+EB-0046|As-Is; Structural Damage; Caution Blower Motor|Westlake Financial Services
+EB-0042|As-Is|Westlake Financial Services
+EB-0043|As-Is; Frame Damage|Westlake Financial Services
+EB-0045|As-Is|Westlake Financial Services
+EB-0044|As-Is|Westlake Financial Services
+EC-0012||
+EC-0013||
+EC-0011||
+EC-0004||NCS Vehicle Donations
+EC-0002||NCS Vehicle Donations
+EC-0003|Frame Damage|NCS Vehicle Donations
+EC-0005|Bos/Parts Only; No Title|NCS Vehicle Donations
+EC-0015|Green; Caution Srx Light On|
+EC-0018||
+EC-0016||
+EC-0019||
+EC-0023||
+EC-0024||
+EC-0021||
+EC-0022||
+EC-0020|Structural Damage|
+EC-0030||
+EC-0025||
+EC-0027|Frame Damage|
+EC-0028||
+EC-0029|Canadian Renewal|
+EC-0032||
+EC-0031|(A)Structural Damage|
+EC-0026||
+EC-0048||
+EC-0049||
+ED-0001||
+EC-0045||
+EC-0034||
+EC-0043|(A)Frame Damage|
+EC-0033||
+EC-0047||
+ED-0003|Rebuilt Salvage Title; Insurance Loss/Total Loss; No Arb.|
+ED-0005||
+ED-0002||
+ED-0004||
+ED-0007||
+ED-0009|America''''S Certified; Green Light|
+ED-0008|America''''''''S Certified; Green Light|
+ED-0006||
+ED-0012|(A)Frame Damage|
+ED-0016||
+ED-0013||
+ED-0015||
+ED-0010||
+ED-0018||Meridian Remarketing
+ED-0017||Meridian Remarketing
+ED-0011|Frame Damage|
+ED-0021||
+ED-0025||
+ED-0024||
+ED-0020||Meridian Remarketing
+ED-0023||
+ED-0026||
+ED-0019||Meridian Remarketing
+ED-0022|Frame Damage; Theft History|
+ED-0034||
+ED-0032||
+ED-0030||
+ED-0031|Structural Alteration|
+ED-0028||
+EE-0001||Helfman Dodge
+ED-0029||
+ED-0027||
+EE-0009|Americas Certified|River Oaks Dodge
+EE-0004|Americas Certified|Helfman Dodge
+EE-0002|Bonded Title; No Arb.|Helfman Dodge
+EE-0006||River Oaks Dodge
+EE-0003|Americas Certified|Helfman Dodge
+EE-0007||River Oaks Dodge
+EE-0005||River Oaks Dodge
+EE-0008||River Oaks Dodge
+EE-0010||River Oaks Dodge
+EE-0011|Americas Certified|River Oaks Dodge
+EE-0013||River Oaks Dodge
+EE-0014|Americas Certified|River Oaks Dodge
+EE-0012|Left B Pillar Previous Repair|River Oaks Dodge
+EE-0015||River Oaks Dodge
+EE-0018||Helfman Ford
+EE-0017|Frame|Helfman Ford
+EE-0020||Helfman Ford
+EF-0004||Archer KIA
+EE-0021|Structural Damage|Helfman Ford
+EF-0003||Archer KIA
+EE-0022||Lithia Motors
+EF-0002|Frame Damage- R Rail Dented >12|Archer KIA
+EE-0019|Frame Damage- Front Crossmember Dented >12|Helfman Ford
+EF-0001|Prev Titled/Registered To An Insurance Company; No Arb.; Frame Damage- Lr Floor Panel Kinked 2-3|Archer KIA
+EF-0014|As Is; Tuned|
+EF-0012||
+EF-0020|Frame Damage|
+EF-0015|Frame Damage|
+EF-0018|As Is|
+EF-0017||
+EF-0016|Frame Damage|
+EF-0019||
+EF-0022||
+EF-0028|Apron Damage|
+EF-0027||
+EF-0024||
+EF-0025|Structural Alteration|
+EF-0023||
+EF-0026||
+EF-0021||
+EF-0029||
+EF-0030|Silver Certified|Stream
+EF-0034|Green Light|Stream
+EF-0035|Green Light|Stream
+EF-0037|Green Light|Stream
+EF-0032|Silver Certified|Stream
+EF-0036|Green Light|Stream
+EF-0033|Silver Certified|Stream
+EF-0042|As-Is|Stream
+EF-0041|Red Light|Stream
+EF-0044|Red Light|Stream
+EF-0045|Red Light|Stream
+EF-0043|Red Light|Stream
+EF-0046|Red Light|Stream
+EF-0039|Red Light|Stream
+EF-0038|Green Light|Stream
+EF-0048|As-Is; Frame Damage|Stream
+F-0004||Holman Remarketing
+EF-0049|Red Light|Stream
+F-0005||Holman Remarketing
+EF-0047|As-Is|Stream
+F-0002|As-Is; Frame Damage|Holman Remarketing
+F-0001|As-Is; Frame Damage|Holman Remarketing
+F-0003|As-Is; Theft History|Holman Remarketing
+F-0007||Holman Remarketing
+F-0012|Green Light|Holman Remarketing
+F-0006|Naaa Gold Certified|Holman Remarketing
+F-0008|Theft History|Holman Remarketing
+F-0013|Green Light|Holman Remarketing
+F-0009|Green Light|Holman Remarketing
+F-0011|Green Light|Holman Remarketing
+F-0010|Green Light|Holman Remarketing
+F-0018||Holman Remarketing
+F-0016||Holman Remarketing
+F-0021|Green Light|Holman Remarketing
+F-0015|Green Light|Holman Remarketing
+F-0017||Holman Remarketing
+F-0014|Green Light|Holman Remarketing
+F-0020|Green Light|Holman Remarketing
+F-0019|Green Light|Holman Remarketing
+F-0026|Green Light|Holman Remarketing
+F-0023|Green Light|Holman Remarketing
+F-0029|After Market Modifications; After Market Parts|Holman Remarketing
+F-0025|Green Light|Holman Remarketing
+F-0028||Holman Remarketing
+F-0022|Green Light|Holman Remarketing
+F-0024|Green Light|Holman Remarketing
+F-0027|Green Light|Holman Remarketing
+F-0030||Holman Remarketing
+F-0035|Green Light|Holman Remarketing
+F-0032|Green Light|Holman Remarketing
+F-0033|Green Light|Holman Remarketing
+F-0031|Green Light|Holman Remarketing
+F-0034|Green Light|Holman Remarketing
+F-0036|Green Light|Holman Remarketing
+F-0037|Green Light; Frame Damage|Holman Remarketing
+F-0038||Holman Remarketing
+F-0040|Green Light; Eng Problem; Theft History|Holman Remarketing
+F-0043|Green Light; Frame Damage; Theft History|Holman Remarketing
+F-0039|Green Light; Caution Adas|Holman Remarketing
+F-0042|Green Light; Frame Damage|Holman Remarketing
+F-0041|Green Light; Trans Issue|Holman Remarketing
+F-0045|Green Light; Frame Damage|Holman Remarketing
+F-0044|Green Light; Rear Diff Noise|Holman Remarketing
+F-0047|Green Light; Eng Problem|Holman
+F-0046|Green Light|Holman Remarketing
+F-0050|Green Light; Trans Issue|Holman Remarketing
+F-0048|Green Light; Eng Problem|Holman Remarketing
+F-0049|Green Light; Frame Damage|Holman Remarketing
+F-0051|Green Light; Trans Issue|Holman Remarketing
+F-0052|Green Light; Trans Issue; Frame Damage|Holman Remarketing
+F-0053||Holman Remarketing
+F-0055||Holman Remarketing
+F-0058||Holman Remarketing
+F-0057|As-Is|Holman Remarketing
+F-0060|As-Is|Holman Remarketing
+F-0054|Green Light; Caution Engine|Holman Remarketing
+F-0061|As-Is|Holman Remarketing
+F-0056|As-Is|Holman Remarketing
+F-0059|As-Is|Holman Remarketing
+F-0067||Holman Remarketing
+F-0068||Holman Remarketing
+F-0064|As-Is; Theft History|Holman Remarketing
+F-0069|Not Actual Miles; Frame Damaged|Holman Remarketing
+F-0062|As-Is|Holman Remarketing
+F-0063|As-Is|Holman Remarketing
+F-0066|As-Is|Holman Remarketing
+F-0065|As-Is|Holman Remarketing
+F-0071|As-Is|Holman Remarketing
+F-0076|As-Is|Holman Remarketing
+F-0075|As-Is; Frame Damage|Holman Remarketing
+F-0072|As-Is|Holman Remarketing
+F-0070|As-Is; Frame Damage|Holman Remarketing
+F-0077|As-Is; Frame Damage|Holman Remarketing
+F-0073|As-Is; Frame Damage|Holman Remarketing
+F-0074|As-Is|Holman Remarketing
+F-0080||Holman Remarketing
+F-0083|As-Is|Holman Remarketing
+F-0085|As-Is|Holman Remarketing
+F-0081|As-Is|Holman Remarketing
+F-0079|As-Is|Holman Remarketing
+F-0084|As-Is|Holman Remarketing
+F-0082|As-Is|Holman Remarketing
+F-0078|As-Is|Holman Remarketing
+F-0092|Missing Air Bag|Holman Remarketing
+F-0093||Holman Remarketing
+F-0090|As-Is|Holman Remarketing
+F-0086|As-Is|Holman Remarketing
+F-0088|Frame Damage; As-Is|Holman Remarketing
+F-0087|As-Is|Holman Remarketing
+F-0089|As-Is; Frame Damage|Holman Remarketing
+F-0091|As-Is|Holman Remarketing
+F-0094|Not Actual Miles|Holman Remarketing
+F-0101||Holman Remarketing
+F-0099||Holman Remarketing
+F-0098||Holman Remarketing
+F-0100||Holman Remarketing
+F-0096||Holman Remarketing
+F-0097||Holman Remarketing
+F-0095|Not Actual Miles|Holman Remarketing
+F-0105||Holman Remarketing
+F-0109||Holman Remarketing
+F-0103||Holman Remarketing
+F-0108||Holman Remarketing
+F-0106||Holman Remarketing
+F-0107||Holman Remarketing
+F-0102||Holman Remarketing
+F-0104||Holman Remarketing
+F-0116||Holman Remarketing
+F-0117|(A)Not Actual Miles|Holman Remarketing
+F-0110||Holman Remarketing
+F-0115||Holman Remarketing
+F-0113||Holman Remarketing
+F-0112||Holman Remarketing
+F-0111||Holman Remarketing
+F-0114||Holman Remarketing
+F-0118|(A)Frame Damage|Holman Remarketing
+F-0123|Red Light|Holman Remarketing
+F-0119||Holman Remarketing
+F-0121|Prev Local Government Use|Holman Remarketing
+F-0124||Holman Remarketing
+F-0125|Nam|Holman Remarketing
+F-0120||Holman Remarketing
+F-0122|Rebuilt Salvage Title; Insurance Loss; Rebuilt; No Arb. Frame Damaged|Holman Remarketing
+F-0127|Prev Titled/Registered To An Insurance Company; Insurance Loss; No Arb.|Holman Remarketing
+F-0130||Holman Remarketing
+F-0129||Holman Remarketing
+F-0126||Holman Remarketing
+F-0131|Structural Damage|Holman Remarketing
+F-0132||Holman Remarketing
+F-0133||Holman Remarketing
+F-0128||Holman Remarketing
+F-0134|Nam; Caution 4 X 4|Holman Remarketing
+F-0139||Holman Remarketing
+F-0140||Holman Remarketing
+F-0137||Holman Remarketing
+F-0141||Holman Remarketing
+F-0138||Holman Remarketing
+F-0136||Holman Remarketing
+F-0135||Holman Remarketing
+PS-0001|As-Is/No Arb; Off Highway Use Only|Holman
+RV-0001||
+RV-0003||Strategic Asset Liquidation
+RV-0002||
+T-0003||
+T-0002||
+PS-0002|Bos/Parts Only; No Title|NCS Vehicle Donations
+T-0001|Frame Dmg|NCS Vehicle Donations
+T-0008||
+T-0010||Ron Carter Ford
+T-0007||Superior Subaru of Houston
+T-0015|Exempt|NCS Vehicle Donations
+T-0005||
+T-0004||
+T-0016||
+T-0009||Mike Calvert Toyota
+T-0496|As-Is/No Arb|Bridgecrest Credit
+T-0020||NCS Vehicle Donations
+T-0019|Diesel|NCS Vehicle Donations
+T-0018||Meridian Remarketing
+T-0499|Frame Damage; As-Is/No Arb|Bridgecrest Credit
+T-0021|Not Actual Miles|
+T-0500|As-Is/No Arb|Bridgecrest Credit
+T-0497|As-Is/No Arb|Bridgecrest Credit
+T-0504|As-Is/No Arb|Bridgecrest Credit
+T-0507|Frame Damage; Red Light/No Arb|Lendbuzz
+T-0503|As-Is/No Arb|Bridgecrest Credit
+T-0505|Frame Damage; As-Is/No Arb|Bridgecrest Credit
+T-0502|As-Is/No Arb; Eng Runs|Bridgecrest Credit
+T-0501|As-Is/No Arb|Bridgecrest Credit
+T-0506|Frame Damage; Red Light/No Arb|Lendbuzz
+T-0510|No Cats; Diesel; Exempt; Red Light/No Arb Eng Starts|CPS Auto Finance
+T-0519|Redlight/No Arb; No Key|
+T-0520|Redlight/No Arb|
+T-0511|Red Light/No Arb; Engine Inop|CPS Auto Finance
+T-0517|Redlight/No Arb|
+T-0516|Redlight/No Arb|Westlake Financial Services
+T-0514|As-Is/No Arb; Structural Damage|Westlake Financial Services
+T-0518|Red Light/No Arb|
+T-0515|As-Is/No Arb; Engine Runs|Westlake Financial Services
+T-0527|Missing Engine Parts; Redlight/No Arb|
+T-0523|Red Light/O Arb|
+T-0521|Frame Damage; Redlight/No Arb|
+T-0522|Red Light/ No Arb; Bad Starter|
+T-0524|Frame Damage; Redlight/No Arb|
+T-0526|Frame Damage; Redlight/No Arb|South Bay Remarketing Services
+T-0525|Red Light No Arb|
+T-0530|Redlight/No Arb|
+T-0557|Rebuilt Salvage Title; Insurance Loss; Prev Titled/Registered To An Insurance Company; Structural Damage / No Arb.|Holman Remarketing
+T-0531|History Of Theft|
+T-0553|As-Is/Inop|Holman Remarketing
+T-0551|As-Is/Inop|Holman Remarketing
+T-0552|As-Is/Inop|Holman Remarketing
+TR-0001||NCS Vehicle Donations
+T-0550|As-Is/Inop|Holman Remarketing

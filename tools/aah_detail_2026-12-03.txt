@@ -1,0 +1,823 @@
+A-0002|Yes|Good|Title Absent|4500|2350|||2950|14|Left Hood Hinge: Broken (Replacement Required)
+A-0011|||Title Absent|0|2500|||1650|0|
+A-0013|||Title Absent|0|3350|||2150|0|
+A-0010|||Title Absent|0|9850|||6300|0|
+A-0012|||Title Absent|0|4425|||3400|0|
+A-0006|Yes|Good|Title Absent|8000|7850|||6400|9|Front Bumper / Cover: Cracked Paint (> 12 Inches); Windshield: Cracked (> 12 Inches)
+A-0008|Yes|Good|Title Absent|4500|5100|||3300|17|Center Console Trim Panel: Cracked (Replacement Required); Front Emblem: Missing (Replacement Required); Left Front Seat: Worn (Replacement Required); Rear Bumper Tow Hook Cover: Missing (Replacement Required)
+A-0004|Yes|Good|Title Absent|12500|16000|||11750|5|Front Bumper Tow Hook Cover: Missing (Replacement Required)
+A-0016|||Title Absent|0|1150|||1400|0|
+A-0020|||Title Absent|0|16150|||14800|0|
+A-0019|||Title Absent|0|14850|||11700|0|
+A-0018|||Title Absent|0|29150|||25550|0|
+A-0017|||Title Absent|0|1850|||2100|0|
+A-0014|Yes|Good|Title Absent|2000|350|||900|17|Center Cup Holder: Broken (Replacement Required); Hood: Rust (> 12 Inches); Left Rear Bumper Extension: Missing (Replacement Required); Right Front Fender: Rust (> 12 Inches)
+A-0023|Yes||Title Absent|0|2225|||1350|9|Front Bumper Cen. Molding: Missing (Replacement Required); Right Quarter Panel: Severe Damage (Replacement Required); Right Rear Tire: Missing (Replacement Required)
+A-0015|||Title Absent|0|3475|||2850|0|
+A-0027|||Title Absent|0|16200|||12750|0|
+A-0026|||Title Absent|0|675|||1100|0|
+A-0030|||Title Absent|0|7050|||6450|0|
+A-0029|||Title Absent|0|3475|||1450|0|
+A-0025|Yes|Good|Title Absent|0|9025|||6400|5|Left Brake Light: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+A-0024|Yes|Good|Title Absent|0|4300|||2750|2|
+A-0031|||Title Absent|0|9675|||8750|0|
+A-0028|||Title Absent|0|36150|||34050|0|
+A-0032|||Title Absent|0|8400||||0|
+A-0033|||Title Absent|0|8350|||8250|0|
+A-0035|||Title Absent|0|33625|||31750|0|
+A-0038|||Title Absent|12000|12825|||11650|0|
+A-0034|||Title Absent|0|1050|||1250|0|
+A-0037|||Title Absent|14000|15175|||12800|0|
+A-0039|Yes|Good|Title Absent|0|4850|||1750|8|Front Center Armrest: Worn (Replacement Required); Windshield: Cracked (> 12 Inches)
+A-0036|Yes|Good|Title Absent|8000|7575|||7950|11|Front Bumper: Broken (Replacement Required); Keys: Missing (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+A-0043|||Title Absent|0|1300|||1750|0|
+A-0048|||Title Absent|0|3550|||2050|0|
+A-0042|||Title Absent|0|4475|||3650|0|
+A-0047|||Title Absent|0|2650|||1900|0|
+B-0001|Yes|Good|Title Absent|0|22200|||17150|5|Windshield: Cracked (> 12 Inches)
+B-0002|Yes|Good|Title Absent|0|5775|||3600|2|Exterior Front Decal: Peeling (Replacement Required)
+A-0041|Yes|Good|Title Absent|2200|2825|||1350|7|Front Bumper Right Molding: Missing (Replacement Required); Front Bumper: Severe Damage (Replacement Required)
+A-0040|Yes|Good|Title Absent|0|6050|||4600|4|Right Front Tire: Missing (Replacement Required)
+B-0010|Yes|Good|Title Absent|0|10550|||7400|3|
+B-0005|Yes|Good|Title Absent|0|14325|||11200|2|Left Running Board: Rust (3 To 4 Inches)
+B-0007|Yes|Good|Title Absent|0|21275|||9000|0|
+B-0004|Yes|Good|Title Absent|0|6375|||3500|6|
+B-0009|Yes|Good|Title Absent|9000|8625|||4200|8|
+B-0006|Yes|Good|Title Absent|27000|27325|||25850|1|
+B-0008|Yes|Good|Title Absent|0|10925|||7450|3|
+B-0003|Yes|Good|Title Absent|50000|49275|||54900|13|Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+B-0013|||Title Absent|0|29500|||29150|0|
+B-0017|||Title Absent|0|22050|||15450|0|
+B-0015|||Title Absent|3000|2800|||1950|0|
+B-0014|||Title Absent|0|11400|||11200|0|
+B-0011|Yes|Good|Title Absent|0|18075|||9900|5|Front Bumper Cen. Molding: Broken (Replacement Required); Right Fog Lamp: Missing (Replacement Required); Windshield: Cracked (> 12 Inches)
+B-0012|Yes|Good|Title Absent|18000|25825|||18750|2|
+B-0016|Yes|Good|Title Absent|0|15375|||11150|1|
+B-0018|Yes|Good|Title Absent|18000|14400|||17900|18|Left Front Fender Cladding: Broken (Replacement Required); Sun Roof: Inoperable (Repair Required); Tailgate Protective Cap: Broken (Replacement Required)
+B-0024|||Title Absent|0|11625|||12050|0|
+B-0023|||Title Absent|0|23825|||22550|0|
+B-0025|||Title Absent|0|14275|||14200|0|
+B-0026|||Title Absent|0|9325|||9750|0|
+B-0020|Yes|Good|Title Absent|0|14075|||10850|4|Front Bumper Cen. Grille-Scrn: Broken (Replacement Required)
+B-0019|Yes|Good|Title Absent|0|13650|||6400|2|
+B-0022|||Title Absent|0|14125|||12650|0|
+B-0021|Yes|Good|Title Absent|29000|30400|||22850|8|Front Bumper: Cracked (8 To 9 Inches); Left Brake Light: Broken (Replacement Required); Left Rear Window: Inoperable (Repair Required); Left Running Board: Rust (5 To 6 Inches)
+B-0028|||Title Absent|0|3400|||3850|0|
+B-0027|||Title Absent|0|5050|||4350|0|
+B-0033|Yes|Good|Title Absent|5200|6600|||5300|14|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+B-0032|||Title Absent|0|3575|||1600|0|
+B-0030|Yes|Good|Title Absent|0|1900|||3500|4|Left Drip Rail Molding: Missing (Replacement Required); Right Drip Rail Molding: Missing (Replacement Required)
+B-0034|Yes|Good|Title Absent|0|18175|||13350|3|Left Quarter Molding: Broken (Replacement Required)
+B-0031|Yes|Good|Title Absent|4200|5050|||4400|5|Left Brake Light: Broken (Replacement Required); Left Drip Rail: Cracked Paint (8 To 9 Inches); Right Front Seat: Torn (> 12 Inches)
+B-0029|Yes|Good|Title Absent|0|3575|||1450|8|Left Door Handle (Interior): Inoperable (Repair Required); Left Rear Tire: Worn (Replacement Required)
+B-0036|||Title Absent|0|2950|||2500|0|
+B-0037|||Title Absent|0|8100|||5350|0|
+B-0040|Yes|Good|Title Absent|0|12950|||10800|1|
+B-0038|Yes|Good|Title Absent|26500|29600|||25950|1|
+B-0041|Yes|Good|Title Absent|28000|27825|||25350|7|Front Bumper Left Molding: Missing (Replacement Required); Front Bumper Right Molding: Missing (Replacement Required); Left Brake Light: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+B-0039|Yes|Good|Title Absent|0|1625|||1500|10|Windshield: Cracked (5 To 6 Inches)
+B-0035|Yes|Good|Title Absent|7000|7150|||5400|15|Ashtray: Cracked (Replacement Required); Front Center Armrest: Torn (5 To 6 Inches); Left Front Seat: Worn (Replacement Required); Right Front Door Panel: Broken (Replacement Required)
+B-0042|Yes|Good|Title Absent|0|13475|||7800|4|Front Bumper: Cracked (> 12 Inches); Left Front Mirror Signal Lamp: Cracked (Replacement Required); Windshield: Cracked (> 12 Inches)
+B-0048|Yes|Good|Title Absent|0|16175|||12400|1|
+B-0044|Yes|Good|Title Absent|72000|77275|||55850|2|
+B-0043|Yes|Good|Title Absent|0|17775|||13050|9|Warning Light: Abs - On (Unacceptable)
+B-0046|Yes|Good|Title Absent|0|10150|||7950|12|Left Brake Light: Cracked (Replacement Required); Tailgate Emblem: Broken (Replacement Required); Tailgate Molding: Broken (Replacement Required)
+B-0050|Yes|Good|Title Absent|0|6800|||2900|5|Rear Wiper: Broken (Replacement Required)
+B-0049|Yes|Good|Title Absent|0|34375|||29100|0|
+B-0045|Yes|Good|Title Absent|0|4875|||3500|7|Left Front Mirror Housing: Broken (Replacement Required); Right Brake Light: Broken (Replacement Required)
+B-0047|Yes|Good|Title Absent|40000|43350|||35300|3|
+B-0051|Yes|Good|Title Absent|0|7425|||9050|3|Left Brake Light: Cracked (Replacement Required)
+B-0057|Yes|Good|Title Absent|9300|10425|||7700|3|Windshield: Cracked (> 12 Inches)
+B-0058|Yes|Good|Title Absent|0|7875|||5750|5|Left Front Wheel: Bent (Replacement Required); Windshield: Cracked (> 12 Inches)
+B-0053|Yes|Good|Title Absent|10000|13325|||11000|9|
+B-0052|Yes|Good|Title Absent|22000|18900|||19600|11|
+B-0056|Yes|Good|Title Absent|14000|13450|||14000|10|Front Bumper Cen. Grille-Scrn: Broken (Replacement Required); Left Brake Light: Broken (Replacement Required)
+B-0054|Yes|Good|Title Absent|7000|8675|||5050|3|
+B-0055|Yes|Good|Title Absent|19000|24275|||16400|10|Front Bumper Cen. Molding: Multiple Scratches Heavy (Replacement Required); Windshield: Cracked (> 12 Inches)
+B-0064|Yes|Good|Title Absent|0|20975|||14100|0|
+B-0066|||Title Absent|0|4950|||3800|0|
+B-0060|Yes|Good|Title Absent|0|3125|||3750|3|
+B-0062|Yes|Good|Title Absent|0|6675|||4500|6|Windshield: Cracked (> 12 Inches)
+B-0063|Yes|Good|Title Absent|0|1725|||1800|14|Right Front Door Wind. Molding: Scuffed (Replacement Required)
+B-0059|Yes|Good|Title Absent|0|6475|||4400|6|Front Bumper Cen. Grille-Scrn: Cracked (3 To 4 Inches)
+B-0061|Yes|Good|Title Absent|10000|11450|||8050|2|Front Bumper: Cracked (5 To 6 Inches); Windshield: Cracked (> 12 Inches)
+B-0065|Yes|Good|Title Absent|14000|11825|||10800|2|
+B-0073|||Title Absent|0|1725|||1700|0|
+B-0068|||Title Absent|0|5175|||3050|0|
+B-0075|||Title Absent|0|0|||14600|0|
+B-0077|||Title Absent|0|10875|||10450|0|
+B-0067|Yes|Good|Title Absent|0|5950|||4050|1|Windshield: Cracked (> 12 Inches)
+B-0069|Yes|Good|Title Absent|15000|14525|||11000|7|Front Bumper: Cracked Paint (> 12 Inches); Windshield: Cracked (> 12 Inches)
+B-0074|Yes|Good|Title Absent|0|13275|||9850|1|
+B-0076|Yes|Good|Title Absent|0|9175|||7600|8|Left Brake Light: Broken (Replacement Required); Windshield: Cracked (> 12 Inches)
+B-0078|||Title Absent|0|4775|||4800|0|
+B-0085|||Title Absent|22000|24325|||24150|0|
+B-0082|||Title Absent|0|3200|||2850|0|
+B-0086|Yes|Good|Title Absent|19000|20800|||14550|2|
+B-0081|Yes|Good|Title Absent|0|9600|||7400|5|Right Front Mirror Housing: Broken (Replacement Required)
+B-0079|Yes|Good|Title Absent|0|4500|||3150|5|Left Quarter Panel: Rust (2 To 3 Inches); Right Front Tire: Worn (Replacement Required); Windshield: Cracked (11 To 12 Inches)
+B-0080|Yes|Good|Title Absent|0|4975|||4150|10|
+B-0084|Yes|Good|Title Absent|2500|350|||1150|24|Front Bumper / Cover: Cracked Paint (> 12 Inches); Left Front Seat: Torn (> 12 Inches); Left Rear Seat: Torn (> 12 Inches); Left Rear Wheel Opening Mldg: Multiple Scratches Heavy (Replacement Required)
+B-0090|||Title Absent|2500|1975|||1600|0|
+B-0094|||Title Absent|0|6900|||5350|0|
+B-0093|Yes|Good|Title Absent|15000|12850|||12350|0|
+B-0091|||Title Absent|0|4350|||2850|0|
+B-0089|Yes|Good|Title Absent|5000|8500|||4150|3|Front Bumper Spoiler: Broken (Replacement Required)
+B-0087|Yes|Good|Title Absent|6000|6425|||2650|9|
+B-0092|Yes|Good|Title Absent|0|7725|||4650|2|
+B-0088|Yes|Good|Title Absent|7000|7625|||5650|11|Right Rear Tire: Worn (Replacement Required)
+B-0101|Yes|Good|Title Absent|22500|28650|||21350|5|
+B-0098|Yes|Good|Title Absent|16500|19125|||14600|2|
+B-0099|Yes|Good|Title Absent|11000|11925|||11400|9|Front Bumper Extension: Cracked (8 To 9 Inches); Front Bumper Left Molding: Missing (Replacement Required); Left Brake Light: Cracked (Replacement Required); Warning Light: Engine - On (Unacceptable)
+B-0102|Yes|Good|Title Absent|22000|18650|||19350|5|
+B-0096|Yes|Good|Title Absent|11500|17400|||8450|10|Front Center Armrest: Torn (> 12 Inches); Left Front Door Panel: Torn (1/8 To 1/2 Inch); Left Front Mirror Housing: Broken (Replacement Required)
+B-0100|Yes|Good|Title Absent|25000|22625|||24200|6|
+B-0095|Yes|Good|Title Absent|0|9025|||4500|8|
+B-0097|Yes|Good|Title Absent|0|15350|||10800|13|Left Head Lamp: Broken (Replacement Required); Right Front Marker Lamp: Missing (Replacement Required); Right Frt. Fender Cladding: Missing (Replacement Required)
+B-0106|||Title Absent|7500|0|||4950|0|
+B-0110|||Title Absent|0|15200|||13400|0|
+B-0108|Yes|Good|Title Absent|14500|0|||18100|8|Windshield: Cracked (> 12 Inches)
+B-0125|||Title Absent|0|3475|||2800|0|
+B-0109|Yes|Good|Title Absent|14000|14125|||13600|9|Front Center Armrest: Torn (6 To 7 Inches); Left Running Board: Broken (Replacement Required)
+B-0104|Yes|Good|Title Absent|9000|12225|||8800|6|Front Bumper Cen. Grille-Scrn: Broken (Replacement Required); Windshield: Cracked (> 12 Inches)
+B-0103|Yes|Good|Title Absent|21000|21025|||17700|3| (Replacement Required)
+B-0105|||Title Absent|35500|32525|||35400|0|
+B-0126|||Title Absent|0|1450|||1200|0|
+B-0128|||Title Absent|0|5475|||3200|0|
+B-0129|||Title Absent|0|14925|||13500|0|
+B-0130|||Title Absent|0|8975|||9050|0|
+B-0131|||Title Absent|0|1650|||3800|0|
+B-0127|||Title Absent|0|6825|||4700|0|
+C-0002|Yes|Good|Title Absent|0|13950|||12600|2|Front Bumper: Cracked (> 12 Inches)
+C-0001|Yes|Good|Title Absent|0|1725|||1850|7|Front Bumper: Severe Damage (Replacement Required); Windshield: Cracked (> 12 Inches)
+C-0003|Yes|Good|Title Absent|14000|14950|||10250|2|
+C-0004|Yes|Good|Title Absent|0|11225|||6750|6|
+C-0008|Yes|Good|Title Absent|0|1625|||1400|12|Windshield: Cracked (> 12 Inches)
+C-0010|Yes|Good|Title Absent|0|6175|||5550|11|Left Front Fender: Severe Damage (Replacement Required)
+C-0005|Yes|Good|Title Absent|0|5750|||3150|13|Warning Light: Engine - On (Unacceptable)
+C-0009|Yes|Good|Title Absent|11000|10050|||8500|4|Left Head Lamp: Water Damage (Replacement Required); Warning Light: Engine - On (Unacceptable)
+C-0007|Yes|Good|Title Absent|0|15275|||17250|1|
+C-0006|Yes|Good|Title Absent|2500|350|||1300|18|Front Bumper / Cover: Broken (Replacement Required); Left Tail Light: Cracked (Replacement Required); Rear Bumper Step Pad: Broken (Replacement Required); Right Mirror: Broken (Replacement Required)
+C-0012|Yes|Good|Title Absent|5100|4525|||3350|11|Front Bumper / Cover: Broken (Replacement Required); Front Center Armrest: Torn (6 To 7 Inches); Left Front Seat Back: Torn (6 To 7 Inches); Navigation Display Screen: Inoperable (Repair Required)
+C-0021|Yes|Good|Title Absent|0|52800|||32850|1|
+C-0024|Yes|Damaged|Title Absent|0|375|||1550|16|Front Bumper: Severe Damage (Replacement Required); Right Front Fender: Severe Damage (Replacement Required); Warning Light: Engine - On (Unacceptable)
+C-0018|Yes|Good|Title Absent|0|4675|||2800|10|Front Center Armrest: Broken (Replacement Required); Left Front Seat: Worn (Replacement Required); Windshield: Cracked (> 12 Inches)
+C-0015|Yes|Good|Title Absent|1300|1325|||1250|16|Front Bumper / Cover: Severe Damage (Replacement Required); Windshield: Cracked (> 12 Inches)
+C-0023|Yes|Good|Title Absent|0|2150|||2100|16|Front Bumper: Missing (Replacement Required)
+C-0025|Yes|Good|Title Absent|0|875|||1750|12|Front Bumper / Cover: Broken (Replacement Required); Front Center Armrest: Worn (Replacement Required); Right Rear Door: Severe Damage (Replacement Required)
+C-0022|Yes|Damaged|Title Absent|0|1750|||1600|10|Front Bumper: Severe Damage (Replacement Required)
+C-0029|||Title Absent|0|22700|||15650|0|
+C-0032|||Title Absent|0|9900|||8600|0|
+C-0034|||Title Absent|0|6775|||6950|0|
+C-0031|||Title Absent|0|9150|||7250|0|
+C-0030|||Title Absent|0|16600|||15500|0|
+C-0027|Yes|Good|Title Absent|0|4775|||2050|4|
+C-0026|Yes|Good|Title Absent|0|1300|||1350|10|Deck Lid: Severe Damage (Replacement Required); Rear Bumper: Severe Damage (Replacement Required); Right Tail Light: Broken (Replacement Required)
+C-0033|Yes|Good|Title Absent|14000|11050|||9750|13|Left Front Seat: Worn (Replacement Required); Rear Metal Bumper Painted: Rust (4 To 5 Inches)
+C-0035|||Title Absent|0|10900|||10550|0|
+C-0043|||Title Absent|10000|5850|||7550|0|
+C-0036|||Title Absent|0|23300|||21200|0|
+C-0038|Yes|Good|Title Absent|11000|14025|||11350|8|
+C-0056|Yes|Good|Title Absent|0|36075|||31100|11|Right Front Tire: Worn (Replacement Required)
+C-0053|Yes|Good|Title Absent|38000|31475|||25650|3|Left Rear Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+C-0052|Yes|Good|Title Absent|42000|46000|||36550|2|
+C-0055|Yes|Good|Title Absent|0|650|||1300|12|
+C-0060|||Title Absent|12800|17700|||13850|0|
+C-0061|||Title Absent|0|9075|||7150|0|
+C-0057|Yes|Good|Title Absent|0|25775|||16600|9|
+C-0065|Yes|Good|Title Absent|1500|0|||1450|15|Door Glass Tint: Front Left - Peeling (Replacement Required); Front Center Armrest: Torn (> 12 Inches); Left Front Door Wind. Molding: Missing (Replacement Required); Left Front Seat: Torn (> 12 Inches)
+C-0059|Yes|Good|Title Absent|0|10325|||10400|13|Right Rear Door Handle: Broken (Replacement Required)
+C-0058|Yes|Good|Title Absent|0|1100|||1350|18|
+C-0064|||Title Absent|3000|2125|||1800|0|
+C-0066|Yes|Good|Title Absent|8000|5825|||4650|14|Rear View Mirror: Missing (Replacement Required)
+C-0081|||Title Absent|3500|3800|||4750|0|
+C-0073|||Title Absent|0|8200|||5000|0|
+C-0069|Yes|Good|Title Absent|2000|1000|||1250|10|Dash / Panel: Bent (Replacement Required)
+C-0083|||Title Absent|5000|5850|||4250|0|
+C-0078|||Title Absent|0|4475|||4050|0|
+C-0075|Yes|Good|Title Absent|0|9975|||7900|2|
+C-0082|Yes|Good|Title Absent|2000|1600|||1500|11|
+C-0077|Yes|Good|Title Absent|0|30350|||26800|10|Right Bed Side: Torn (5 To 6 Inches); Right Drip Rail Molding: Broken (Replacement Required)
+C-0086|||Title Absent|0|4700|||2300|0|
+C-0087|||Title Absent|5500|6100|||4750|0|
+C-0084|||Title Absent|0|8725|||6200|0|
+C-0091|||Title Absent|16500|14025|||13200|0|
+C-0089|||Title Absent|0|6375|||4200|0|
+C-0085|||Title Absent|0|2100|||1650|0|
+C-0088|||Title Absent|12000|14800|||13050|0|
+C-0090|Yes|Good|Title Absent|9500|12275|||9600|9|Left Front Tire: Worn (Replacement Required); Rear Bumper Left Molding: Broken (Replacement Required); Rear Bumper Right Molding: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+C-0094|||Title Absent|0|2575|||2400|0|
+C-0095|||Title Absent|0|1000|||1200|0|
+C-0092|Yes|Good|Title Absent|4000|4150|||4250|4|
+C-0093|Yes|Good|Title Absent|11500|12625|||9950|2|
+C-0096|Yes|Good|Title Absent|9500|15000|||8450|7|Front Center Armrest: Worn (Replacement Required)
+C-0101|||Title Absent|8000|6625|||5500|0|
+C-0102|||Title Absent|0|23875|||24350|0|
+C-0100|Yes|Good|Title Absent|35000|35675|||37500|10|Front Bumper Molding: Broken (Replacement Required); Right Front Mirror Housing: Broken (Replacement Required); Warning Light: Engine - On (Unacceptable)
+C-0103|||Title Absent|10000|10200|||9800|0|
+C-0104|||Title Absent|1500|2050|||1450|0|
+C-0109|||Title Absent|0|2025|||1550|0|
+C-0105|||Title Absent|17000|24975|||15600|0|
+C-0107|||Title Absent|0|975|||1500|0|
+C-0106|||Title Absent|0|3900|||2450|0|
+C-0110|||Title Absent|8000|9725|||8000|0|
+C-0108|||Title Absent|0|4825|||6100|0|
+D-0001|Yes|Good|At Auction|18000|20300|||15850|3|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+D-0008|Yes|Good|At Auction|6000|7450|||6450|11|Front Bumper: Broken (Replacement Required); Front Bumper: Severe Damage (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0004|Yes|Good|At Auction|14000|16550|||14100|3|Right Front Mirror Cover: Missing (Replacement Required)
+D-0005|Yes|Good|At Auction|9300|10025|||7300|19|Console Cover: Torn (6 To 7 Inches); Left Front Door Panel: Torn (9 To 10 Inches)
+D-0006|No|Good|At Auction|0|16550|||12750|8|Keys: Missing (Replacement Required); Lift Gate: Rust (> 12 Inches); Right Cover Reflectors: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0002|Yes|Good|At Auction|21000|25000|||19200|5|Tailgate: Inoperable (Repair Required)
+D-0007|Yes|Good|At Auction|15700|17225|||13550|8|Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0010|Yes|Good|At Auction|2900|1225|||3850|7|Front Bumper / Cover: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+D-0017|Yes|Good|At Auction|1600|6675|||2850|4|
+D-0019|Yes|Good|At Auction|7500|14450|||11400|11|Engine: Noise (Repair Required); Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Bumper Tow Hook Cover: Missing (Replacement Required)
+D-0021|Yes|Good|At Auction|1000|1300|||1400|22|Grille: Chrome - Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Mirror: Broken (Replacement Required); Lift Gate: Severe Damage (Replacement Required)
+D-0015|Yes|Good|At Auction|2200|5250|||3650|13|Battery: Inoperable (Repair Required); Front Bumper Cover Lower: Broken (Replacement Required); Left Pillar Trim Cover: Missing (Replacement Required); Right Pillar Trim Cover: Missing (Replacement Required)
+D-0020|Yes|Good|At Auction|4000|12150|||5400|6|Front Center Armrest: Broken (Replacement Required); Front Center Armrest: Worn (Replacement Required); Grille: Broken (Replacement Required); Warning Light: Abs - On (Unacceptable)
+D-0018|Yes|Good|At Auction|5000|6950|||5150|17|Front Bumper / Cover: Broken (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required); Right Front Fender Liner: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0016|Yes|Good|At Auction|2800|4775|||4750|21|Console Cover: Worn (Replacement Required); Front Bumper / Cover: Broken (Replacement Required); Headlining: Torn (> 12 Inches)
+D-0014|Yes|Damaged|At Auction|2200|4000|||3650|29|Engine: Noise (Repair Required); Left Front Door Handle: Missing (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rear Door Handle: Missing (Replacement Required)
+D-0029|Yes|Good|Title Absent|18500|23600|||18850|4|Left Front Mirror Housing: Broken (Replacement Required); Windshield: Cracked (> 12 Inches)
+D-0027|Yes|Good|At Auction|0|17050|||15650|5|Left Front Tire: Worn (Replacement Required); Lift Gate: Severe Damage (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Door Molding: Missing (Replacement Required)
+D-0023|Yes|Good|At Auction|5200|10325|||8300|15|Engine: Noise (Repair Required); Left Front Door: Severe Damage (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Quarter Panel: Severe Damage (Replacement Required)
+D-0026|Yes|Good|Title Absent|2600|1250|||4500|14|Center Brake Light: Broken (Replacement Required); Right Front Window: Broken (Replacement Required); Right Rear Cargo Door: Severe Damage (Replacement Required); Right Sliding Door Handle: Missing (Replacement Required)
+D-0024|Yes|Good|At Auction|9000|14125|||11250|22|Front Bumper / Cover: Severe Damage (Replacement Required); Grille: Broken (Replacement Required); Hood: Severe Damage (Replacement Required); Keys: Broken (Replacement Required)
+D-0025|Yes|Good|At Auction|3600|8200|||4500|7|Front Bumper: Broken (Replacement Required); Left Front Door Handle: Broken (Replacement Required); Windshield: Cracked (> 12 Inches)
+D-0022|Yes|Good|At Auction|2000|2600|||2650|14|Console Cover: Worn (Replacement Required); Left Front Tire: Worn (Replacement Required)
+D-0028|Yes|Good|Title Absent|0|5525|||9250|23|Left Fog Lamp: Cracked (Replacement Required); Left Headlight Housing: Broken (Replacement Required); Right Fog Lamp: Cracked (Replacement Required); Right Front Fender Liner: Broken (Replacement Required)
+D-0030|Yes|Good|At Auction|19500|20800|||18850|1|Right Front Tire: Gouged (Replacement Required)
+D-0041|Yes|Good|At Auction|6000|7875|||5600|2|Right Front Molding: Missing (Replacement Required)
+D-0031|Yes|Good|At Auction|25500|30275|||24850|2|
+D-0033|Yes|Good|At Auction|26000|29275|||23900|2|Left Front Tire: Worn (Replacement Required)
+D-0032|Yes|Good|At Auction|28000|33050|||23900|3|Windshield: Cracked (< 1/8 Inch)
+D-0036|Yes|Good|At Auction|0|12375|||10650|4|
+D-0034|Yes|Good|At Auction|11000|15875|||10650|7|Engine: Noise (Repair Required); Right Front Tire: Worn (Replacement Required)
+D-0040|Yes|Good|At Auction|16500|18875|||15300|14|
+D-0042|Yes|Good|At Auction|14000|16700|||15400|7|Left Front Tire: Worn (Replacement Required); Windshield: Cracked (> 12 Inches)
+D-0044|Yes|Good|At Auction|10000|11850|||11200|18|Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+D-0049|Yes|Good|At Auction|10500|12225|||10450|3|Windshield: Cracked (> 12 Inches)
+D-0047|Yes|Good|At Auction|7500|7625|||7550|17|Left Head Lamp: Cracked (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Head Lamp: Cracked (Replacement Required)
+D-0048|Yes|Good|At Auction|17500|18750|||16050|10|Warning Light: Abs - On (Unacceptable)
+D-0043|Yes|Good|At Auction|5000|8500|||6700|23|Left Front Tire: Worn (Replacement Required); Right Rocker Panel: Severe Damage (Replacement Required)
+D-0045|Yes|Good|At Auction|13000|17225|||13350|4|Rear Bumper / Cover: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0046|Yes|Good|At Auction|2000|5250|||3600|19|Brakes: Inoperable (Repair Required); Left Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required); Spare Tire: Missing (Replacement Required)
+D-0056|Yes|Good|At Auction|7500|7575|||6400|14|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Brake Light: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0051|No|Good|At Auction|0|13725|||13600|5|Right Front Tire: Torn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0052|Yes|Good|At Auction|15500|17250|||14500|6|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0057|Yes|Good|At Auction|22000|27825|||21700|7|Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Windshield: Cracked (> 12 Inches)
+D-0054|Yes|Good|At Auction|8500|13475|||9100|12|Front Bumper / Cover: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required); Warning Light: Abs - On (Unacceptable); Warning Light: Engine - On (Unacceptable)
+D-0053|Yes|Good|At Auction|8000|8675|||8500|12|Front Bumper / Cover: Broken (Replacement Required); Left Front Seat Cushion: Torn (6 To 7 Inches); Left Front Tire: Worn (Replacement Required); Right Front Fender Liner: Broken (Replacement Required)
+D-0050|Yes|Good|At Auction|8500|8900|||8050|16|Left Front Tire: Worn (Replacement Required); Right Cover Reflectors: Broken (Replacement Required); Right Front Mirror Housing: Broken (Replacement Required)
+D-0055|Yes|Good|At Auction|29000|32725|||24700|5|
+D-0059|Yes|Good|At Auction|15000|21700|||16400|2|Left Front Tire: Worn (Replacement Required)
+D-0067|Yes|Good|At Auction|13000|18200|||13250|8|Front Bumper: Broken (Replacement Required); Left Head Lamp: Broken (Replacement Required)
+D-0058|Yes|Good|At Auction|11500|12400|||11200|11|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Rear Bumper: Torn (9 To 10 Inches); Right Rear Tire: Worn (Replacement Required)
+D-0065|Yes|Good|At Auction|0|12550|||6650|7|Engine: Noise (Repair Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+D-0068|Yes|Good|At Auction|9500|16325|||13200|15|Front Bumper / Cover: Broken (Replacement Required); Left Front Center Cap: Missing (Replacement Required); Left Front Fender: Severe Damage (Replacement Required); Left Rear Wheel: Ok (Replacement Required)
+D-0066|Yes|Good|At Auction|6000|7150|||6400|13|Left Rear Tire: Worn (Replacement Required); Rear Bumper Molding: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0064|Yes|Good|At Auction|4000|5350|||3050|10|
+D-0063|Yes|Good|At Auction|7500|10575|||7550|20|Front Bumper / Cover: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Tail Light: Broken (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required)
+D-0076|||Title Absent|6500|4900|||3250|0|
+D-0075|||Title Absent|4100|2175|||1950|0|
+D-0073|Yes|Good|At Auction|13400|4075|||12300|17|Front Right Bumper / Cover: Broken (Replacement Required); Left Front Fender: Torn (2 To 3 Inches); Right Front Mirror Signal Lamp: Broken (Replacement Required);  (Replacement Required)
+D-0077|||Title Absent|7000|4000|||2050|0|
+D-0069|Yes|Good|At Auction|13800|20100|||14300|4|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0071|Yes|Good|At Auction|1200|7000|||1950|10|Dash / Panel: Broken (Replacement Required); Door Glass Tint: Front Right - Peeling (Replacement Required); Left Front Door Handle: Inoperable (Repair Required); Left Rear Door Handle: Inoperable (Repair Required)
+D-0074|Yes|Good|At Auction|37500|0|||37100|6|Left Rear Tire: Worn (Replacement Required); Right Front Molding: Dent(S) W / Paint Damage (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+D-0070|Yes|Good|At Auction|1000|1625|||1350|15|Front Bumper Cen. Molding: Missing (Replacement Required); Left Rocker Inner: Rust (Severe Damage); Right Bumper Sensors: Broken (Replacement Required); Right Head Lamp: Broken (Replacement Required)
+D-0080|||Title Absent|2800|5250|||1850|0|
+D-0078|||Title Absent|14000|16900|||16500|0|
+D-0081|||Title Absent|4500|3775|||2750|0|
+D-0079|||Title Absent|2900|3125|||1750|0|
+D-0084|||Title Absent|4500|3925|||2050|0|
+D-0082|||Title Absent|0|12800|||11850|0|
+D-0083|||At Auction|4000|4275|||4350|0|
+D-0085|Yes|Good|Title Absent|3801|4125|||3600|23|Front Bumper / Cover: Broken (Replacement Required); Left Front Fender: Severe Damage (Replacement Required); Left Head Lamp: Water Damage (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+D-0093|Yes|Good|At Auction|6000|7975|||9100|11|Front Bumper / Cover: Broken (Replacement Required); Front Bumper Reinforcement: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0088|Yes|Good|At Auction|8600|10725|||6600|8|Front Bumper / Cover: Broken (Replacement Required)
+D-0094|Yes|Good|At Auction|5300|2575|||5000|12|Right Front Tire: Worn (Replacement Required); Warning Light: Engine - On (Unacceptable)
+D-0089|Yes|Good|At Auction|6800|5050|||5400|12|Right Tail Light: Broken (Replacement Required)
+D-0087|Yes|Good|At Auction|5000|10450|||4550|7|Front Center Armrest: Torn (5 To 6 Inches)
+D-0090|Yes|Good|At Auction|15700|17250|||15950|5|
+D-0095|Yes|Good|At Auction|10500|16850|||12400|4|Right Brake Light: Broken (Replacement Required)
+D-0086|Yes|Good|At Auction|2000|1600|||2600|19|Left Front Tire: Worn (Replacement Required); Left Fr Seat Adj. Handle Trim: Broken (Replacement Required); Left Front Mirror Cover: Missing (Replacement Required); Right Tail Light: Broken (Replacement Required)
+D-0096|Yes|Good|At Auction|0|0|||8150|2|Keys: Missing (Replacement Required)
+D-0104|Yes|Good|Title Absent|7500|13300|||7300|3|Windshield: Cracked (> 12 Inches)
+D-0102|Yes|Good|Title Absent|0|12675|||6500|16|
+D-0097|Yes|Good|At Auction|10800|0|||9250|4|Windshield: Cracked (3 To 4 Inches)
+D-0103|Yes|Good|Title Absent|0|4300|||3650|17|Keys: Missing (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0099|Yes|Good|At Auction|7000|7100|||6600|10|Front Bumper / Cover: Broken (Replacement Required); Left Front Seat Molding: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+D-0100|Yes|Good|At Auction|8000|15000|||6500|17|Front Bumper / Cover: Broken (Replacement Required); Left Front Door Moulding: Missing (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Front Wheel Opening Mldg: Missing (Replacement Required)
+D-0098|Yes|Good|At Auction|11200|16050|||14650|14|Catalytic Converter: Missing (Replacement Required); Engine: Noise (Repair Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0111|Yes|Good|Title Absent|12500|13375|||12200|6|Keys: Missing (Replacement Required); Windshield: Cracked (> 12 Inches)
+D-0106|Yes|Good|Title Absent|17500|18700|||15850|5|
+D-0107|Yes|Good|At Auction|5300|9300|||4200|6|Right Rear Tire: Worn (Replacement Required); Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+D-0105|Yes|Good|At Auction|3500|5425|||2350|8|Right Front Wheel: Ok (Replacement Required); Right Sunvisor: Missing (Replacement Required)
+D-0112|Yes|Good|Title Absent|16000|15100|||15750|9|
+D-0108|Yes|Good|Title Absent|10300|10525|||9600|8|Front Bumper Cen. Grille-Scrn: Broken (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required); Windshield: Cracked (> 12 Inches)
+D-0110|Yes|Good|Title Absent|19400|19325|||17850|2|Windshield: Cracked (> 12 Inches)
+D-0109|Yes|Good|At Auction|15000|17300|||14650|18|Front Bumper: Broken (Replacement Required); Left Front Seat: Torn (6 To 7 Inches); Left Front Tire: Worn (Replacement Required); Left Fuel Door: Broken (Replacement Required)
+D-0114|Yes|Good|Title Absent|20200|20100|||19250|7|Right Front Tire: Worn (Replacement Required)
+D-0115|Yes|Good|Title Absent|10300|11175|||8350|1|Front Bumper / Cover: Broken (Replacement Required)
+D-0113|Yes|Good|Title Absent|23800|24125|||22800|4|
+D-0117|Yes|Good|At Auction|3500|5600|||3750|7|Front Bumper: Missing (Replacement Required); Warning Light: Engine - On (Unacceptable); Windshield: Cracked (5 To 6 Inches)
+D-0120|Yes|Good|At Auction|3800|5325|||3100|11|Front Bumper: Broken (Replacement Required); Left Front Door Handle Cap: Missing (Replacement Required); Rear Bumper: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+D-0119|Yes|Good|Title Absent|12000|13650|||10300|8|Tailgate Protective Cap: Broken (Replacement Required)
+D-0118|Yes|Good|At Auction|12000|11800|||8550|11|Engine: Noise (Repair Required)
+D-0116|Yes|Good|At Auction|30000|30450|||30000|11|Front Bumper / Cover: Broken (Replacement Required); Right Bed Side: Severe Damage (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Head Lamp: Broken (Replacement Required)
+D-0121|Yes|Good|Title Absent|1500|3425|||1250|6| (Replacement Required)
+D-0126|Yes|Good|Title Absent|6700|5000|||6450|10|Front Bumper / Cover: Broken (Replacement Required); Right Front Door: Severe Damage (Replacement Required); Right Front Mirror Housing: Broken (Replacement Required)
+D-0122|Yes|Good|Title Absent|6200|11775|||5900|6|Right Front Window: Cracked (Replacement Required); Right Quarter Molding: Missing (Replacement Required); Right Rear Tire: Missing (Replacement Required)
+D-0124|Yes|Good|Title Absent|5000|4650|||4950|21|Left Front Window: Broken (Replacement Required)
+E-0002|Yes|Good|At Auction|3503|4100|||2900|9|Front Bumper / Cover: Broken (Replacement Required); Lift Gate: Severe Damage (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required); Right Cover Lower: Broken (Replacement Required)
+D-0123|Yes|Good|Title Absent|17200|20550|||18850|6|Front Differential: Noise (Repair Required); Rear End / Differential: Noise (Repair Required)
+E-0003|Yes|Good|At Auction|2003|3825|||3600|26|Battery: Missing (Replacement Required); Left Bed Side: Cracked (2 To 3 Inches); Left Front Fender: Severe Damage (Replacement Required); Left Tail Light: Broken (Replacement Required)
+D-0125|Yes|Good|Title Absent|24400|29050|||24700|0|
+E-0009|Yes|Good|At Auction|3003|750|||1750|7|Engine: Noise (Repair Required); Front Bumper Cen. Grille-Scrn: Broken (Replacement Required); Front Bumper / Cover: Broken (Replacement Required); Left Front Mirror Cover: Missing (Replacement Required)
+E-0008|Yes|Good|At Auction|2203|2250|||1600|15|Left Fr Seat Adj. Handle Trim: Broken (Replacement Required); Rear Bumper / Cover: Cracked (4 To 5 Inches); Warning Light: Engine - On (Unacceptable)
+E-0010|Yes|Good|At Auction|2503|2275|||3600|20|Engine: Noise (Repair Required); Front Bumper Cover Lower: Broken (Replacement Required); Left Head Lamp: Water Damage (Replacement Required); Left Side Curtain Air Bag: Deployed (Replacement Required)
+E-0006|Yes|Good|At Auction|3303|3650|||2200|19|Front Bumper / Cover: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Fender Liner: Torn (> 12 Inches); Right Front Tire: Worn (Replacement Required)
+E-0005|Yes|Good|At Auction|3002|2275|||2900|10|Antenna: Broken (Replacement Required); Left Front Seat Cushion: Torn (> 12 Inches); Sun Roof: Broken (Replacement Required); Windshield: Cracked (> 12 Inches)
+E-0007|Yes|Good|At Auction|3503|3875|||3750|8|Left Tail Light: Broken (Replacement Required); Warning Light: Engine - On (Unacceptable)
+E-0011|Yes|Good|At Auction|5001|3750|||3850|7|
+E-0004|Yes|Good|At Auction|2803|1550|||2050|20|Front Bumper / Cover: Broken (Replacement Required); Keys: Missing (Replacement Required); Left Front Wheel Opening Mldg: Missing (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0014|Yes|Good|At Auction|14001|15300|||10900|3|
+E-0016|Yes|Good|At Auction|5001|5000|||2800|5|
+E-0018|Yes|Good|At Auction|25801|29625|||28200|3|
+E-0019|Yes|Good|At Auction|15901|16575|||16150|2|
+E-0015|Yes|Good|At Auction|22001|23225|||20700|2|
+E-0013|Yes|Good|At Auction|9001|8800|||8050|6|
+E-0017|Yes|Good|At Auction|15301|14200|||15400|3|Front Bumper Cover Lower: Broken (Replacement Required)
+E-0012|Yes|Good|At Auction|20001|22175|||20650|7|
+E-0036|Yes|Good|At Auction|8802|10900|||8600|5|
+E-0037|Yes|Good|At Auction|10702|6275|||4650|5|Windshield: Cracked (> 12 Inches)
+E-0034|Yes|Good|At Auction|8002|11925|||12600|15|Left Fog Lamp: Cracked (Replacement Required); Right Rear Door Molding: Broken (Replacement Required); Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+E-0033|Yes|Good|At Auction|7702|7475|||6300|20|Front Center Armrest: Torn (2 To 3 Inches); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+E-0031|Yes|Good|At Auction|2802|2150|||1750|20|Air Conditioner: Inoperable (Repair Required); Left Rear Tire: Worn (Replacement Required); Rear Bumper: Cracked (1 To 2 Inches); Right Front Tire: Worn (Replacement Required)
+E-0035|Yes|Good|At Auction|7002|17925|||15300|6|Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Windshield: Cracked (> 12 Inches)
+E-0032|Yes|Good|At Auction|4802|4350|||3500|10|Front Center Armrest: Worn (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0020|Yes|Good|At Auction|5801|4450|||4800|4|
+E-0039|Yes|Good|At Auction|13002|13775|||12650|6|Warning Light: Abs - On (Unacceptable)
+E-0040|Yes|Good|At Auction|12002|9825|||10550|8|Front Bumper / Cover: Broken (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+E-0045|Yes|Good|At Auction|5002|5075|||5550|19|Engine: Noise (Repair Required); Front Bumper / Cover: Broken (Replacement Required); Hood: Severe Damage (Replacement Required); Keys: Missing (Replacement Required)
+E-0038|Yes|Good|At Auction|11002|9250|||7500|13|Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required); Windshield: Cracked (> 12 Inches)
+E-0044|Yes|Good|At Auction|10002|8600|||11000|25|Front Bumper / Cover: Broken (Replacement Required); Left Tail Light: Broken (Replacement Required); Right Front Lower Control Arm: Broken (Replacement Required); Right Front Door: Severe Damage (Replacement Required)
+E-0043|Yes|Good|At Auction|12002|8975|||13600|7|Left Head Lamp: Cracked (Replacement Required); Left Tail Light: Cracked (Replacement Required); Right Front Mirror Signal Lamp: Water Damage (Replacement Required); Right Tail Light: Water Damage (Replacement Required)
+E-0041|Yes|Good|At Auction|4002|6175|||4450|15|Brakes: Inoperable (Repair Required); Left Front Tire: Worn (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+E-0042|Yes|Good|At Auction|12002|6350|||12100|7|
+E-0052|Yes|Good|At Auction|7502|8700|||5700|11|Front Valance: Broken (Replacement Required); Keys: Missing (Replacement Required)
+E-0053|Yes|Good|At Auction|9002|14425|||10400|12|Left Front Tire: Worn (Replacement Required); Right Fog Lamp: Cracked (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+E-0046|Yes|Good|At Auction|8002|10425|||6600|12|Brakes: Inoperable (Repair Required); Front Bumper Right Molding: Missing (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0048|Yes|Good|At Auction|9002|10800|||10450|8|
+E-0049|Yes|Good|At Auction|5002|4175|||5350|19|Front Bumper Cen. Molding: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Quarter Panel: Severe Damage (Replacement Required); Left Rear Door Handle: Missing (Replacement Required)
+E-0047|Yes|Good|At Auction|6002|8025|||4700|5|
+E-0051|Yes|Good|At Auction|3702|1675|||3450|9|Left Front Door: Severe Damage (Replacement Required); Left Rear Door: Severe Damage (Replacement Required)
+E-0050|Yes|Good|At Auction|3502|2450|||2300|10|Front Bumper / Cover: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required); Rear Bumper / Cover: Severe Damage (Replacement Required)
+E-0060|Yes|Good|At Auction|6002|5800|||5200|12|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Rear Bumper: Missing (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0055|Yes|Good|At Auction|6002|4925|||5950|16|Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0058|Yes|Good|At Auction|6002|6650|||4350|3|Sunroof Shade: Inoperable (Repair Required)
+E-0059|Yes|Good|At Auction|14002|11925|||11250|6|Front Bumper: Broken (Replacement Required); Left Head Lamp: Broken (Replacement Required); Right Front Mirror Housing: Broken (Replacement Required)
+E-0054|Yes|Good|At Auction|17002|18975|||17050|13|Left Front Seat Molding: Broken (Replacement Required); Left Front Tire: Gouged (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+E-0061|Yes|Good|At Auction|3202|4200|||2750|10|Left Front Door Moulding: Missing (Replacement Required); Windshield: Cracked (> 12 Inches)
+E-0056|Yes|Good|At Auction|11002|8950|||7000|14|Left Rear Tire: Worn (Replacement Required); Left Rear Wheel Opening Mldg: Broken (Replacement Required); Left Rocker Panel Molding: Missing (Replacement Required); Right Front Door Handle Cap: Missing (Replacement Required)
+E-0057|Yes|Good|At Auction|31002|29375|||33400|10|Left Rear Tire: Worn (Replacement Required); Right Front Fender Liner: Missing (Replacement Required); Right Front Fender: Severe Damage (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0063|Yes|Good|At Auction|6002|5075|||5200|9|Engine: Noise (Repair Required); Left Front Fender: Severe Damage (Replacement Required); Left Front Mirror Signal Lamp: Broken (Replacement Required); Windshield: Broken (Replacement Required)
+E-0062|Yes|Good|At Auction|7702|7600|||6150|8|Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0071|Yes|Good|At Auction|5302|5150|||3700|8|Left Rear Tire: Worn (Replacement Required); Motor Mount: Worn (Replacement Required); Rear Bumper: Torn (6 To 7 Inches); Right Rear Tire: Worn (Replacement Required)
+E-0067|Yes|Good|At Auction|7702|5125|||4750|4|Front Bumper Tow Hook Cover: Missing (Replacement Required); Windshield: Cracked (4 To 5 Inches)
+E-0069|Yes|Good|At Auction|3302|5575|||3450|9|Front Bumper: Broken (Replacement Required); Left Front Moulding: Broken (Replacement Required)
+E-0064|Yes|Good|At Auction|18002|14250|||14050|4|Left Rear Door: Severe Damage (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0068|Yes|Good|At Auction|8002|8275|||6300|22|Front Bumper / Cover: Broken (Replacement Required); Left Front Fender Liner: Missing (Replacement Required); Left Front Wheel Opening Mldg: Broken (Replacement Required); Rear Bumper Molding: Broken (Replacement Required)
+E-0066|Yes|Good|At Auction|4002|3250|||2750|24|Hood Release: Broken (Replacement Required); Left Front Kick Panel: Missing (Replacement Required); Rear Wiper Arm: Missing (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0079|Yes|Good|At Auction|10003|9125|||8000|6|Right Front Tire: Worn (Replacement Required)
+E-0084|||At Auction|5003|3675|||3850|5|Left Front Door Moulding: Missing (Replacement Required); Left Front Rain Shield: Broken (Replacement Required)
+E-0072|Yes|Good|At Auction|7802|5750|||6650|4|Front Valance: Broken (Replacement Required); Right Front Door: Severe Damage (Replacement Required)
+E-0078|Yes|Good|At Auction|7003|9500|||4650|10|Front Bumper / Cover: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+E-0081|Yes|Good|At Auction|2203|2325|||1800|18|Front Center Armrest: Worn (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Front Window: Inoperable (Repair Required); Left Quarter Molding: Broken (Replacement Required)
+E-0082|Yes|Good|At Auction|4003|5750|||4250|17|Console Cover: Torn (> 12 Inches); Engine: Noise (Repair Required); Glove Box: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0083|Yes|Good|At Auction|5003|1800|||4850|17|Center Brake Light: Water Damage (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required); Front Metal Bumper Chrome: Severe Damage (Replacement Required); Grille: Chrome - Broken (Replacement Required)
+E-0080|Yes|Good|At Auction|4003|8000|||6000|12|Left Fog Lamp: Cracked (Replacement Required); Right Fog Lamp: Cracked (Replacement Required)
+E-0087|Yes|Good|At Auction|202|525|||1700|11|
+E-0088|Yes|Good|At Auction|8003|8975|||7350|13|Front Bumper Cen. Grille-Scrn: Broken (Replacement Required); Front Bumper Tow Hook Cover: Missing (Replacement Required); Left Tail Light: Broken (Replacement Required); Rear End / Differential: Noise (Repair Required)
+E-0092|Yes|Good|At Auction|7003|5400|||5050|13|Front Bumper / Cover: Replaced (Substandard Repair); Left Quarter Panel: Severe Damage (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Door Molding: Broken (Replacement Required)
+E-0085|Yes|Good|At Auction|8803|10525|||8650|18|Console Cover: Torn (> 12 Inches); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0086|Yes|Good|At Auction|6803|18675|||10650|7|Rear Bumper Reinforcement: Broken (Replacement Required)
+E-0089|Yes|Good|At Auction|2003|3875|||3400|9|Front Bumper / Cover: Broken (Replacement Required)
+E-0090|Yes|Good|At Auction|4002|3250|||3300|11|Engine: Noise (Repair Required); Front Bumper / Cover: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Front Door Handle Cap: Missing (Replacement Required)
+E-0091|Yes|Good|At Auction|4002|3975|||3850|13|Front Bumper / Cover: Broken (Replacement Required); Front Center Armrest: Torn (5 To 6 Inches); Front Valance: Broken (Replacement Required); Left Front Fender: Severe Damage (Replacement Required)
+E-0100|Yes|Good|At Auction|8303|7500|||6950|7|Front Bumper: Broken (Replacement Required)
+E-0097|Yes|Good|At Auction|3503|3175|||3100|10|Front Bumper: Broken (Replacement Required); Left Front Fender: Severe Damage (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Door: Severe Damage (Replacement Required)
+E-0095|Yes|Good|At Auction|5003|4500|||4100|18|Left Front Tire: Torn (Replacement Required); Warning Light: Engine - On (Unacceptable)
+E-0094|Yes|Good|At Auction|7003|7650|||8250|17|Console Cover: Worn (Replacement Required); Right Pillar Trim Cover: Broken (Replacement Required)
+E-0099|Yes|Good|At Auction|5503|3725|||4700|17|Center Cup Holder: Broken (Replacement Required); Dash Cluster: Broken (Replacement Required); Front Bumper / Cover: Broken (Replacement Required); Left Front Door Applique: Broken (Replacement Required)
+E-0093|Yes|Good|At Auction|4503|3225|||4050|8|Left Rear Tire: Worn (Replacement Required)
+E-0098|Yes|Damaged|At Auction|1203|1000|||2000|15|Air Compressor: Inoperable (Repair Required); Engine: Noise (Repair Required); Front Bumper / Cover: Broken (Replacement Required); Left Front Fender: Severe Damage (Replacement Required)
+E-0096|Yes|Good|At Auction|3703|4850|||4400|15|Front Bumper / Cover: Broken (Replacement Required); Left Front Fender: Severe Damage (Replacement Required); Left Front Moulding: Broken (Replacement Required); Left Head Lamp: Cracked (Replacement Required)
+E-0107|Yes|Good|At Auction|12003|11350|||11500|10|Front Bumper / Cover: Broken (Replacement Required); Left Front Window: Missing (Replacement Required); Left Rear Window: Missing (Replacement Required); Right Front Tire: Worn (Replacement Required)
+E-0106|Yes|Good|At Auction|2803|3750|||1750|10|
+E-0102|Yes|Good|At Auction|15003|17025|||14700|4|
+E-0104|Yes|Good|At Auction|7003|8150|||6650|9|Front Bumper / Cover: Broken (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required); Left Front Fender: Severe Damage (Replacement Required); Right Rear Door: Severe Damage (Replacement Required)
+E-0105|Yes|Good|At Auction|2003|675|||1550|14|Right Front Tire: Worn (Replacement Required)
+E-0101|Yes|Good|At Auction|3503|3950|||2700|12|Left Front Seat Cushion: Torn (> 12 Inches); Left Fr Seat Adj. Handle Trim: Broken (Replacement Required); Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+E-0103|Yes|Good|At Auction|22003|23400|||19650|9|Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Windshield: Cracked (8 To 9 Inches)
+E-0108|Yes|Good|At Auction|8003|9325|||8950|5|Engine: Leak (Repair Required); Windshield: Cracked (> 12 Inches)
+E-0114|||Title Absent|7000|5375|||5250|0|
+E-0115|||Title Absent|9700|10800|||9850|0|
+E-0110|Yes|Good|At Auction|1504|975|||1800|15|Front Bumper / Cover: Broken (Replacement Required); Hood: Severe Damage (Replacement Required)
+E-0109|Yes|Good|At Auction|1004|350|||1200|15|Left Brake Light: Cracked (Replacement Required); Left Front Seat Cushion: Torn (1 To 2 Inches); Right Brake Light: Cracked (Replacement Required); Right Rear Window: Missing (Replacement Required)
+E-0116|||Title Absent|4900|6675|||4350|0|
+E-0112|Yes|Good|At Auction|5703|3475|||4800|16|Left Front Seat Cushion: Torn (2 To 3 Inches); Left Rear Door Panel: Missing (Replacement Required); Rear Bumper Step Pad: Multiple Scratches Heavy (Replacement Required); Warning Light: Engine - On (Unacceptable)
+E-0111|Yes|Good|At Auction|1003|575|||1350|20|Front Bumper / Cover: Broken (Replacement Required); Left Front Fender Liner: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required); Warning Light: Abs - On (Unacceptable)
+E-0113|Yes|Good|At Auction|5903|12750|||8850|23|Left Front Seat: Torn (> 12 Inches); Left Front Tire: Worn (Replacement Required); Warning Light: Abs - On (Unacceptable); Warning Light: Engine - On (Unacceptable)
+E-0120|||Title Absent|16500|12475|||13800|0|
+E-0117|||Title Absent|3500|1775|||2550|0|
+E-0122|||Title Absent|0|6925|||5500|0|
+E-0124|||Title Absent|0|6450|||4500|0|
+E-0123|||Title Absent|0|27275|||28900|0|
+E-0118|||Title Absent|4500|5325|||4400|0|
+E-0119|||Title Absent|10900|11475|||9350|0|
+E-0121|||Title Absent|30500|23150|||23200|0|
+E-0131|||Title Absent|12000|14175|||10400|0|
+E-0129|||Title Absent|12000|7025|||8550|0|
+E-0127|||Title Absent|11000|12400|||9350|0|
+E-0128|||Title Absent|7000|7675|||4850|0|
+E-0130|||Title Absent|7700|4800|||4250|0|
+E-0132|||Title Absent|7000|3450|||4600|0|
+E-0125|||Title Absent|4500|6625||||0|
+E-0126|Yes|Good|Title Absent|8500|7875|||8400|14|Left Rear Seat Adjustment Handle: Inoperable (Repair Required); Windshield: Cracked (> 12 Inches)
+E-0133|||Title Absent|26000|30725|||28450|0|
+E-0134|||Title Absent|5000|0|||4100|0|
+E-0138|||Title Absent|4200|2350|||2350|0|
+E-0136|||Title Absent|5500|5575|||3750|0|
+E-0137|||Title Absent|4800|2725|||2000|0|
+E-0135|||Title Absent|9000|8850|||6150|0|
+E-0140|||Title Absent|0|37400|||37300|0|
+E-0139|||Title Absent|3000|5925|||1100|1|Keys: Missing (Replacement Required)
+E-0142|||Title Absent|6500|7350|||5050|0|
+E-0144|||Title Absent|0|18800|||11150|0|
+E-0143|||Title Absent|0|3950|||3200|0|
+E-0141|||Title Absent|6500|5675|||4800|0|
+EB-0001|Yes|Good|Title Absent|32000|31450|||29150|9|
+EB-0002|Yes|Good|At Auction|25000|26425|||26200|2|
+EB-0003|Yes|Good|At Auction|19000|31625|||29200|5|Engine: Noise (Repair Required)
+E-0145|||Title Absent|0|1150|||1450|0|
+EB-0011|Yes|Good|Title Absent|0|18250|||12400|9|Windshield: Cracked (> 12 Inches)
+EB-0008|Yes|Good|At Auction|13000|13375|||11400|5|Engine: Noise (Repair Required); Right Front Tire: Worn (Replacement Required)
+EB-0004|Yes|Good|At Auction|22000|27550|||23450|6|Front Bumper / Cover: Broken (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+EB-0007|Yes|Good|At Auction|52500|39150|||41900|11|Drive Battery Prot Shield: Missing (Replacement Required); L -B- Pillar: Rust (Naaa Acceptable); Right Front Door Handle: Inoperable (Repair Required)
+EB-0009|Yes|Good|Title Absent|13000|13900|||13550|6|
+EB-0005|Yes|Good|At Auction|1300|8750|||6100|16|Front Bumper / Cover: Broken (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required); Left Front Seat Molding: Broken (Replacement Required); Left Quarter Panel: Severe Damage (Replacement Required)
+EB-0006|Yes|Good|At Auction|10000|13925|||10100|11|Console Cover: Torn (3 To 4 Inches); Left Front Window: Inoperable (Repair Required); Right Rear Tire: Worn (Replacement Required); Windshield: Cracked (6 To 7 Inches)
+EB-0010|Yes|Good|Title Absent|18000|20050|||16500|11|Left Front Door Handle Cap: Missing (Replacement Required); Windshield: Cracked (4 To 5 Inches)
+EB-0020|Yes|Good|Title Absent|27800|36075|||28750|12|
+EB-0012|Yes|Good|Title Absent|0|32925|||26850|8|Rear Bumper Step Pad: Bent (Replacement Required); Windshield: Cracked (> 12 Inches)
+EB-0013|Yes|Good|At Auction|0|6725|||3750|13|Right Tail Light: Broken (Replacement Required); Shifter Boot: Torn (3 To 4 Inches)
+EB-0014|Yes|Good|Title Absent|0|8000|||5400|9|Door Glass Tint: Front Left - Peeling (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+EB-0015|Yes|Good|Title Absent|27800|36075|||27650|7|Left Fuel Door: Broken (Replacement Required)
+EB-0017|Yes|Good|Title Absent|0|21075|||19250|7|Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Warning Light: Abs - On (Unacceptable); Warning Light: Engine - On (Unacceptable)
+EB-0016|Yes|Good|Title Absent|0|20900||||17|Left Rear Floor Panel: Torn (2 To 3 Inches); Right Rocker Panel Molding: Missing (Replacement Required); Warning Light: Engine - On (Unacceptable)
+EB-0021|Yes|Good|Title Absent|0|2725|||2250|15|Front Bumper / Cover: Broken (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required); Left Front Seat Molding: Broken (Replacement Required); Left Front Seat: Torn (4 To 5 Inches)
+EB-0024|Yes|Good|Title Absent|27400|34075|||26250|5|
+EB-0026|Yes|Good|Title Absent|27800|34400|||26550|3|
+EB-0028|Yes|Good|At Auction|0|10000|||5500|4|Engine: Noise (Repair Required)
+EB-0022|Yes||Title Absent|0|6050|||3950|3|Right Rear Tire: Worn (Replacement Required); Sunroof Shade: Broken (Replacement Required)
+EB-0023|Yes|Good|Title Absent|27800|36750|||27350|6|Center Brake Light: Cracked (Replacement Required)
+EB-0025|Yes|Good|Title Absent|27800|34400|||28850|4|
+EB-0027|Yes|Good|At Auction|0|11725|||8600|11|Front Bumper / Cover: Broken (Replacement Required); Keys: Missing (Replacement Required); Rear Bumper / Cover: Severe Damage (Replacement Required)
+EB-0029|Yes|Good|Title Absent|28100|33825|||29250|6|
+EB-0033|Yes|Good|Title Absent|49500|58925|||47300|2|Windshield: Cracked (> 12 Inches)
+EB-0035|Yes|Good|At Auction|46000|0|||46900|5|Warning Light: Engine - On (Unacceptable)
+EB-0030|Yes|Good|Title Absent|61300|64650|||63300|2|
+EB-0036|Yes|Good|Title Absent|41000|0|||41850|5|
+EB-0034|Yes|Good|Title Absent|56900|60950|||59150|1|
+EB-0032|Yes|Good|Title Absent|49000|52475|||48750|3|
+EB-0037|No|Good|Title Absent|1400|5200|||3150|13|Front Bumper / Cover: Broken (Replacement Required); Front Ornaments: Missing (Replacement Required); Keys: Missing (Replacement Required); Left Front Seat Cushion: Torn (9 To 10 Inches)
+EB-0031|Yes|Good|Title Absent|44700|47100|||47350|9|Headerpanel: Cracked (1 To 2 Inches); Windshield: Cracked (> 12 Inches)
+EC-0001|Yes|Good|At Auction|0|350|||1800|2|Left Rocker Inner: Rust (Severe Damage); Right Rear Floor Panel: Rust (Severe Damage)
+EB-0038|Yes|Good|Title Absent|0|3250|||4750|10|Left Fuel Door: Broken (Replacement Required); Windshield: Cracked (> 12 Inches)
+EB-0041|Yes|Good|Title Absent|0|2925|||2550|14|
+EB-0046|Yes|Good|At Auction|3800|5475|||4700|18|Engine: Noise (Repair Required); Front Bumper Cover Lower: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Fr Seat Adj. Handle Trim: Broken (Replacement Required)
+EB-0042|Yes|Good|Title Absent|0|2500|||2350|17|Front Bumper: Broken (Replacement Required); Grille: Broken (Replacement Required); Right Brake Light: Broken (Replacement Required)
+EB-0043|No|Good|Title Absent|0|3025|||2300|16|Left Front Tire: Worn (Replacement Required); Left Tail Light: Water Damage (Replacement Required); Left Front Mirror Cover: Missing (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+EB-0045|Yes|Good|At Auction|0|3575|||4100|15|Left Head Lamp: Water Damage (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+EB-0044|Yes|Good|At Auction|0|4475|||3750|19|Engine: Noise (Repair Required); Front Bumper Tow Hook Cover: Missing (Replacement Required); Left Front Mirror Housing: Broken (Replacement Required); Left Front Weather Strip: Torn (Replacement Required)
+EC-0012|||Title Absent|0|4550|||3350|0|
+EC-0013|||Title Absent|0|6300|||5000|0|
+EC-0011|||Title Absent|0|4075|||3100|0|
+EC-0004|Yes|Good|At Auction|0|3000|||3550|0|
+EC-0002|Yes|Good|At Auction|0|500|||1600|0|
+EC-0003|Yes|Good|At Auction|0|600|||1500|1|
+EC-0005|Yes|Good|At Auction|500|1100|||1100|1|Left Rear Tire: Worn (Replacement Required)
+EC-0015|Yes|Good|Title Absent|26000|25100|||26200|3|
+EC-0018|||Title Absent|11000|8800|||10150|0|
+EC-0016|||Title Absent|38000|31600|||33050|0|
+EC-0019|||Title Absent|3900|1975|||1900|0|
+EC-0023|Yes|Good|Title Absent|0|6600|||4400|4|Front Bumper: Replaced (Substandard Repair)
+EC-0024|Yes|Good|Title Absent|0|23975|||21850|4|
+EC-0021|Yes|Good|Title Absent|0|14025|||9100|7|Warning Light: Engine - On (Unacceptable)
+EC-0022|Yes|Good|Title Absent|0|5575|||2200|6|Rear Bumper: Broken (Replacement Required)
+EC-0020|Yes|Good|Title Absent|0|10075|||8500|10|Front Bumper: Severe Damage (Replacement Required); Hood: Severe Damage (Replacement Required); Left Head Lamp: Cracked (Replacement Required); Rear Bumper: Cracked (> 12 Inches)
+EC-0030|||Title Absent|0|3600|||2900|0|
+EC-0025|Yes|Good|Title Absent|0|12175|||10400|2|
+EC-0027|Yes|Good|Title Absent|0|7075|||4050|5|
+EC-0028|Yes|Good|Title Absent|0|13500|||11550|2|
+EC-0029|Yes|Good|Title Absent|0|0|||16200|5| (Replacement Required)
+EC-0032|Yes|Good|Title Absent|4000|6700|||4600|10|Left Fr Seat Adj. Handle Trim: Broken (Replacement Required); Right Front Door Handle: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required); Spare Tire: Missing (Replacement Required)
+EC-0031|Yes|Good|Title Absent|10000|14925|||12850|10|Left Front Tire: Worn (Replacement Required); Right Front Fender: Severe Damage (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+EC-0026|Yes|Good|Title Absent|0|19075|||7750|6|Left Front Seat: Torn (1 To 2 Inches)
+EC-0048|||Title Absent|0|6300|||5300|0|
+EC-0049|||Title Absent|0|6350|||5450|0|
+ED-0001|||Title Absent|1500|2125|||1600|0|
+EC-0045|||Title Absent|5000|3475|||3250|0|
+EC-0034|Yes|Good|Title Absent|6000|2500|||3450|10|Front Bumper / Cover: Severe Damage (Replacement Required); Grille: Broken (Replacement Required); Right Front Mirror Housing: Broken (Replacement Required); Right Front Wheel Cover: Missing (Replacement Required)
+EC-0043|Yes||Title Absent|7500|6300|||6600|15|Center Brake Light: Broken (Replacement Required); Right Brake Light: Broken (Replacement Required); Right Rocker Panel: Severe Damage (Replacement Required); Windshield: Cracked (> 12 Inches)
+EC-0033|Yes|Good|Title Absent|7000|1700|||3500|18|Center Console Trim Panel: Worn (Replacement Required); Dash / Panel: Worn (Replacement Required); Dash: Worn (Replacement Required); Deck Lid Latch: Inoperable (Repair Required)
+EC-0047|||Title Absent|0|7700|||5100|0|
+ED-0003|||Title Absent|0|1700|||1600|0|
+ED-0005|||Title Absent|1600|725|||1400|0|
+ED-0002|Yes|Good|Title Absent|0|24750|||19900|1|
+ED-0004|||Title Absent|6000|7000|||5500|0|
+ED-0007|||Title Absent|2890|24250|||22900|0|
+ED-0009|Yes|Good|Title Absent|26000|23575|||21000|3|
+ED-0008|Yes|Good|Title Absent|30500|30450|||28600|1|
+ED-0006|Yes|Good|Title Absent|9000|11675|||8100|4|Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+ED-0012|||Title Absent|2300|2650|||1950|0|
+ED-0016|||Title Absent|7500|7225|||6050|0|
+ED-0013|||Title Absent|2700|2200|||1100|0|
+ED-0015|||Title Absent|6000|5200|||3850|0|
+ED-0010|||Title Absent|0|625|||1150|0|
+ED-0018|Yes|Good|At Auction|8505|9425|||9400|7|Engine: Noise (Repair Required); Warning Light: Engine - On (Unacceptable)
+ED-0017|Yes|Good|At Auction|3505|3125|||3650|22|Front Bumper / Cover: Broken (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required); Left Hood Strut: Worn (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required)
+ED-0011|Yes|Good|Title Absent|0|6550|||3450|7|Front Bumper: Severe Damage (Replacement Required); Windshield: Cracked (> 12 Inches)
+ED-0021|||At Auction|3000|5350|||3500|0|
+ED-0025|||Title Absent|11000|4300|||7100|0|
+ED-0024|||Title Absent|12000|15900|||16200|0|
+ED-0020|Yes|Good|At Auction|13505|15575|||13600|10|Engine: Noise (Repair Required); Right Rear Tire: Worn (Replacement Required); Transmission: Inoperable (Repair Required)
+ED-0023|||Title Absent|0|5925|||6050|0|
+ED-0026|||Title Absent|12000|8175|||9650|0|
+ED-0019|Yes|Good|At Auction|2400|3150|||1600|12|Left Fog Lamp: Broken (Replacement Required)
+ED-0022|Yes|Good|Title Absent|8500|8775|||7200|32|Front Emblem: Missing (Replacement Required); Grille: Chrome - Cracked (1/8 To 1/2 Inch); Spare Tire: Missing (Replacement Required)
+ED-0034|||Title Absent|7500|5950|||5400|0|
+ED-0032|||Title Absent|0|4450|||3150|0|
+ED-0030|||Title Absent|4000|4475|||3350|0|
+ED-0031|||Title Absent|0|12475|||4800|0|
+ED-0028|||Title Absent|1200|2175|||1200|0|
+EE-0001|Yes|Good|Title Absent|8000|11425|||6000|3|Right Front Center Cap: Missing (Replacement Required)
+ED-0029|||Title Absent|0|1500|||1600|0|
+ED-0027|Yes|Good|Title Absent|1000|900|||1200|11|
+EE-0009|||Title Absent|0|11050|||10550|0|
+EE-0004|Yes|Good|Title Absent|6000|11025|||7400|7|
+EE-0002|Yes|Good|Title Absent|1500|3825|||2500|7|Dash / Panel: Cracked (Replacement Required); Warning Light: Engine - On (Unacceptable)
+EE-0006|Yes|Good|Title Absent|0|8550|||6700|11|Front Bumper / Cover: Severe Damage (Replacement Required); Left Quarter Molding: Multiple Scratches Heavy (Replacement Required); Right Quarter Molding: Multiple Scratches Heavy (Replacement Required); Windshield: Cracked (> 12 Inches)
+EE-0003|Yes|Good|Title Absent|22000|22900|||13500|1|
+EE-0007|Yes|Good|Title Absent|0|1550|||3600|18|Front Bumper / Cover: Broken (Replacement Required); Front Center Armrest: Worn (Replacement Required); Left Front Seat: Torn (> 12 Inches); Left Head Lamp: Water Damage (Replacement Required)
+EE-0005|Yes|Good|Title Absent|0|19225|||21450|18|Dash: Worn (Replacement Required); Left Quarter Molding: Multiple Scratches Heavy (Replacement Required); Windshield: Cracked (> 12 Inches)
+EE-0008|Yes|Good|Title Absent|11000|13700|||7750|3|
+EE-0010|||Title Absent|0|1950|||1400|0|
+EE-0011|||Title Absent|0|6075|||4700|0|
+EE-0013|||Title Absent|0|4600|||3400|0|
+EE-0014|||Title Absent|0|6875|||4900|0|
+EE-0012|Yes|Good|Title Absent|9500|10075|||9350|6|Hood: Cracked Paint (> 12 Inches)
+EE-0015|||Title Absent|0|3300||||0|
+EE-0018|Yes|Good|Title Absent|12000|8000|||6850|1|
+EE-0017|Yes|Good|Title Absent|0|1950|||2200|9|Spoiler: Missing (Replacement Required)
+EE-0020|Yes|Good|Title Absent|0|5425|||3250|17|Grille: Broken (Replacement Required); Left Front Window: Inoperable (Repair Required); Right Rear Door Molding: Missing (Replacement Required); Windshield: Cracked (> 12 Inches)
+EF-0004|Yes|Good|Title Absent|0|3900|||2800|12|Front Bumper / Cover: Broken (Replacement Required); Grille: Broken (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+EE-0021|Yes|Good|Title Absent|20000|22925|||18450|3|
+EF-0003|Yes|Good|Title Absent|0|4925|||6250|10|
+EE-0022|Yes|Good|Title Absent|1500|1600|||1100|12|Front Bumper / Cover: Broken (Replacement Required); Left Front Door Handle: Broken (Replacement Required); Left Head Lamp: Broken (Replacement Required)
+EF-0002|Yes|Good|Title Absent|0|350|||1450|26|Deck Lid: Cracked Paint (> 12 Inches); Front Bumper / Cover: Broken (Replacement Required); Left Front Fender: Cracked Paint (> 12 Inches); Left Front Tire: Worn (Replacement Required)
+EE-0019|Yes|Good|Title Absent|0|12475|||11850|18|Antenna: Missing (Replacement Required); Front Bumper Cover Upper: Broken (Replacement Required); Front Metal Bumper Chrome: Severe Damage (Replacement Required)
+EF-0001|Yes|Good|Title Absent|0|2750|||3400|18|Grille: Broken (Replacement Required); Right Front Wheel: Ok (Replacement Required); Right Head Lamp: Broken (Replacement Required)
+EF-0014|||At Auction|19500|16900|||15400|0|
+EF-0012|||Title Absent|0|4725|||7100|0|
+EF-0020|||At Auction|11000|13250|||10300|0|
+EF-0015|||At Auction|9000|7850|||7150|0|
+EF-0018|||At Auction|17500|20125|||16450|0|
+EF-0017|Yes|Good|Title Absent|13000|13100|||12300|11|Left Front Mirror Housing: Broken (Replacement Required); Left Mirror: Cracked (> 12 Inches)
+EF-0016|Yes|Good|At Auction|8000|10550|||6650|12|Front Bumper: Broken (Replacement Required); Rear Bumper: Cracked Paint (> 12 Inches)
+EF-0019|||At Auction|9500|10800|||10500|0|
+EF-0022|||At Auction|8000|8225|||6100|0|
+EF-0028|||At Auction|16800|16100|||14000|0|
+EF-0027|||At Auction|11500|11000|||10550|0|
+EF-0024|||Title Absent|14500|14700|||15700|0|
+EF-0025|||At Auction|15000|15825|||17250|0|
+EF-0023|||At Auction|6500|5500|||4100|0|
+EF-0026|||At Auction|6000|7450|||5350|0|
+EF-0021|||At Auction|6000|7250|||4400|0|
+EF-0029|||At Auction|6800|6750|||6800|0|
+EF-0030|Yes|Good|At Auction|43000|43875|||39400|3|Antenna: Missing (Replacement Required)
+EF-0034|Yes|Good|At Auction|8500|12450|||7150|8|Center Console Trim Panel: Missing (Replacement Required)
+EF-0035|Yes||At Auction|8000|9025|||6950|7|Warning Light: Engine - On (Unacceptable)
+EF-0037|Yes|Good|At Auction|22500|19975|||21300|5|Air Conditioner: Inoperable (Repair Required); Front Bumper / Cover: Cracked (1 To 2 Inches); Right Front Tie Down: Torn (1 To 2 Inches)
+EF-0032|Yes|Good|At Auction|10500|0|||12550|10|Frt Washer Reservoir Cap: Broken (Replacement Required)
+EF-0036|Yes|Good|At Auction|18000|20175|||18750|3|Grille: Broken (Replacement Required)
+EF-0033|Yes|Good|At Auction|31000|34750|||32650|4|
+EF-0042|Yes|Good|At Auction|3000|4300|||4450|9|Engine: Leak (Repair Required)
+EF-0041|Yes|Good|At Auction|13000|18100|||10400|6|Glove Box Door: Worn (Replacement Required); Left Rear Door Lock: Missing (Replacement Required)
+EF-0044|Yes|Good|At Auction|2000|2550|||1850|13|Engine: Noise (Repair Required); Keys: Missing (Replacement Required); Left Door Handle (Interior): Worn (Replacement Required); Left Front Tire: Worn (Replacement Required)
+EF-0045|Yes|Good|At Auction|6500|9025|||7800|12|Air Conditioner: Inoperable (Repair Required); Right Front Tire: Worn (Replacement Required); Windshield: Cracked (> 12 Inches)
+EF-0043|Yes|Good|At Auction|10000|14850|||10800|11|Engine: Noise (Repair Required); Front Bumper / Cover: Broken (Replacement Required); Grille: Chrome - Cracked (1/2 To 1 Inch); Right Head Lamp: Broken (Replacement Required)
+EF-0046|Yes|Good|At Auction|8500|13650|||8750|9|Left Front Seat: Torn (3 To 4 Inches)
+EF-0039|Yes|Good|At Auction|3000|3250|||2550|16|Antenna: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+EF-0038|Yes|Good|At Auction|25000|32950|||24650|9|Left Front Fender Liner: Missing (Replacement Required); Right Rear Tire: Worn (Replacement Required); Windshield: Cracked (7 To 8 Inches)
+EF-0048|Yes|Good|At Auction|6000|5825|||4350|17|Console Cover: Torn (6 To 7 Inches); Engine: Noise (Repair Required)
+F-0004|Yes|Good|Title Absent|23000|19975||||10|Left Front Tire: Worn (Replacement Required)
+EF-0049|Yes|Good|At Auction|3500|10425|||6800|10|Engine: Noise (Repair Required); Front Bumper: Broken (Replacement Required); Grille: Broken (Replacement Required); Lift Gate: Broken (Replacement Required)
+F-0005|Yes|Good|Title Absent|44500|59075|||36700|2|
+EF-0047|Yes|Good|At Auction|8500|7200|||6350|9|Front Valance: Broken (Replacement Required); Left Head Lamp: Cracked (Replacement Required); Right Head Lamp: Cracked (Replacement Required)
+F-0002|Yes|Good|At Auction|2000|4625|||3150|24|Front Bumper / Cover: Broken (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+F-0001|Yes|Good|At Auction|1500|150|||1300|21|Left Front Fender Liner: Broken (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+F-0003|Yes|Good|At Auction|2000|2925|||1750|20|Lift Gate: Cracked (2 To 3 Inches)
+F-0007|||Title Absent|34000|32550|||30450|0|
+F-0012|Yes|Good|At Auction|13000|15025|||12250|7|Front Bumper / Cover: Broken (Replacement Required); Windshield: Cracked (> 12 Inches)
+F-0006|Yes|Good|At Auction|11500|13050|||9200|3|
+F-0008|||Title Absent|33000|30450|||34450|0|
+F-0013|Yes|Good|At Auction|12500|14700|||10350|5|Front Bumper Cen. Molding: Broken (Replacement Required)
+F-0009|Yes|Good|At Auction|21500|24025|||21450|9|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+F-0011|Yes|Good|At Auction|13000|15400|||10450|5|Left Front Seat Belt Buckle: Cracked (Replacement Required)
+F-0010|Yes|Good|At Auction|17500|20025|||16400|6|Right Cover Reflectors: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+F-0018|||Title Absent|20000|25900|||19500|0|
+F-0016|||Title Absent|28500|19700|||25750|0|
+F-0021|Yes|Good|At Auction|10000|12550|||9450|3|
+F-0015|Yes|Good|At Auction|11000|11600|||8500|8|
+F-0017|Yes|Good|Title Absent|22000|26400|||20750|2|
+F-0014|Yes|Good|At Auction|12500|12900|||10550|7|Right Front Tire: Worn (Replacement Required)
+F-0020|Yes|Good|At Auction|10500|8975|||6950|6|
+F-0019|Yes|Good|At Auction|10500|9200|||8450|11|Rack And Pinion Assembly: Leak (Repair Required); Right Brake Light: Cracked (Replacement Required)
+F-0026|Yes|Good|At Auction|9000|8325|||6700|6|
+F-0023|Yes|Good|At Auction|9500|10950|||8400|12|Right Front Tire: Worn (Replacement Required); Right Rear Door: Severe Damage (Replacement Required); Right Rear Tire: Worn (Replacement Required); Right Rocker Panel Molding: Dent(S) W / Paint Damage (Replacement Required)
+F-0029|Yes|Good|Title Absent|109000|80975|||75400|2|
+F-0025|Yes|Good|At Auction|9000|9225|||7550|7|Front Valance: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+F-0028|Yes|Good|Title Absent|17500|20125|||16450|2|
+F-0022|Yes|Good|At Auction|10000|9975|||7400|6|
+F-0024|Yes|Good|At Auction|9000|6250|||6050|11|Front Bumper: Cracked (7 To 8 Inches); Left Rear Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+F-0027|Yes|Good|At Auction|6500|7200|||7300|15|Engine: Leak (Repair Required); Left Tail Light: Cracked (Replacement Required); Right Fog Lamp: Melted (Replacement Required); Right Tail Light: Broken (Replacement Required)
+F-0030|||Title Absent|17000|14125|||15200|0|
+F-0035|Yes|Good|At Auction|4500|6150|||3450|6|Front Bumper Cen. Molding: Missing (Replacement Required); Right Front Wheel Cover: Missing (Replacement Required)
+F-0032|Yes|Good|At Auction|6000|6300|||3900|6|
+F-0033|Yes|Good|At Auction|5500|7175|||4950|9|
+F-0031|Yes|Good|At Auction|6500|5600|||4600|13|Left Front Seat Cushion: Torn (4 To 5 Inches); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+F-0034|Yes|Good|At Auction|5000|5900|||4550|8|Right Quarter Panel: Severe Damage (Replacement Required); Right Rear Door: Severe Damage (Replacement Required)
+F-0036|Yes|Good|At Auction|3500|2825|||2750|21|Left Front Tire: Worn (Replacement Required); Rear Bumper: Broken (Replacement Required)
+F-0037|Yes|Good|At Auction|5000|8250|||3700|11|Front Bumper: Replaced (Substandard Repair); Right Front Tire: Worn (Replacement Required); Warning Light: Engine - On (Unacceptable); Warning Light: Srs - On (Unacceptable)
+F-0038|Yes|Good|Title Absent|0|26350|||23750|14|Left Door Handle (Interior): Worn (Replacement Required); Left Rear Inter. Door Handle: Worn (Replacement Required); Right Rear Inter. Door Handle: Worn (Replacement Required); Windshield: Cracked (5 To 6 Inches)
+F-0040|Yes|Good|At Auction|14500|17050|||14400|10|Engine: Noise (Repair Required); Rear Main Seal: Leak (Repair Required); Windshield: Cracked (> 12 Inches)
+F-0043|Yes|Good|At Auction|8500|11975|||8350|12|Front Bumper / Cover: Broken (Replacement Required); Keys: Missing (Replacement Required); Right Front Fender: Severe Damage (Replacement Required)
+F-0039|Yes|Good|At Auction|9500|13800|||7550|14|
+F-0042|Yes|Good|At Auction|10000|10275|||9000|12|Front Bumper / Cover: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+F-0041|Yes|Good|At Auction|11000|12325|||11150|11|Left Rear Tire: Worn (Replacement Required)
+F-0045|Yes|Good|At Auction|6500|8275|||6450|18|Front Bumper / Cover: Broken (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+F-0044|Yes|Good|At Auction|6500|9525|||6050|3|Rear End / Differential: Noise (Repair Required)
+F-0047|Yes|Good|At Auction|23000|26250|||19150|5|
+F-0046|Yes|Good|At Auction|10000|14400|||9450|9|Front Bumper / Cover: Broken (Replacement Required)
+F-0050|Yes|Good|At Auction|4000|8800|||6000|14|Emergency Brake: Worn (Replacement Required); Rack And Pinion Assembly: Worn (Replacement Required); Rear Bumper / Cover: Cracked Paint (> 12 Inches); Transmission: Noise (Repair Required)
+F-0048|Yes|Good|At Auction|6500|6475|||5050|6|Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+F-0049|Yes|Good|At Auction|6000|7275|||4850|14|Front Bumper: Broken (Replacement Required); Rear Bumper: Broken (Replacement Required)
+F-0051|Yes|Good|At Auction|3500|4750|||3750|9|Battery: Inoperable (Repair Required); Left Front Door Handle Cap: Missing (Replacement Required); Transmission: Inoperable (Repair Required)
+F-0052|Yes|Good|At Auction|2500|3900|||3300|9|Left Quarter Panel: Severe Damage (Replacement Required); Warning Light: Engine - On (Unacceptable)
+F-0053|Yes|Good|Title Absent|13500|10400|||10400|10|Left Front Interior Mirror Cover: Missing (Replacement Required); Muffler: Missing (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+F-0055|||Title Absent|12500|8475|||8900|0|
+F-0058|||Title Absent|12000|9275|||5350|0|
+F-0057|Yes|Good|At Auction|13000|12325|||12100|7|Rear Metal Bumper Painted: Severe Damage (Replacement Required); Right Bed Side: Severe Damage (Replacement Required)
+F-0060|Yes|Good|At Auction|9000|18075|||6250|6|
+F-0054|Yes|Good|At Auction|9000|12925|||7650|9|
+F-0061|Yes|Good|At Auction|9000|10200|||9950|12|Front Bumper / Cover: Broken (Replacement Required); Left Rear Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+F-0056|Yes|Good|At Auction|15500|18725|||11650|7|Right Front Tire: Worn (Replacement Required)
+F-0059|Yes|Good|At Auction|9500|11425|||8900|10|Engine: Noise (Repair Required); Front Bumper: Broken (Replacement Required); Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+F-0067|||Title Absent|12000|12250||||0|
+F-0068|||Title Absent|11000|6950|||7650|0|
+F-0064|Yes|Good|At Auction|8000|12200|||13050|5|Serpentine Belt: Missing (Replacement Required); Vacuum Pump: Inoperable (Repair Required); Warning Light: Abs - On (Unacceptable)
+F-0069|Yes|Damaged|Title Absent|11000|8150|||7550|12|Front Bumper: Broken (Replacement Required); Left Front Door Panel: Worn (Replacement Required); Warning Light: Engine - On (Unacceptable)
+F-0062|Yes|Good|At Auction|8500|7700|||5900|10|Rear Bumper Step Pad: Broken (Replacement Required)
+F-0063|No|Good|At Auction|8500|15375|||9750|12|Front Bumper Cen. Molding: Multiple Scratches Heavy (Replacement Required); Front Bumper Right Molding: Dent(S) W / Paint Damage (Replacement Required); Left Front Marker Lamp: Broken (Replacement Required); Right Tail Light: Cracked (Replacement Required)
+F-0066|Yes|Good|At Auction|7500|9000|||7050|6|Right Brake Light: Cracked (Replacement Required); Turbo: Worn (Replacement Required)
+F-0065|Yes|Good|At Auction|7500|9675|||6400|11|Left Head Lamp: Water Damage (Replacement Required); Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+F-0071|Yes|Good|At Auction|6000|5250|||7350|11|Left Fuel Door: Broken (Replacement Required); Rear End / Differential: Noise (Repair Required); Right Tail Light: Water Damage (Replacement Required)
+F-0076|Yes|Good|At Auction|5000|4650|||4300|11|Front Bumper / Cover: Broken (Replacement Required); Grille: Broken (Replacement Required); Right Fog Lamp: Broken (Replacement Required); Right Front Fender: Severe Damage (Replacement Required)
+F-0075|Yes|Good|At Auction|5000|5875|||4750|16|Grille: Missing (Replacement Required); Left Front Tire: Worn (Replacement Required); Rear Bumper: Broken (Replacement Required); Right Front Fender: Severe Damage (Replacement Required)
+F-0072|Yes|Good|At Auction|5500|7325|||5550|12|Front Bumper / Cover: Broken (Replacement Required); Hood: Severe Damage (Replacement Required); Left Front Door: Severe Damage (Replacement Required); Left Front Fender: Severe Damage (Replacement Required)
+F-0070|Yes|Good|At Auction|6500|8225|||7250|20|Left Front Tire: Worn (Replacement Required); Oil Pan: Leak (Repair Required); Right Fog Lamp: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required)
+F-0077|Yes|Good|At Auction|5000|7350|||5250|17|Front Bumper / Cover: Missing (Replacement Required); Left Front Fender Liner: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rear Trim Panel: Missing (Replacement Required)
+F-0073|Yes|Good|At Auction|5500|7175|||4600|11|Front Bumper: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rocker Panel: Severe Damage (Replacement Required); Rear Bumper: Cracked Paint (2 To 3 Inches)
+F-0074|Yes|Good|At Auction|5500|5550|||5550|13|
+F-0080|||Title Absent|11000|8325|||7800|0|
+F-0083|Yes|Good|At Auction|4000|3100|||4200|18|Engine: Leak (Repair Required); Left Rear Tire: Worn (Replacement Required); Rear Bumper: Torn (> 12 Inches); Right Front Tire: Worn (Replacement Required)
+F-0085|Yes|Good|At Auction|3500|7125|||3350|8|Right Front Tire: Worn (Replacement Required); Turbo: Noise (Repair Required)
+F-0081|Yes|Good|At Auction|4000|2950|||2900|11|Odometer Display: Inoperable (Repair Required); Warning Light: Abs - On (Unacceptable); Warning Light: Srs - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+F-0079|Yes|Good|At Auction|4500|4725|||3950|12|Air Conditioner: Inoperable (Repair Required); Engine: Noise (Repair Required); Left Rear Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required)
+F-0084|Yes|Good|At Auction|4000|4875|||4100|10|Engine: Noise (Repair Required); Left Front Door: Severe Damage (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required); Right Cover Lower: Broken (Replacement Required)
+F-0082|Yes|Good|At Auction|4000|8075|||5900|13|Front Bumper: Broken (Replacement Required); Rear Bumper: Cracked (2 To 3 Inches); Right Front Tire: Worn (Replacement Required); Windshield: Cracked (> 12 Inches)
+F-0078|Yes|Good|At Auction|5000|9350|||5600|11|Right Front Tire: Worn (Replacement Required)
+F-0092|||Title Absent|10000|12925|||10450|0|
+F-0093|||Title Absent|6500|3050|||2450|0|
+F-0090|Yes|Good|At Auction|2500|2300|||2150|6|Front Bumper: Broken (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+F-0086|Yes|Good|At Auction|3500|3325|||3000|14|Front Bumper Cover Lower: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Front Tire: Worn (Replacement Required);  (Replacement Required)
+F-0088|Yes|Good|At Auction|3000|2075|||2500|15|Left Front Door Handle: Missing (Replacement Required); Rear End / Differential: Noise (Repair Required); Right Front Door Handle Cap: Missing (Replacement Required)
+F-0087|Yes|Good|At Auction|3500|3875|||3000|10|Front Bumper / Cover: Broken (Replacement Required); Left Front Fender: Severe Damage (Replacement Required); Turbo: Noise (Repair Required); Warning Light: Engine - On (Unacceptable)
+F-0089|Yes|Good|At Auction|3000|3525|||2600|18|Alternator / Generator: Inoperable (Repair Required); Front Bumper / Cover: Broken (Replacement Required)
+F-0091|Yes|Good|At Auction|2500|6075|||4500|23|Climate Display / Touch Screen: Broken (Replacement Required); Left Front Door: Severe Damage (Replacement Required); Left Mirror: Broken (Replacement Required); Left Quarter Panel: Severe Damage (Replacement Required)
+F-0094|||Title Absent|9000|6000|||5250|0|
+F-0101|||Title Absent|7500|5700|||3850|0|
+F-0099|||Title Absent|7500|5325|||3800|0|
+F-0098|||Title Absent|7500|5375|||4900|0|
+F-0100|||Title Absent|7000|5650|||3500|0|
+F-0096|||Title Absent|8000|4950|||3450|0|
+F-0097|||Title Absent|8000|6750|||6100|0|
+F-0095|||Title Absent|9000|9675|||7400|0|
+F-0105|||Title Absent|5000|2675|||1850|0|
+F-0109|||Title Absent|4400|3850|||3000|0|
+F-0103|||Title Absent|5500|5850|||4300|0|
+F-0108|||Title Absent|14000|15700|||9950|0|
+F-0106|||Title Absent|5000|5300|||3650|0|
+F-0107|||Title Absent|4500|5825|||3050|0|
+F-0102|||Title Absent|6500|7575|||5950|0|
+F-0104|||Title Absent|5000|5250|||5400|0|
+F-0116|||Title Absent|9500|8825|||6000|0|
+F-0117|||Title Absent|8300|10075||||0|
+F-0110|||Title Absent|3200|2425|||1900|0|
+F-0115|||Title Absent|10000|13750|||9700|0|
+F-0113|Yes|Good|Title Absent|13000|14575|||11900|4|Right Front Molding: Missing (Replacement Required); Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+F-0112|||Title Absent|15000|21125|||18550|1|Warning Light: Engine - On (Unacceptable)
+F-0111|Yes|Good|Title Absent|15000|18700|||14600|5|Warning Light: Engine - On (Unacceptable)
+F-0114|Yes|Good|Title Absent|10500|12150|||5700|3|Front Center Armrest: Worn (Replacement Required); Right Mirror: Missing (Replacement Required)
+F-0118|||Title Absent|8000|7975|||6850|0|
+F-0123|||Title Absent|7000|6050|||3650|0|
+F-0119|||Title Absent|8000|12850|||11150|0|
+F-0121|||Title Absent|7700|6400|||4450|0|
+F-0124|Yes|Good|Title Absent|6000|0|||11250|11|Left Front Seat: Worn (Replacement Required); Right Front Mirror Housing: Broken (Replacement Required); Warning Light: Engine - On (Unacceptable)
+F-0125|Yes|Good|Title Absent|5500|9350|||6200|5|
+F-0120|||Title Absent|7800|8300|||6350|0|
+F-0122|Yes|Damaged|Title Absent|7500|13700|||11000|4|Windshield: Cracked (5 To 6 Inches)
+F-0127|||Title Absent|4500|3925|||2200|0|
+F-0130|||Title Absent|3000|2750|||2350|0|
+F-0129|||Title Absent|3500|1300|||1750|0|
+F-0126|Yes|Good|Title Absent|5000|5100|||1800|3|
+F-0131|||Title Absent|3000|2500|||3050|0|
+F-0132|Yes|Good|Title Absent|14500|17150|||14650|7|Front Bumper / Guard: Missing (Replacement Required); Tailgate Molding: Missing (Replacement Required); Warning Light: Engine - On (Unacceptable)
+F-0133|Yes|Good|Title Absent|14500|22525|||18550|12|Front Center Armrest: Torn (> 12 Inches); Warning Light: Engine - On (Unacceptable); Windshield: Cracked (> 12 Inches)
+F-0128|Yes|Good|Title Absent|4500|10500|||2650|12|Left Front Door Applique: Cracked (> 12 Inches); Left Front Door Wind. Molding: Missing (Replacement Required); Left Head Lamp: Broken (Replacement Required)
+F-0134|||Title Absent|12000|12800|||12450|0|
+F-0139|||Title Absent|16000|14800|||12850|0|
+F-0140|||Title Absent|14800|11200|||9350|0|
+F-0137|||Title Absent|6500|5925|||5350|0|
+F-0141|Yes|Good|Title Absent|13000|14125|||10300|6|Windshield: Cracked (> 12 Inches)
+F-0138|||Title Absent|5500|7200|||5650|0|
+F-0136|Yes|Good|Title Absent|8500|11600|||8250|4|Front Center Armrest: Worn (Replacement Required)
+F-0135|Yes|Good|Title Absent|10500|12525|||9400|3|Front Bumper Cen. Molding: Missing (Replacement Required)
+PS-0001|No|Good|At Auction|500|0||||0|
+RV-0001|Yes|Good|Title Absent|7000|0||||5|L Cab Side Molding: Broken (Replacement Required); Left Rocker Panel Molding: Broken (Replacement Required); R Cab Side Molding: Broken (Replacement Required); Right Rocker Panel Molding: Broken (Replacement Required)
+RV-0003|Yes|Good|Title Absent|6500|0||||2|
+RV-0002|Yes|Good|At Auction|10000|0||||1|
+T-0003|||Title Absent|0|1375|||1300|0|
+T-0002|||Title Absent|0|2825|||1950|0|
+PS-0002|No|Good|At Auction|1200|0||||0|
+T-0001|No|Good|At Auction|0|11100|||13000|18|Airbag: Front Left - Deployed (Replacement Required); Front Bumper / Cover: Broken (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required); Grille: Broken (Replacement Required)
+T-0008|No|Good|Title Absent|5780|0||||4|Hood: Cracked (5 To 6 Inches); Right Fog Lamp: Cracked (Replacement Required); Windshield: Cracked (11 To 12 Inches)
+T-0010|||Title Absent|0|4600|||4000|0|
+T-0007|||Title Absent|5000|2200|||2050|0|
+T-0015|No|Good|At Auction|0|1450|||2250|0|
+T-0005|||Title Absent|0|3975|||3100|0|
+T-0004|||Title Absent|0|2500|||1250|0|
+T-0016|No|Good|Title Absent|5400|8150|||5400|8|Glove Box Door: Missing (Replacement Required)
+T-0009|Yes|Good|Title Absent|3500|2625|||1850|0|
+T-0496|No|Good|At Auction|5004|7475|||5800|8|Front Bumper: Missing (Replacement Required); Grille: Missing (Replacement Required); Left Front Moulding: Missing (Replacement Required); Right Front Molding: Missing (Replacement Required)
+T-0020|No|Good|At Auction|0|3175|||1350|0|
+T-0019|No|Good|At Auction|0|0|||4500|1|
+T-0018|No|Good|At Auction|4005|7475|||5950|5|
+T-0499|No|Good|At Auction|1504|5300|||2300|21|Airbag: Front Left - Deployed (Replacement Required); Front Bumper / Cover: Severe Damage (Replacement Required); Hood: Severe Damage (Replacement Required); Keys: Missing (Replacement Required)
+T-0021|No|Good|Title Absent|15000|39425|||31900|6|Right Front Door Handle: Broken (Replacement Required)
+T-0500|No|Good|At Auction|3509|4425|||4250|6|Engine: Inoperable (Repair Required)
+T-0497|No|Good|At Auction|909|3225|||2650|12|Engine: Inoperable (Repair Required); Front Bumper / Cover: Broken (Replacement Required); Hood: Severe Damage (Replacement Required); Left Front Tire: Worn (Replacement Required)
+T-0504|No|Good|At Auction|7009|15950|||14200|2|Front Bumper / Cover: Broken (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required)
+T-0507|No|Good|At Auction|3000|6425|||6600|26|Airbag: Front Left - Deployed (Replacement Required); Airbag: Front Right - Deployed (Replacement Required); Front Bumper Cen. Molding: Broken (Replacement Required); Front Bumper Cover Upper: Broken (Replacement Required)
+T-0503|No|Good|At Auction|1509|3900|||2500|5|Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+T-0505|No|Good|At Auction|2009|3300|||2550|23|Front Bumper / Cover: Broken (Replacement Required); Left Front Fender Liner: Missing (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+T-0502|No|Good|At Auction|1509|2375|||2250|27|Left Front Tire: Worn (Replacement Required); Rear Bumper / Cover: Broken (Replacement Required); Right Front Tire: Worn (Replacement Required); Right Rear Wheel Opening Mldg: Broken (Replacement Required)
+T-0501|No|Good|At Auction|1509|2700|||2050|12|Engine: Inoperable (Repair Required); Left Front Mirror Housing: Broken (Replacement Required); Left Front Tire: Worn (Replacement Required); Right Rear Tire: Worn (Replacement Required)
+T-0506|No|Good|At Auction|1500|4025|||2850|15|Front Bumper Cover Lower: Broken (Replacement Required); Rear Bumper / Cover: Cracked Paint (> 12 Inches); Warning Light: Engine - On (Unacceptable)
+T-0510|No|Good|At Auction|1600|0|||4200|11|Brakes: Inoperable (Repair Required); Catalytic Converter: Missing (Replacement Required); Dash: Broken (Replacement Required); Front Bumper Left Molding: Broken (Replacement Required)
+T-0519|No|Good|At Auction|3500|3225|||6100|9|Front Bumper / Cover: Broken (Replacement Required); Keys: Missing (Replacement Required); Left Front Fender: Severe Damage (Replacement Required); Right Front Fender: Severe Damage (Replacement Required)
+T-0520|No|Good|At Auction|5000|6725|||6000|2|
+T-0511|Yes|Good|At Auction|8000|10825|||11700|1|
+T-0517|No|Good|Title Absent|0|14725|||18200|3|Keys: Missing (Replacement Required)
+T-0516|Yes|Good|At Auction|0|6650|||4800|17|Battery: Inoperable (Repair Required); Left Front Carpet: Worn (Replacement Required); Left Front Tire: Side Wall Bulge (Replacement Required); Left Front Tire: Worn (Replacement Required)
+T-0514|No|Good|Title Absent|0|5900|||3900|9|Transmission: Inoperable (Repair Required); Warning Light: Engine - On (Unacceptable)
+T-0518|No|Good|At Auction|14600|19125|||15250|11|Left Rear Door Molding: Missing (Replacement Required); Left Rear Tire: Worn (Replacement Required); Transmission: Inoperable (Repair Required)
+T-0515|No|Good|At Auction|0|5475|||4150|7|Transmission: Inoperable (Repair Required)
+T-0527|Yes||At Auction|5000|0||||2|Engine: Inoperable (Repair Required); Spark Plugs: Missing (Replacement Required)
+T-0523|Yes|Good|At Auction|8000|14550|||9700|5|Engine: Inoperable (Repair Required); Left Rear Door: Severe Damage (Replacement Required); Windshield: Broken (Replacement Required)
+T-0521|No|Good|At Auction|22000|17975|||22000|15|Battery: Inoperable (Repair Required); Engine: Inoperable (Repair Required); Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+T-0522|No|Good|At Auction|5000|8175|||5900|14|Battery: Missing (Replacement Required); Front Bumper Cover Lower: Broken (Replacement Required); Left Front Seat Cushion: Torn (5 To 6 Inches); Right Front Mirror Signal Lamp: Broken (Replacement Required)
+T-0524|No|Good|Title Absent|0|3975|||3350|17|Front Bumper / Cover: Broken (Replacement Required); Front Emblem: Broken (Replacement Required); Left Front Fender: Severe Damage (Replacement Required)
+T-0526|Yes|Good|At Auction|1400|1800|||2000|16|Hood Latch: Broken (Replacement Required); Right Head Lamp: Cracked (Replacement Required)
+T-0525|No|Good|At Auction|0|1575|||1850|6|Engine: Inoperable (Repair Required); Front Bumper: Severe Damage (Replacement Required); Keys: Missing (Replacement Required); Right Head Lamp: Cracked (Replacement Required)
+T-0530|No|Good|Title Absent|0|3950|||2950|15|Engine: Inoperable (Repair Required); Front Bumper / Cover: Broken (Replacement Required); Keys: Missing (Replacement Required); Right Front Tire: Worn (Replacement Required)
+T-0557|||Title Absent|3000|10625|||9750|0|
+T-0531|No|Good|Title Absent|0|3250|||3800|12|Front Valance: Broken (Replacement Required); Keys: Missing (Replacement Required); Left Front Tire: Worn (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+T-0553|No|Good|At Auction|12500|17275|||16550|7|Center Console: Missing (Replacement Required); Keys: Missing (Replacement Required); Left Front Seat: Missing (Replacement Required); Left Rear Tire: Worn (Replacement Required)
+T-0551|No|Good|At Auction|2000|2875|||2650|14|Engine: Inoperable (Repair Required); Front Bumper: Broken (Replacement Required)
+T-0552|No|Good|At Auction|3500|7950|||8600|18|Engine: Inoperable (Repair Required); Front Bumper Cover Lower: Missing (Replacement Required); Left Rocker Panel Molding: Dent(S) W / Paint Damage (Replacement Required); Lower Engine Splash Shield: Broken (Replacement Required)
+TR-0001|Yes|Good|At Auction|1500|0||||0|
+T-0550|No|Good|At Auction|1500|4500|||4400|11|Engine: Inoperable (Repair Required); Front Bumper / Cover: Broken (Replacement Required); Right Tail Light: Broken (Replacement Required)
