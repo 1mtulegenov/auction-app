@@ -1,0 +1,5 @@
+ANA|B-0009|2022|Chevrolet|Tahoe|RST|GRAY|79283|
+ANA|B-0010|2015|Ford|Focus|SE|WHITE|94476|
+ANA|F-0300|2026|Jeep|Grand|Cherokee Laredo|WHITE|1498|
+ANA|C-0197|2015|Jeep|Renegade|Trailhawk|RED|92864|4.4
+ANA|F-0301|2024|Nissan|Pathfinder|Rock Creek|BLACK|38484|

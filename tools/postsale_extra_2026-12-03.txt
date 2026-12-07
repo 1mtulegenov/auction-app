@@ -65,3 +65,4 @@ AAH|B-0132|2019|Toyota|Corolla|LE|GRAY|82757|
 AAH|C-0039|2022|Toyota|Highlander|XLE|WHITE|144948|
 AAH|A-0009|2019|Toyota|Highlander|XLE|BLACK|138301|
 AAH|E-0146|2013|Toyota|Highlander|4dr I4 (Natl)|GRAY|130439|
+AAH|V-0002|2024|Mercedes-Benz|C-Class||WHITE|24277|
