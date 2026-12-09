@@ -1,0 +1,414 @@
+1-0005|Green Light Drive|Fleet Lease Disposal
+1-0003|As-Is|Fleet Lease Disposal
+1-0006|As-Is|Fleet Lease Disposal
+1-0007|Green Light Drive; Hail Damage; Caution Transmission|Fleet Lease Disposal
+1-0004|As-Is|Fleet Lease Disposal
+1-0008|Green Light Drive|Fleet Lease Disposal
+1-0001|As-Is|Fleet Lease Disposal
+1-0002|As-Is|Fleet Lease Disposal
+1-0019|As-Is|Flexco Fleet Lease Exchange Company
+1-0013|Green Light - Caution Differential|Flexco Fleet Lease Exchange Company
+1-0018|As-Is|Flexco Fleet Lease Exchange Company
+1-0014|Green Light|Flexco Fleet Lease Exchange Company
+1-0010|As-Is|Fleet Lease Disposal
+1-0015|Green Light - Caution Engine|Flexco Fleet Lease Exchange Company
+1-0017|As-Is|Flexco Fleet Lease Exchange Company
+1-0016|As-Is|Flexco Fleet Lease Exchange Company
+1-0021|As-Is; Decals|Flexco Fleet Lease Exchange Company
+1-0025|As-Is|Flexco Fleet Lease Exchange Company
+1-0023|As-Is; Structural|Flexco Fleet Lease Exchange Company
+1-0022|As-Is|Flexco Fleet Lease Exchange Company
+1-0024|As-Is; Decals|Flexco Fleet Lease Exchange Company
+1-0027|As Is; Decals|Flexco Fleet Lease Exchange Company
+1-0020|As-Is|Flexco Fleet Lease Exchange Company
+1-0026|As Is|Flexco Fleet Lease Exchange Company
+1-0033|Green Light|U-Haul Fleet Sales
+1-0028|As-Is|Flexco Fleet Lease Exchange Company
+1-0030|Green Light|
+1-0029|Green Light Drive; Diesel|
+1-0036|As-Is|
+1-0034|As-Is|
+1-0031|As-Is|
+1-0032|As Is; Exempt|
+1-0040|As-Is; Exempt|Advanced Remarketing Services
+1-0053|As Is; Structural; X Police|
+1-0052|As-Is; Structural; X-Police|
+1-0051|As-Is; Structural,Airbags Deployed|
+1-0037|As-Is|InvesTex Credit Union
+1-0041|As-Is|
+1-0039|As Is; Exempt|Advanced Remarketing Services
+1-0050|As-Is; Ex Police, Structural|
+1-0057|As-Is; Exempt|
+1-0054|As-Is; Structural; X-Police|
+11-0003|As-Is|Durrett Motor Company
+1-0058|As-Is|
+1-0055|As-Is; Structural; X Police; Decals|
+1-0056|As-Is; Structural; X-Police|
+11-0002|As Is|Durrett Motor Company
+11-0005|As-Is; Structural|Durrett Motor Company
+11-0006|As-Is|Durrett Motor Company
+11-0011|As-Is|
+11-0012|As-Is; Structural|
+11-0025|As-Is; Structural|Mainland Investment
+11-0026|As-Is|Mainland Investment
+11-0007|As-Is; Structural|Durrett Motor Company
+11-0014|As-Is|
+11-0013|As-Is; Structural|
+11-0031|As-Is|Mainland Investment
+11-0028|As-Is|Mainland Investment
+11-0030|As-Is|Mainland Investment
+11-0032|As-Is|Mainland Investment
+11-0027|As-Is|Mainland Investment
+11-0029|As-Is|Mainland Investment
+11-0033|As-Is; Structural|Mainland Investment
+11-0034|As-Is; Structural|Mainland Investment
+11-0037|As Is|Emmons Autoplex
+11-0035|As-Is, Exempt; Structural Per Autocheck|Mainland Investment
+11-0038|As Is|Emmons Autoplex
+11-0041|As Is, Exempt; Prev Theft Reported On History Report|Emmons Autoplex
+11-0040|As Is, Exempt|Emmons Autoplex
+11-0036|As Is|Emmons Autoplex
+11-0042|As-Is; Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+11-0039|As Is|Emmons Autoplex
+11-0045|As Is; Exempt|
+11-0046|Green Light Drive - Caution Tpms|
+11-0059|As-Is; Structural|
+11-0055|As Is|Mi Tierra Auto Sales
+11-0057|As-Is; Structural; Exempt|
+11-0044|As-Is; Exempt; Prev Reported As Insurance Loss No Arb|
+11-0056|As-Is; Structural, Salvage|
+11-0058|As-Is; Structural|
+11-0068|Green Light Drive; Exempt|
+11-0065|As-Is|
+11-0060|As-Is; Structural|
+11-0064|As-Is|
+11-0067|As-Is|
+11-0066|As-Is; Structural Per Autocheck|
+11-0069|As-Is; Exempt|
+11-0070|Green Light Drive; Exempt|
+11-0077|Green Light Drivetrain Guarantee|
+11-0074|As-Is; Prev Titled/Registered To An Insurance Company No Arb|
+11-0071|As-Is; Exempt|
+11-0078|As-Is|
+11-0073|Green Light Drivetrain Guarantee; Structural; Prev Vehicle Reported As Total Loss No Arb|
+11-0072|As-Is|
+11-0075|As-Is|
+11-0076|As-Is; Structural|
+11-0084||
+11-0081|As-Is; Cng|
+11-0083|As-Is|
+11-0089|As-Is; Exempt; 4x4; Diesel|
+11-0079|As-Is; Structural|
+11-0080|As-Is; Structural|
+11-0082|As-Is; Structural|
+11-0090|As-Is|
+11-0091|As-Is|
+11-0095|Green Light Drivetrain Guarantee|
+11-0096|As-Is; Rebuilt Salvage No Arb|
+11-0094|As-Is; Diesel. Hail. Structural|
+11-0092|As-Is; Structural|
+11-0093|As Is; Prev Reported As Insurance Loss No Arb; Exempt|
+11-0098|As-Is|
+11-0099|As-Is; Structural|
+22-0002|Green Light|Holman Remarketing
+22-0001|As-Is; 14000# Gvwr. Mechanics Truck. Liftmoore 3200rel Hoist.|Holman
+22-0003|Green Light; Caution Engine|Holman Remarketing
+22-0005|Green Light; Caution Engine|Holman Remarketing
+22-0004|Green Light|Holman Remarketing
+22-0008|Green Light|Holman Remarketing
+22-0006|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0007|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0009|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0013|Green Light Drive - Caution Engine|Holman Remarketing
+22-0010|Green Light|Holman Remarketing
+22-0011|Green Light|Holman Remarketing
+22-0014|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0012|Green Light; Abs Lt|Holman Remarketing
+22-0016|Green Light|Holman Remarketing
+22-0015|As-Is|Holman Remarketing
+22-0027|Green Light|Holman Remarketing
+22-0025|As-Is|Holman Remarketing
+22-0024|Green Light|Holman Remarketing
+22-0018|Green Light (Caution Engine)|Holman Remarketing
+22-0026|As-Is|Holman Remarketing
+22-0028|Green Light; Structural|Holman Remarketing
+22-0017|Green Light|Holman Remarketing
+22-0023|Green Light; Structural. Caution Engine|Holman Remarketing
+22-0034|Green Light|Holman Remarketing
+22-0037|Green Light|Holman Remarketing
+22-0031|Green Light|Holman Remarketing
+22-0036|Green Light; Caution Differential|Holman Remarketing
+22-0033|Green Light; Structural.Abs Lt|Holman Remarketing
+22-0038|Green Light (Caution Engine); Stolen|Holman Remarketing
+22-0035|Green Light|Holman Remarketing
+22-0030|Green Light; Caution Engine|Holman Remarketing
+22-0041|As-Is|Holman Remarketing
+22-0044|As-Is; Structural Per Autocheck; Nam|Holman Remarketing
+22-0039|As-Is|Holman Remarketing
+22-0046|As-Is; Frame Damage Per Autocheck|Holman Remarketing
+22-0042|Green Light|Holman Remarketing
+22-0040|Green Light|Holman Remarketing
+22-0045|Green Light; Caution Engine|Holman Remarketing
+22-0043|Naaa Silver Certified|Holman Remarketing
+22-0048|Green Light Drive|Holman Remarketing
+22-0047|As-Is|Holman Remarketing
+22-0052|As-Is; Structural; Exempt|Holman Remarketing
+22-0050|Green Light; Key Pocket In Glove Box|Holman Remarketing
+22-0054|As-Is; Structural Per Autocheck; Hail|Holman Remarketing
+22-0053|Green Light Drive; 4x4,; Diesel|Holman Remarketing
+22-0051|Naaa Silver Certified|Holman Remarketing
+22-0049|Green Light|Holman Remarketing
+22-0062|Green Light Drive|Holman Remarketing
+22-0059|As-Is|Holman Remarketing
+22-0061|Green Light Drive; Structural|Holman Remarketing
+22-0055|Green Light (Caution Engine)|Holman Remarketing
+22-0058|As-Is|Holman Remarketing
+22-0056|Green Light (A/C Issue)|Holman Remarketing
+22-0060|As-Is, Deployed Airbag Passenger And Wheel; Structural; Salvage Title No Arb|Holman Remarketing
+22-0057|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0068|As-Is; Exempt|Holman Remarketing
+22-0069|As-Is|Holman Remarketing
+22-0073|As Is; Structural; Stolen|Holman Remarketing
+22-0065|As-Is|Holman Remarketing
+22-0074|As-Is|Holman Remarketing
+22-0066|As-Is; Structural Per Autocheck; Exempt|Holman Remarketing
+22-0063|As Is|Holman Remarketing
+22-0064|As-Is|Holman Remarketing
+22-0078|As-Is|Holman Remarketing
+22-0077|As-Is; Structural|Holman Remarketing
+22-0082|As-Is|Holman Remarketing
+22-0076|As-Is; Prev Theft Reported On History Report|Holman Remarketing
+22-0084|As Is; Structural|Holman Remarketing
+22-0083|As-Is|Holman Remarketing
+22-0081|As-Is|Holman Remarketing
+22-0075|As-Is|Holman Remarketing
+22-0093|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0092|As-Is; Structural|Holman Remarketing
+22-0086|As-Is|Holman Remarketing
+22-0085|As Is|Holman Remarketing
+22-0094|Green Light Drivetrain Guarantee; Structural|Holman Remarketing
+22-0091|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0090|As Is|Holman Remarketing
+22-0095|As-Is; Structural|Holman Remarketing
+3-0004|Naaa Silver Certified|Exeter Finance Corp
+3-0009|Naaa Silver Certified|Exeter Finance Corp
+3-0003|Naaa Silver Certified|Exeter Finance Corp
+3-0006|Naaa Silver Certified|Exeter Finance Corp
+3-0007|Naaa Silver Certified|Exeter Finance Corp
+3-0008|Naaa Silver Certified|Exeter Finance Corp
+3-0002|Naaa Silver Certified|Exeter Finance Corp
+3-0005|Naaa Silver Certified|Exeter Finance Corp
+3-0011|Naaa Silver Certified|Exeter Finance Corp
+3-0015|Naaa Silver Certified|Exeter Finance Corp
+3-0017|Naaa Silver Certified|Exeter Finance Corp
+3-0016|Naaa Silver Certified|Exeter Finance Corp
+3-0014|Naaa Silver Certified|Exeter Finance Corp
+3-0013|Naaa Silver Certified|Exeter Finance Corp
+3-0010|Naaa Silver Certified|Exeter Finance Corp
+3-0012|Naaa Silver Certified; Aftermarket Suspension|Exeter Finance Corp
+3-0026|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0025|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0018|Naaa Silver Certified|Exeter Finance Corp
+3-0030|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0029|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0020|Naaa Silver Certified|Exeter Finance Corp
+3-0019|Naaa Silver Certified|Exeter Finance Corp
+3-0028|Select 3day Guarantee Engine And Transmission; Hail|Exeter Finance Corp
+3-0037|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0035|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0031|Select 3day Guarantee Engine And Transmission; Structural|Exeter Finance Corp
+3-0032|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0038|Select 3day Guarantee Engine And Transmission; Structural Per Autocheck|Exeter Finance Corp
+3-0033|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0034|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0036|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0046|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0048|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0042|Select 3day Guarnatee Engine And Transmission; Hail|Exeter Finance Corp
+3-0039|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0047|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0041|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0040|Select 3day Guarantee Engine And Transmission; Structural,Decals|Exeter Finance Corp
+3-0043|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0066|Greenlight Caution Engine; Structural; Prev Theft Reported On History Report|Exeter Finance Corp
+3-0049|Select 3day Guarnatee Engine And Transmission|Exeter Finance Corp
+3-0050|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0053|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0054|Select 3day Guarantee Engine And Transmission|Exeter Finance Corp
+3-0059|Select 3day Guarantee Engine And Transmission; Structural|Exeter Finance Corp
+3-0056|Select 3day Guarantee Engine And Transmission; Aftermarket Exhaust|Exeter Finance Corp
+3-0064|Green Light - Caution Engine|Exeter Finance Corp
+3-0073|Green Light - Caution Engine; Vehicle Reported As Theft Recovery|Exeter Finance Corp
+3-0080|Green Light; Structural. Caution Emission|Exeter Finance Corp
+3-0078|Green Light; Caution Exhaust|Exeter Finance Corp
+3-0075|Green Light; Structural.Caution Engine|Exeter Finance Corp
+3-0076|Green Light - Caution Engine|Exeter Finance Corp
+3-0070|Green Light - Caution 4x4|Exeter Finance Corp
+3-0067|Green Light Drive - Caution Engine|Exeter Finance Corp
+3-0077|Green Light - Caution Emission|Exeter Finance Corp
+3-0085|Green Light - Caution Engine; Structural|Exeter Finance Corp
+3-0087|Green Light - Brake Lt.|Exeter Finance Corp
+3-0081|Green Light; Caution Engine; Prev Taxi|Exeter Finance Corp
+3-0090|Green Light - Caution Engine; Structural|Exeter Finance Corp
+3-0091|Green Light - Caution Engine|Exeter Finance Corp
+3-0089|Green Light|Exeter Finance Corp
+3-0083|Green Light - Caution Engine; Hail|Exeter Finance Corp
+3-0088|Green Light - Caution Trans; Aftermarket Exhaust|Exeter Finance Corp
+3-0098|Green Light - Caution Engine|Exeter Finance Corp
+3-0094|Green Light - Caution Engine|Exeter Finance Corp
+3-0097|Green Light - Caution Engine|Exeter Finance Corp
+3-0095|Green Light - Caution Engine; Structural|Exeter Finance Corp
+3-0093|Green Light; Structural.Caution Adas|Exeter Finance Corp
+3-0092|Green Light|Exeter Finance Corp
+3-0096|Green Light - Engine Noise|Exeter Finance Corp
+3-0099|Green Light - Caution Trans|Exeter Finance Corp
+3-0105|Green Light; Prev Theft Reported On History Report|Exeter Finance Corp
+3-0107|As-Is|Exeter Finance Corp
+3-0117|As-Is|Exeter Finance Corp
+3-0110|As-Is|Exeter Finance Corp
+3-0118|As-Is|Exeter Finance Corp
+3-0113|As-Is|Exeter Finance Corp
+3-0116|As-Is; Structural; Prev Titled/Registered To An Insurance Company No Arb|Exeter Finance Corp
+3-0114|As-Is; Tmu|Exeter Finance Corp
+3-0119|As-Is; Structural|Exeter Finance Corp
+3-0121|Green Light; Caution Engine|Exeter Finance Corp
+3-0123|As-Is|Exeter Finance Corp
+3-0120|As-Is|Exeter Finance Corp
+3-0124|As-Is|Exeter Finance Corp
+3-0126|As-Is; Structural|Exeter Finance Corp
+3-0122|As-Is|Exeter Finance Corp
+3-0125|As-Is|Exeter Finance Corp
+3-0127|As-Is|Exeter Finance Corp
+3-0128|As-Is|Exeter Finance Corp
+3-0130|As-Is|Exeter Finance Corp
+3-0131|As-Is; Structural|Exeter Finance Corp
+3-0133|As-Is|Exeter Finance Corp
+3-0134|As-Is|Exeter Finance Corp
+3-0129|As-Is|Exeter Finance Corp
+3-0132|As-Is|Exeter Finance Corp
+3-0142|As-Is|Exeter Finance Corp
+3-0138|As-Is|Exeter Finance Corp
+3-0135|As-Is|Exeter Finance Corp
+3-0139|As-Is|Exeter Finance Corp
+3-0137|As-Is|Exeter Finance Corp
+3-0136|As-Is|Exeter Finance Corp
+3-0140|As-Is|Exeter Finance Corp
+3-0141|As-Is; Structural|Exeter Finance Corp
+3-0143|As-Is|Exeter Finance Corp
+3-0145|As Is; Aftermarket Rims|Exeter Finance Corp
+3-0146|As-Is|Exeter Finance Corp
+3-0144|As-Is|Exeter Finance Corp
+7-0003|As-Is; Inop; Mold. Structural. Airbags Deployed|Exeter Finance Corp
+7-0001|As-Is.Inop; Airbags Deployed|Exeter Finance Corp
+7-0002|As-Is.Inop; Structural|Exeter Finance Corp
+3-0147|As-Is; Structural|Exeter Finance Corp
+7-0006|As-Is.Eng Starts; Inop|Exeter Finance Corp
+7-0009|As-Is. Eng Starts; Inop|Exeter Finance Corp
+7-0005|As-Is.Eng Starts; Inop|Exeter Finance Corp
+7-0011|As-Is. Engine Starts; Inop|Exeter Finance Corp
+7-0007|As-Is.Inop; Hail|Exeter Finance Corp
+7-0008|As-Is.Eng.Starts; Inop|Exeter Finance Corp
+7-0010|As-Is.Inop|Exeter Finance Corp
+7-0004|As-Is.Inop|Exeter Finance Corp
+7-0015|As-Is.Engine Starts; Inop|Exeter Finance Corp
+7-0014|As-Is .Inop|Exeter Finance Corp
+7-0017|As-Is.Engine Starts; Inop|Exeter Finance Corp
+7-0018|As Is.Inop|Exeter Finance Corp
+7-0012|As-Is.Eng Starts; Structural.Inop|Exeter Finance Corp
+7-0019|As-Is.Inop; Structural/Tmu|Exeter Finance Corp
+7-0013|As-Is, Not Drivable (Potential Overheating Radiator Smashed In); Structural|Exeter Finance Corp
+7-0016|As-Is.Inop. No Key; Structural.Tmu|Exeter Finance Corp
+7-0027|As-Is, No Key In Car , Was No Start; Structural Per Autocheck; X-Police; Airbags Deployed|
+7-0036|No Key, Odo No Show. Transport Will Bring Key|Advanced Remarketing Services
+7-0033||Advanced Remarketing Services
+7-0034|As Is Exempt; Interior Water Damage|Advanced Remarketing Services
+7-0035|As-Is.Inop|Advanced Remarketing Services
+7-0030|As-Is (Inop); Mold|InvesTex Credit Union
+7-0031|As-Is, No Key; Structural|
+7-0020|As-Is. Inop Tmu; Structural|Exeter Finance Corp
+7-0042|As-Is; Exempt|
+7-0045|No Start, Airbags Deployed; Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0041|As-Is No Key|
+7-0039|As-Is,No Start Drive-Shaft Disconnected; Major Rust On Undercarriage|
+7-0043|No Start; Structural; Airbags Deployed; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0044|No Start; Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0040|As-Is|
+7-0037|No Key, Odo No Show, Transport Will Bring Key; Structural|Advanced Remarketing Services
+7-0053|No Start|
+7-0046|No Key, Airbags Deployed; Structural; Rebuilt Salvage -No Arb|
+7-0050|As-Is No Key, Odo No Show; Structural; Exempt|
+7-0051|As-Is No Start; Prev Theft Reported On History Report|
+7-0052|As-Is, No Key|
+7-0049|As-Is, Drivable (Missing 3 Studs Fr); Structural; Nam; Salvage No Arb|
+7-0047|As-Is, No Start; Structural; Rebuilt Salvage-No Arb|
+7-0048|As-Is. Inop; Structural,; Salvage Title No Arb|Mi Tierra Auto Sales
+7-0071|As-Is, Not Drivable (Missing Engine Parts); X Police Structural|
+7-0054|As-Is|
+7-0056|As-Is|
+7-0059|As-Is|
+7-0070|As-Is, Not Drivable (Transmission Won'T Engage); X-Police,Structural|
+7-0055|As-Is|
+7-0057|As-Is; Structural; Exempt|
+7-0058|As-Is, No Key, Mold, Front Window Broken; Odo No Show. Structural. Airbags Deployed|
+97-0003|As-Is; Diesel. 19500# Gvwr. 16ft X 102in Deck.; Hde. Lot Driven.|Holman
+77-0002|As-Is (Inop); Structural|Holman Remarketing
+7-0072|Structural; X Police|
+97-0004|As Is Inop; Diesel. 12000# Gvwr. 13ft Step Van.; Hde.|Holman
+97-0005|As-Is,; Mx13-455 Diesel. Fao18610c-Ea8 Auto. 71020# Gvwr. Air Tag Axle.; Hiab 335k-4 Hipro 8000# Crane, Panel Forks. 24ft X 102in Deck.; Hde. Exempt. Lot Driven.|Fleet Lease Disposal
+97-0002|As Is. Structural.; Diesel. 19500# Gvwr. 9ft Bed, Side Boxes & Refueling Tank.; Hde. Lot Driven.|Holman
+97-0001|As Is. Inop.; Diesel. 18000# Gvwr. 14ft Bed, G'Neck Ball.; Hde.|Holman
+77-0001|As-Is.Inop|Holman Remarketing
+97-0012|As Is. Frame Damage.; Pintle Hook, Tandem Axle (9990# Gvwr) Elec Brk, Utility Trailer.; 20ft X 83in Deck. 16in Rails.; Hde.|Flexco Fleet Lease Exchange Company
+97-0011|As Is. Inop. 14752hours.; Cushion Tire, 4500# Capacity, 3stage, 189in Lift.; Propane.; Hde.|Flexco Fleet Lease Exchange Company
+97-0007|As-Is; Px7-260diesel. Allison 2500rds. 26000# Gvwr. Air Brk.; Supreme 24ft Dry Van.; Hde. Lot Driven.|Fleet Lease Disposal
+97-0010|As Is. No Start.; Bonded Title No Arb|Fleet Lease Disposal
+97-0008|As Is.; 7.7l-220 Diesel. Allison. 25950# Gvwr. Hyd Brk.; Supreme 24ft Van.; Hde. Lot Driven.|Fleet Lease Disposal
+97-0009|No Start As-Is; 12300# Gvwr. Supreme 12ft Service Body.|Fleet Lease Disposal
+97-0013|As Is. No Start.; Cummins Isb6.7-220 Diesel. Allison 2200rds. 26000# Gvwr. Hyd Brk.; Conyers 24ft Dry Van.; Hde.|Flexco Fleet Lease Exchange Company
+97-0006|As-Is, Nam, Odometer Replaced.; Dd13-450 Diesel. Allison 4500rds. 66000# Gvwr. Air Suspn. Air; Tag Axle. Hiab 435k-4 Hipro Crane W/ Drywall Cradle. 24x8ft Flatbed.; Hde, Lot Driven.|Fleet Lease Disposal
+97-0017|As-Is, 162 Hours. 4x4 Rough Terrain Forklift.; 6000# Capacity, 2stage, 144inch Lift, Side Shift.; Jcb 4.4l Diesel. 4speed.; Hde Sold On Bos. Operated At Inspection.|Element Fleet Management
+97-0015|As-Is, Not Drivable (Driveshaft Disconnected); 19500# Gvwr. Utilimaster 26ft Step Van.; Hde|Element Fleet Management
+97-0021|Flatbed; Lot Driven.|Mainland Investment
+97-0014|As Is. Not Drivable.; 14500#Gvwr. 4door. Morgan 16ft Dry Van.; Waltco Liftgate; Hde. Decals|Element Fleet Management
+97-0016|As Is.; 19500# Gvwr. Utilimaster 16ft Step Van.; Hde. Lot Driven.|Element Fleet Management
+97-0022|As Is. Inop. Undercarriage Rust.; Diesel. 4x4. 19500# Gvwr. Altec L37mr, Insulating, Articulating,; 37ft Aerial Lift.; Hde.|Mainland Investment
+97-0018|As-Is, Not Drivable.; Diesel. 16000# Gvwr. Auto Crane 3203 Hoist.; Air Compressor.; Hde. Decals|Element Fleet Management
+97-0019|As Is. Inop.; Cummins Isb6.7-240 Diesel. No Transmission. 26000# Gvwr.; Morgan 24ft Van. Maxon 3500# Liftgate.; Hde.|Element Fleet Management
+97-0024|As-Is; 26000# Gvwr. Hyd Brk. 24ft Bed. 2500# Liftgate.; Hde|Mainland Investment
+97-0029|As Is. 116hours. No Batteries. Started, Ran.; 2017 Yamaha F200lb Outboard. Sn: 6da L 1027716; Mcclain Ab-25-14 Pt\"T\"Wb Ball Hitch , Tandem 7000# Gvwr Trailer.; Trailer Vin 4lyba2520hh006533|
+97-0038|As Is.; 8400gallon, Tandem Axle, 68000# Gvwr, Tank Trailer. Air Suspn.; Hde.|
+97-0025|3 Day Engine & Drivetrain Guarantee; Cummins Isb6.7-325 Diesel. Allison. 25999# Gvwr. Hyd Brk.; Hippo Multipower Unit.; Hde. Lot Driven.|Mainland Investment
+97-0031|As Is . No Start.; Dd13-470 12.8l Diesel. Fro16210c 10speed. 52000# Gvwr. Air Suspn.; Air Ride 5th. 10 Alum Wheels. 100gall Tank.; Hde|
+97-0030||
+97-0037|As Is.; 8400gsllon. 65000# Gvwr.; Exempt; Hde.|
+97-0036|As Is. Structural.; 53ft, Sliding Tandem, 68000# Gvwr,Dry Van.; Hde.|
+97-0040|As Is.; Pintle Hook, Single Axle, Elec Brk,; Rope Rig With Morgan Llh-28s Winder.; Hde. Bos. If No Tax Number On File, Must Pay Sales Tax.|
+97-0041|As Is.; Ball Hitch, Tandem Axle (12500# Gvwr) Elec Brk, Rack Trailer; 24ft X 80in Rack; Hde.|
+97-0039|As Is. Vin Illegible.; Ball Hitch, Tandem Axle, Elec Brk, Cargo Trailer.; Interior: 16ftl 77inw, 79inh Max.; Hde.|
+97-0046|As-Is; Rebuilt Salvage No Arb,Structural; Lot Driven.|Holman Remarketing
+97-0045|As-Is, No Start. No 2ndary Vin Sticker.; Diesel.; Prev Theft Reported On History Report; Hde|Kars-R-Us
+97-0043|As Is.; 6.7l V8 Diesel. 26000#Gvwr. Air Brk, Suspn. Waltco 4400# Liftgate.; 260in Wb; Hde.|
+97-0042|As Is. No Start.; Cummins Qsb6.7 Diesel.Allison.; No Title, Bos Only. Must Have Tax Number On File Or Pay Tax.; Hde.|
+97-0047|As Is. No Start.; Diesel.; Hde.|Holman Remarketing
+97-0054|No Engine Or Outdive; No Key, Odo No Show / Hours; Four Winns Trailer Vin. 42kembt2412050042|
+97-0050|As Is.; 8.1l V8. Allison At545. 25950# Gvwr. Hyd Brk.; Morgan 22ft Van. 2000# Tommygate.; Hde. Lot Driven.|Holman Remarketing
+97-0049|As Is. No Start.; Mxdt-A230 Diesel. Allison. 25500# Gvwr. Hyd Brk.; Supreme 24ft Dry Van.; Hde.|Holman Remarketing
+97-0053|As-Is, Structure.; 5.2ldiesel. 19500# Gvwr. Morgan 24ft Dry Van, Side Door. Maxon 2200# Liftgate.; Hde. Lot Driven.|Holman Remarketing
+97-0051|As Is.; Cummins 5.9-200 Diesel. 6speed. 25999# Gvwr. Hyd Brk.; Chipper Dump.; Hde, Lot Driven.|Holman Remarketing
+97-0048|As Is. Inop. Odo No Show.; Diesel. 19500# Gvwr. Versalift Sst40eih-01, Insulating, Tele Articulating,; 40ft Aerial Lift.; Hde.|Holman Remarketing
+97-0055|As-Is,; 7.7l Diesel. Allison. 33000# Gvwr. Air Brk.; Hde, Decals. Lot Driven.|
+97-0052|As-Is Undercarriage Rust.; 5.2l-210 Diesel. 17950# Gvwr. Supreme 14ft Van. Palfinger Liftgate Door; Hde. Lot Driven.|Holman Remarketing
+97-0057|As Is. Inop.; Exempt|
+97-0064|As Is.; Pintle Hook, Single Axle, 3400# Gvwr. Inertia Hyd Brk.; 7ftl, 18inh, 80inw- 55in Tween Fenders.; Hde. Exempt|
+97-0060|As Is. No Trailer Or Outboard Serial Numbers- Stickers Peeled Off.; Mercury 250xxl Verado. Sunbird Galvanized Trailer.; Exempt|
+97-0059|As-Is|
+97-0061|As Is. Inop.; Diesel. 12000# Gvwr. 13ft Step Van.; Hde.|
+97-0058|As-Is,; 444e-A175f Diesel. Allison. Hyd Brk. 5yd Bed.; Hde. Lot Driven.|
+97-0063|As-Is; Structural Alteration; Gvwr12300, 16ft Boxtruck, Omnicube Fridge Tr73-60; Lot Driven.|
+97-0056|As-Is; Lot Driven.|
+97-0066|As Is Inop; 18000# Gvwr Cite Armored Body; Hde|
+98-0004|As Is|
+98-0003|As-Is|
+98-0005|As-Is; Structural,X-Police|
+97-0065|As Is. 7ft X 7ft, 2019+ Ram Srw.; Bos.|
+97-0067|As Is. Inop.; Diesel. 16500# Gvwr. Eti Etc35snt, 35ft Aerial Lift.; Hde|
