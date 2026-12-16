@@ -1,0 +1,287 @@
+1-0002|Naaa Silver Certified|Flexco Fleet Lease Exchange Company
+1-0001|Naaa Silver Certified|Flexco Fleet Lease Exchange Company
+1-0007|As-Is|Flexco Fleet Lease Exchange Company
+1-0004|Green Light|Flexco Fleet Lease Exchange Company
+1-0003|Green Light - Caution Differential|Flexco Fleet Lease Exchange Company
+1-0006|As-Is|Flexco Fleet Lease Exchange Company
+1-0005|As-Is|Flexco Fleet Lease Exchange Company
+1-0008|As-Is|Flexco Fleet Lease Exchange Company
+1-0031|As-Is; Structural; X-Police|
+1-0024|Green Light|U-Haul Fleet Sales
+1-0022|Green Light|U-Haul Fleet Sales
+1-0023|Green Light|U-Haul Fleet Sales
+1-0025|As-Is|
+1-0030|As-Is|
+1-0009|As-Is|Flexco Fleet Lease Exchange Company
+1-0010|As-Is; Altered Structural Roof Lights|Element Fleet Management
+1-0033|As-Is; Structural; X Police|
+1-0032|As-Is; Structural; X Police; Decals|
+11-0008|As-Is|Coast to Coast Motors
+11-0003|As-Is|Coast to Coast Motors
+11-0002|As-Is|Coast to Coast Motors
+11-0005|As-Is; Nam - No Arb|Coast to Coast Motors
+11-0006|As-Is|Coast to Coast Motors
+1-0034|As Is; Structural; X Police|
+11-0011|As-Is|Coast to Coast Motors
+11-0018|As-Is; Structural|Coast to Coast Motors
+11-0014|As-Is|Coast to Coast Motors
+11-0020|As-Is|Coast to Coast Motors
+11-0015|As-Is|Coast to Coast Motors
+11-0009|As-Is|Coast to Coast Motors
+11-0017|As-Is|Coast to Coast Motors
+11-0012|As-Is; Structural|Coast to Coast Motors
+11-0031|Drivetrain Guarantee; Structural|
+11-0024|As Is|Coast to Coast Motors
+11-0030|Drivetrain Guarantee|
+11-0033|Drivetrain Guarantee; Structural|
+11-0029|Drivetrain Guarantee; Structural Per Autocheck|
+11-0032|Drivetrain Guarantee|
+11-0021|As-Is|Coast to Coast Motors
+11-0023|As-Is. Starts|Coast to Coast Motors
+11-0035|As Is - Starts, Won'T Stay Running|Durrett Motor Company
+11-0045|As Is|Durrett Motor Company
+11-0043|As-Is|Durrett Motor Company
+11-0036|As Is|Durrett Motor Company
+11-0037|As-Is|Durrett Motor Company
+11-0042|As-Is|Durrett Motor Company
+11-0044|As-Is; Structural|Durrett Motor Company
+11-0034|As-Is Starts Won'T Stay Running|Durrett Motor Company
+11-0051|As-Is|
+11-0050|As-Is; Exempt; Odo No Show; Mufflers Missing|Mainland Investment
+11-0054|As-Is; Exempt|Mainland Investment
+11-0049|As-Is|Mainland Investment
+11-0052|Green Light|Mainland Investment
+11-0062|As-Is|Mainland Investment
+11-0053|As-Is|Mainland Investment
+11-0061|As-Is|Mainland Investment
+11-0069|As-Is|Mainland Investment
+11-0067|As-Is|Mainland Investment
+11-0066|As-Is|Mainland Investment
+11-0063|As-Is|Mainland Investment
+11-0068|As-Is; Structural|Mainland Investment
+11-0065|As-Is; Structural|Mainland Investment
+11-0064|As-Is|Mainland Investment
+11-0070|As-Is; Exempt|
+11-0073|As-Is|
+11-0079|As-Is|
+11-0078|As-Is; Structural|
+11-0075|As-Is|
+11-0077|As-Is; Structural|
+11-0074|As-Is; Structural Per Autocheck|
+11-0076|As-Is; Structural Per Autocheck|
+11-0080|As-Is|
+11-0089|As-Is; Structural; Reported As Total Loss/Flood Damage -No Arb|
+11-0090|As-Is|Mi Tierra Auto Sales
+11-0082|As-Is|
+11-0087|As-Is; Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+11-0084|As Is|Emmons Autoplex
+11-0088|As-Is|
+11-0081|As-Is|
+11-0091|As-Is|Mi Tierra Auto Sales
+11-0098|As-Is; Prev Titled/Registered To An Insurance Company No Arb|
+11-0095|As-Is; Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+11-0092|As-Is; Structural|Mi Tierra Auto Sales
+11-0099|As-Is|
+11-0093|As Is|Mi Tierra Auto Sales
+11-0096|Green Light Drivetrain Guarantee; Structural, Nam; Exempt; Vehicle Reported As Theft Recovery|
+11-0097|As-Is|
+11-0094|As-Is; Structural|
+11-0101|Green Light Drive; Exempt|
+11-0106|As-Is|
+11-0100|Green Light Drive; Exempt|
+11-0105|As-Is; Reported As Insurance Loss -No Arb|
+11-0107|As-Is|
+11-0103|As-Is; Structural|
+11-0104|As-Is; Prev Titled/Registered To An Insurance Company|
+11-0102|As-Is|
+11-0113|As Is Exempt; Prev Theft Reported On History Report|
+11-0108||
+11-0114|As-Is|
+22-0008|Green Light|Holman Remarketing
+22-0006|Green Light (Caution Engine); Structural; Prev Reported Stolen|Holman Remarketing
+22-0007|As Is|Holman Remarketing
+22-0001|Naaa Silver Certified|Holman Remarketing
+22-0002|Naaa Silver Certified|Holman Remarketing
+22-0014|As-Is|Holman Remarketing
+22-0011|Green Light Drivetrain Guarantee; Structural Per Autocheck|Holman Remarketing
+22-0013|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0012|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0016|Green Light; Caution Engine|Holman Remarketing
+22-0009|Green Light|Holman Remarketing
+22-0015|Greenlight; Caution Transmission|Holman Remarketing
+22-0010|Green Light; Caution Engine|Holman Remarketing
+22-0018|As-Is|Holman Remarketing
+22-0022|As Is|Holman Remarketing
+22-0027|Green Light Drive; Structural|Holman Remarketing
+22-0028|Green Light|Holman Remarketing
+22-0029|Green Light; Caution Transmission|Holman Remarketing
+22-0021|Green Light|Holman Remarketing
+22-0023|Green Light; Caution Engine|Holman Remarketing
+22-0017|Green Light|Holman Remarketing
+22-0041|As-Is|Holman Remarketing
+22-0036|Green Light; Caution Engine; Structural|Holman Remarketing
+22-0042|As Is|Holman Remarketing
+22-0031|Green Light|Holman Remarketing
+22-0030|Green Light|Holman Remarketing
+22-0039|Green Light|Holman Remarketing
+22-0037|Green Light|Holman Remarketing
+22-0038|Green Light; Caution Engine|Holman Remarketing
+22-0047|As-Is; Frame Damage Per Autocheck|Holman Remarketing
+22-0048|As-Is; Structural; Exempt|Holman Remarketing
+22-0050|Green Light|Holman Remarketing
+22-0043|Green Light; Caution Adas, Caution Transmission|Holman Remarketing
+22-0044|Green Light|Holman Remarketing
+22-0045|As Is|Holman Remarketing
+22-0049|Green Light|Holman Remarketing
+22-0046|As Is|Holman Remarketing
+22-0053|As-Is|Holman Remarketing
+22-0059|As-Is|Holman Remarketing
+22-0052|Green Light Drive|Holman Remarketing
+22-0055|Naaa Gold Certified|Holman Remarketing
+22-0057|Green Light; Caution Engine|Holman Remarketing
+22-0056|Green Light|Holman Remarketing
+22-0054|As-Is|Holman Remarketing
+22-0051|Green Light|Holman Remarketing
+22-0068|Green Light|Holman Remarketing
+22-0070|Green Light|Holman Remarketing
+22-0067|Green Light; Caution Engine|Holman Remarketing
+22-0060|As-Is|Holman Remarketing
+22-0066|As-Is|Holman Remarketing
+22-0062|Green Light|Holman Remarketing
+22-0069|Green Light|Holman Remarketing
+22-0064|As-Is; Structural|Holman Remarketing
+22-0076|As-Is|Holman Remarketing
+22-0077|As-Is|Holman Remarketing
+22-0079|As Is|Holman Remarketing
+22-0078|As-Is|Holman Remarketing
+22-0072|Green Light (Caution Transmission)|Holman Remarketing
+22-0073|As Is; Structural; Prev Reported Stolen|Holman Remarketing
+22-0071|Green Light|Holman Remarketing
+22-0074|As-Is|Holman Remarketing
+22-0088|Green Light|Holman Remarketing
+22-0082|As-Is; Exempt|Holman Remarketing
+22-0086|As Is|Holman Remarketing
+22-0085|As-Is|Holman Remarketing
+22-0084|As Is|Holman Remarketing
+22-0091|As-Is; Structural|Holman Remarketing
+22-0090|As Is|Holman Remarketing
+22-0083|As Is; Structural|Holman Remarketing
+22-0095|As-Is|Holman Remarketing
+22-0099|As-Is|Holman Remarketing
+22-0097|As Is|Holman Remarketing
+22-0098|As-Is|Holman Remarketing
+22-0094|Americas Certified|Holman Remarketing
+22-0093|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0096|Green Light Drive|Holman Remarketing
+22-0092|As-Is|Holman Remarketing
+22-0111|As-Is|Holman Remarketing
+22-0104|As-Is|Holman Remarketing
+22-0103|As-Is|Holman Remarketing
+22-0105|As-Is|Holman Remarketing
+22-0112|As-Is|Holman Remarketing
+22-0110|As-Is|Holman Remarketing
+22-0102|As-Is|Holman Remarketing
+22-0109|As-Is|Holman Remarketing
+22-0119|As-Is|Holman Remarketing
+22-0116|As-Is|Holman Remarketing
+22-0123|As-Is|Holman Remarketing
+22-0122|As-Is|Holman Remarketing
+22-0117|As-Is|Holman Remarketing
+22-0120|As Is|Holman Remarketing
+22-0118|As-Is|Holman Remarketing
+22-0121|As-Is|Holman Remarketing
+22-0129|As-Is|Holman Remarketing
+22-0128|As Is|Holman Remarketing
+22-0130|As-Is|Holman Remarketing
+22-0124|As-Is|Holman Remarketing
+22-0127|As-Is|Holman Remarketing
+22-0126|As Is|Holman Remarketing
+22-0125|As-Is|Holman Remarketing
+22-0131|As-Is|Holman Remarketing
+22-0132|As-Is|Holman Remarketing
+3-0004|As-Is|Texas Bay Credit Union
+22-0133|As Is; Diesel|Holman
+22-0134|As-Is; Diesel|Holman
+3-0001|Naaa Silver Certified|Texas Bay Credit Union
+3-0005|As-Is; Structural|Texas Bay Credit Union
+3-0002||Texas Bay Credit Union
+3-0003|As-Is|Texas Bay Credit Union
+3-0014|As Is; Structural|One Main Financial
+3-0010|As-Is|One Main Financial
+3-0013|As Is Exempt|One Main Financial
+3-0006|As-Is|Texas Bay Credit Union
+3-0011|As-Is|One Main Financial
+3-0007|Green Light - Caution Engine|One Main Financial
+3-0012|As-Is|One Main Financial
+3-0009|As-Is; Structural|One Main Financial
+3-0015|As-Is|One Main Financial
+3-0021|Pending Mech Check|One Main Financial
+3-0020|As-Is|One Main Financial
+3-0016|As-Is,|One Main Financial
+3-0022|As-Is; Structural|One Main Financial
+3-0019|As-Is; Prev Titled/Registered To An Insurance Company -No Arb; Aftermarket Rims. Spare On Rf Original In Unit|One Main Financial
+3-0017|As-Is|One Main Financial
+3-0018|As-Is|One Main Financial
+3-0025|As-Is|One Main Financial
+3-0027|As-Is|One Main Financial
+3-0024|As-Is; Structural Per Autocheck|One Main Financial
+3-0045|Naaa Silver Certified; Prev Theft Reported On History Report|
+3-0028|As-Is Inop; Odo In Kilometers|One Main Financial
+3-0026|As-Is; Rebuilt Salvage No Arb|One Main Financial
+3-0036|As-Is|
+3-0023|As Is; Mufflers Missing; Structural Per Autocheck|One Main Financial
+3-0060|Naaa Silver Certified|Security First
+3-0056|Green Light - Caution Engine|
+3-0057|As-Is|
+3-0050|As-Is|First Service Credit Union
+3-0061|Naaa Silver Certified|Security First
+3-0059|As-Is|
+3-0049||
+3-0055|Green Light; Engine Noise|
+7-0004|As-Is. Eng Starts; Inop|One Main Financial
+3-0063|Green Light - Caution Engine|Security First
+3-0065|Green Light|Security First
+7-0005|As-Is (Inop); Miles Unknown|One Main Financial
+3-0064|Green Light; Aftermarket Exhaust|Security First
+3-0062|Green Light - Caution Engine|Security First
+3-0067|Green Light|Security First
+3-0066|Green Light|Security First
+7-0013|As-Is Starts, Runs, Transmission Engages|Coast to Coast Motors
+7-0012|As-Is, No Start|Coast to Coast Motors
+7-0014|As Is Starts, Runs Transmission Engages|Coast to Coast Motors
+7-0011|As-Is (Inop); Structural. Mold; Engine And Transmission Engage|Tidewater Finance
+7-0009|As-Is Inop; Engine Locked|One Main Financial
+7-0006|As-Is Inop|One Main Financial
+7-0007|As-Is Inop|One Main Financial
+7-0008|As-Is. Inop|One Main Financial
+7-0027|As Is - No Start; Exempt. Structural; Reported As Insurance Loss -No Arb|
+7-0028|As-Is; Structural|
+7-0029|As Is No Start|Mainland Investment
+7-0026|As Is Starts. No Battery|Mi Tierra Auto Sales
+7-0024|As Is; Starts, Runs Structural.|Durrett Motor Company
+7-0030|As-Is, No Power (No Battery); Odo No Show. No Powr To Unit. Structural; Salvage No Arb|First Service Credit Union
+7-0025|As-Is. No Key; Structural; Reported As Insurance Loss -No Arb|
+7-0023|As-Is, Inop; Not Drivable; Ex Police, Structural; Airbags Deployed|
+7-0032|No Key; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0031|As-Is - Starts Won'T Stay Running|Security First
+7-0035|As-Is|Mainland Investment
+7-0046|As-Is, No Key, Mold, Front Window Broken; Odo No Show. Structural. Airbags Deployed|
+7-0033|As-Is (Inop); Engine Runs|Flexco Fleet Lease Exchange Company
+7-0034|No Start. Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0045|As-Is; Structural; Exempt|
+7-0036|No Key. Rf Wheel Broken; Prev Titled/Registered To An Insurance Company|
+7-0047|As-Is|
+7-0055|As-Is No Start, Airbags Deployed; Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0056|As-Is No Start; Structural; Airbags Deployed; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0053|As-Is No Key, Airbags Deployed; Structural; Rebuilt Salvage -No Arb|
+7-0054|As-Is No Start; Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0049|As-Is,No Start Drive-Shaft Disconnected; Major Rust On Undercarriage; Exempt|
+7-0058|As Is Exempt; Interior Water Damage|Advanced Remarketing Services
+7-0057|Starts. Transmission Inop.|Advanced Remarketing Services
+7-0062|As-Is; Exempt; 4x4; Diesel|
+7-0061|As-Is|
+7-0063|As-Is. Inop.|
+7-0059|As-Is.Inop; Exempt|Advanced Remarketing Services
+77-0003|As-Is (Inop)|Holman Remarketing
+77-0002|As-Is.Inop|Holman Remarketing
+77-0001|As-Is (Inop); Odo No Show|Holman Remarketing
