@@ -1,0 +1,381 @@
+A-0058|14750|No|2020 Acura ILX w/Premium/A-SPEC Pkg FWD 4D Sedan 2.4 4cyl. Gasoline|BLACK|78042|3.5
+A-0039|1300|No|1998 Acura Integra LS FWD 2 Door Sedan 1.8 4cyl. Gasoline|SILVER|270707|
+B-0050|17750|Yes|2020 Acura MDX w/Technology Pkg FWD 4D SUV 3.5 6cyl. Gasoline|WHITE|71228|
+A-0129|10000|Yes|2018 Acura MDX w/Technology Pkg AWD 4D SUV 3.5 6cyl. Gasoline|WHITE|100647|
+A-0063|2500|No|2015 Acura MDX Tech/Entertainment Pkg AWD 4D SUV 3.5 6cyl. Gasoline|GRAY|211283|
+B-0069|1400|Yes|2006 Acura MDX Touring w/Navi 4WD 4D SUV 3.5 6cyl. Gasoline|BLACK|192903|
+A-0088|14500|No|2021 Acura RDX w/Technology Package AWD 4D SUV 2.0 4cyl. Gasoline|BLACK|80280|
+B-0071|1100|Yes|2008 Acura RDX Tech Pkg AWD 4D SUV 2.3 4cyl. Gasoline|GRAY|304188|
+A-0122|1750|Yes|2018 Audi A4 Premium Plus AWD 4D Sdn at Qtro 2.0T 2.0 4cyl. Gasoline|WHITE|107250|
+B-0042|500|Yes|2009 Audi A4 2.0T Special Edition AWD 2D Cabrio Qtro 2.0 4cyl. Gasoline|WHITE|129129|
+A-0002|6750|No|2018 Audi A5 Sportback Premium Plus AWD 4D Hbk Qtro 2.0T 2.0 4cyl. Gasoline|BLACK|168442|
+A-0010|12750|No|2022 Audi Q5 S-Line S line Premium Plus AWD 4D SUV 2.0T 2.0 4cyl. Gasoline|WHITE|96952|
+A-0107|14500|No|2019 Audi Q7 Prestige AWD 4D SUV 3.0T 3.0 6cyl. Gasoline|BLACK|62384|
+A-0145|3750|No|2017 Audi Q7 Premium Plus AWD 4D SUV 3.0T 3.0 6cyl. Gasoline|GRAY|187930|
+B-0056|2000|Yes|2015 BMW 4-Series 428i RWD 4D Coupe 2.0 4cyl. Gasoline|BLACK|133495|
+A-0020|2300|Yes|2015 BMW 5-Series 528i RWD 4D Sedan 2.0 4cyl. Gasoline|BLACK|147966|
+C-0001|2000|No|2011 BMW 5-Series 528i RWD 4D Sedan 3.0 6cyl. Gasoline|BLACK|152117|
+B-0002|2800|No|2011 BMW 5-Series 528i RWD 4D Sedan 3.0 6cyl. Gasoline|BLACK|183997|
+B-0032|7250|No|2018 BMW X5 sDrive35i RWD 4D SAV 3.0 6cyl. Gasoline|WHITE|133842|
+A-0100|18000|No|2020 BMW X7 XDrive40i AWD 4D SUV 3.0 6cyl. Gasoline|WHITE|98718|
+B-0034|4000|No|2015 Buick Enclave Leather FWD 4D SUV 3.6 6cyl. Gasoline|RED|132574|
+N-0121|2200|Yes|2014 Buick Enclave Premium AWD 4D SUV 3.6 6cyl. Gasoline|GOLD|152592|
+N-0074|2200|No|2020 Buick Encore Preferred FWD 4D SUV 1.4 4cyl. Gasoline|WHITE|120292|
+B-0006|7250|No|2017 Buick Envision Premium II AWD 4D SUV 2.0 4cyl. Gasoline|SILVER|102841|
+N-0027|900|No|2016 Buick Envision Premium I AWD 4D SUV 2.0 4cyl. Gasoline|BLACK|179362|
+A-0050|1000|No|2012 Buick Verano Convenience Group FWD 4D Sedan 2.4 4cyl. Flex Fuel|SILVER|93082|
+A-0004|20500|No|2023 Cadillac CT4 Premium Luxury RWD 4D Sedan 2.0 4cyl. Gasoline|BLUE|61167|
+A-0103|13750|No|2021 Cadillac CT4 Luxury RWD 4D Sedan 2.0 4cyl. Gasoline|BLACK|90314|2.9
+A-0132|12500|Yes|2018 Cadillac Escalade Platinum RWD 4D SUV 6.2 8cyl. Gasoline|WHITE|153495|
+A-0120|8250|No|2015 Cadillac Escalade Premium RWD 4D SUV 6.2 8cyl. Gasoline|BLACK|115696|
+B-0106|2500|No|2010 Cadillac SRX Performance Collection FWD 4D SUV 3.0 6cyl. Gasoline|GOLD|125663|
+N-0020|9500|No|2017 Cadillac XT5 Luxury FWD 4D SUV 3.6 6cyl. Gasoline|BROWN|112991|
+PS-0001|7750|No|2019 Can Am Spyder F3 Limited RWD 1330.0|WHITE|1799|
+A-0033|2200|No|2010 Chevrolet Avalanche LS RWD 4D SUV 5.3 8cyl. Flex Fuel|BLACK|272728|
+C-0019|1000|No|2007 Chevrolet Avalanche LS RWD 4D SUV 5.3 8cyl. Flex Fuel|RED|283139|
+CC-0001|20500|Yes|1986 Chevrolet C/K10 C10 Fleetside FWD Pickup Truck 5.0 8cyl. Gasoline|RED|12715|
+B-0036|7250|No|2017 Chevrolet Camaro 1LT RWD 2D Coupe 3.6 6cyl. Gasoline|BLACK|133142|
+N-0093|5250|Yes|2015 Chevrolet Captiva Sport Fleet LTZ FWD 4D SUV 2.4 4cyl. Gasoline|SILVER|72531|
+C-0015|5200|No|2019 Chevrolet Colorado Work Truck RWD Ext Cab 2WD 2.5 4cyl. Gasoline|BLACK|163523|
+N-0085|1000|No|2019 Chevrolet Cruze LS FWD 4D Sedan at 1.4 4cyl. Gasoline|RED|142906|
+A-0051|3750|No|2018 Chevrolet Cruze LT FWD 4D Sedan at 1.4 4cyl. Gasoline|BLACK|127101|
+D-0008|700|No|2014 Chevrolet Cruze LS FWD 4D Sedan 1.8 4cyl. Gasoline|BLUE|102306|
+D-0003|500|Yes|2012 Chevrolet Cruze LT w/1LT FWD 4D Sedan 1.4 4cyl. Gasoline|GOLD|1|
+N-0047|4000|No|2021 Chevrolet Equinox LT FWD 4D SUV 1.5 4cyl. Gasoline|WHITE|157707|
+A-0068|3300|No|2019 Chevrolet Equinox LS FWD 4D SUV 1.5 4cyl. Gasoline|BLACK|158593|
+EA-0003|3750|No|2019 Chevrolet Equinox LT AWD 4D SUV 1.5T 1.5 4cyl. Gasoline|WHITE|123300|
+N-0114|1300|Yes|2015 Chevrolet Equinox LS FWD 4D SUV 2.4 4cyl. Gasoline|BLUE|114041|
+D-0010|800|No|2012 Chevrolet Equinox LT w/2LT FWD 4D SUV 3.0 6cyl. Gasoline|BROWN|161871|
+A-0038|700|No|2006 Chevrolet Equinox LS FWD 4D SUV 3.4 6cyl. Gasoline|TAN|151147|
+N-0060|2400|No|2016 Chevrolet Impala Limited LS FWD 4D Sedan 3.6 6cyl. Gasoline|SILVER|167077|
+A-0112|6250|No|2018 Chevrolet Malibu LT FWD 4D Sedan 1.5 4cyl. Gasoline|SILVER|94914|
+A-0001|1700|No|2017 Chevrolet Malibu LT FWD 4D Sedan 1.5 4cyl. Gasoline|WHITE|212715|
+A-0075|1400|No|2013 Chevrolet Malibu Eco FWD 4 Door Sedan 2.4 4cyl. Gasoline|RED|132258|
+C-0051|15800|No|2022 Chevrolet Silverado 1500 Custom RWD Crew Cab 2WD SWB 2.7 4cyl. Gasoline|BLACK|91403|
+N-0022|10500|No|2020 Chevrolet Silverado 1500 RST RWD Crew Cab 2WD SWB 5.3 8cyl. Gasoline|GRAY|181800|
+B-0016|20250|No|2018 Chevrolet Silverado 1500 LT 4WD Crew Cab SWB 5.3 8cyl. Gasoline|BLACK|120456|
+A-0018|4500|Yes|2018 Chevrolet Silverado 1500 LT RWD Crew Cab 2WD LWB 5.3 8cyl. Gasoline|WHITE|196296|
+EA-0005|7000|No|2015 Chevrolet Silverado 1500 LT RWD Crew Cab 5.3 8cyl. Gasoline|SILVER|167580|
+B-0081|10500|No|2014 Chevrolet Silverado 1500 LT 4WD Crew Cab 5.3 8cyl. Flex Fuel|BLACK|147423|
+B-0039|3100|No|2014 Chevrolet Silverado 1500 LT RWD Double Cab 5.3 8cyl. Flex Fuel|WHITE|281471|
+FL-0003|7600|No|2014 Chevrolet Silverado 1500 LT 4WD Crew Cab 5.3 8cyl. Flex Fuel|RED|156927|1.9
+B-0001|9250|No|2014 Chevrolet Silverado 1500 LT RWD Double Cab 5.3 8cyl. Flex Fuel|SILVER|158914|
+C-0026|5000|Yes|2014 Chevrolet Silverado 1500 LTZ 4WD Crew Cab 5.3 8cyl. Flex Fuel|WHITE|205535|
+A-0106|8750|No|2013 Chevrolet Silverado 1500 LT RWD Ext Cab 4D 5.3 8cyl. Flex Fuel|WHITE|86171|
+N-0091|2400|No|2012 Chevrolet Silverado 1500 LT RWD Crew Cab 5.3 8cyl. Flex Fuel|BLUE|287908|
+N-0017|1200|No|2007 Chevrolet Silverado 1500 LT w/1LT RWD Crew Cab 4.8 8cyl. Gasoline|GRAY|393116|
+B-0084|3200|No|2002 Chevrolet Silverado 1500 LS RWD Ext Cab 4D 4.3 6cyl. Gasoline|GOLD|298678|
+A-0093|1300|No|2000 Chevrolet Silverado 1500 LS RWD Ext Cab 3D 5.3 8cyl. Gasoline|BLUE|147153|
+B-0004|16750|No|2022 Chevrolet Silverado 1500 LTD Custom RWD Crew Cab 2WD SWB 2.7 4cyl. Gasoline|BLACK|93163|
+EA-0013|7250|Yes|2015 Chevrolet Silverado 2500 2500HD Built After Aug 14 LT 4WD Crew Cab 6.0 8cyl. Flex Fuel|BROWN|164926|
+A-0003|18250|No|2019 Chevrolet Suburban Premier 4WD 4D SUV 5.3 8cyl. Gasoline|WHITE|124772|
+N-0069|5750|No|2018 Chevrolet Suburban LT 4WD 4D SUV 5.3 8cyl. Gasoline|BLACK|207630|
+A-0130|5750|No|2017 Chevrolet Suburban Premier 4WD 4D SUV 5.3 8cyl. Gasoline|BROWN|224113|
+A-0150|33250|No|2023 Chevrolet Tahoe Z71 4WD 4D SUV 5.3 8cyl. Gasoline|GRAY|106510|
+A-0019|25000|Yes|2022 Chevrolet Tahoe Z71 4WD 4D SUV 5.3 8cyl. Gasoline|GRAY|131965|
+N-0042|14250|No|2021 Chevrolet Tahoe LT 4WD 4D SUV 3.0 6cyl. Diesel|WHITE|176023|
+A-0136|30250|Yes|2021 Chevrolet Tahoe RST RWD 4D SUV 5.3 8cyl. Gasoline|WHITE|81346|
+A-0135|33250|No|2021 Chevrolet Tahoe Z71 4WD 4D SUV 5.3 8cyl. Gasoline|GRAY|79980|
+N-0107|7500|Yes|2018 Chevrolet Tahoe LT RWD 4D SUV 5.3 8cyl. Gasoline|GRAY|140123|
+N-0026|12500|No|2018 Chevrolet Tahoe LT RWD 4D SUV 5.3 8cyl. Gasoline|WHITE|141076|
+B-0008|15000|No|2017 Chevrolet Tahoe LT RWD 4D SUV 5.3 8cyl. Gasoline|WHITE|107550|
+B-0037|9000|No|2015 Chevrolet Tahoe LTZ RWD 4D SUV 5.3 8cyl. Gasoline|RED|139305|
+EA-0011|2100|No|2007 Chevrolet Tahoe LT RWD 4D SUV 5.3 8cyl. Gasoline|RED|179770|
+C-0047|500|Yes|2007 Chevrolet Trailblazer LT RWD 4D SUV 4.2 6cyl. Gasoline|BLUE|136453|
+A-0024|5250|No|2020 Chevrolet Traverse LS FWD 4D SUV 3.6 6cyl. Gasoline|WHITE|145040|
+B-0009|2000|No|2014 Chevrolet Traverse LT FWD 4D SUV 3.6 6cyl. Gasoline|BLACK|186514|
+N-0037|5900|No|2021 Chevrolet Trax LT FWD 4D SUV 1.4 4cyl. Gasoline|WHITE|99876|
+B-0005|4500|No|2021 Chevrolet Trax LT FWD 4D SUV 1.4 4cyl. Gasoline|GRAY|96052|
+N-0023|5500|No|2020 Chrysler Pacifica Touring L Plus FWD Wagon 3.6 6cyl. Gasoline|WHITE|144315|
+B-0073|4000|No|2018 Chrysler Pacifica Touring L FWD Wagon 3.6 6cyl. Gasoline|BLACK|155417|
+N-0052|5250|Yes|2017 Chrysler Pacifica Limited FWD Wagon 3.6 6cyl. Gasoline|GRAY|96179|
+A-0157|16500|No|2017 Dodge Challenger R/T Plus RWD 2D Coupe 5.7 8cyl. Gasoline|GREEN|81014|
+C-0030|2000|Yes|2014 Dodge Challenger SXT Plus RWD 2D Coupe 3.6 6cyl. Gasoline|RED|247989|
+D-0006|600|No|2008 Dodge Charger 4dr Sdn RWD 4D Sedan 2.7 6cyl. Gasoline|WHITE|183028|
+A-0056|700|No|2013 Dodge Dart SE FWD 4D Sedan 2.0 4cyl. Gasoline|BLACK|159471|
+B-0076|5400|Yes|2017 Dodge Durango GT RWD 4D SUV 3.6 6cyl. Gasoline|RED|114940|
+N-0035|1600|No|2015 Fiat 500 Sport FWD 2D Hatchback 1.4 4cyl. Gasoline|GRAY|151400|
+C-0018|32800|No|2021 Ford Bronco First Edition 4WD 4D SUV 2.7 6cyl. Gasoline|GREEN|78893|
+B-0026|5000|No|2022 Ford Edge SE AWD 4D SUV 2.0 4cyl. Gasoline|GRAY|136707|
+N-0021|7250|No|2021 Ford Edge SEL FWD 4D SUV 2.0 4cyl. Gasoline|BLACK|134600|
+N-0078|7000|No|2020 Ford Edge Titanium FWD 4D SUV 2.0 4cyl. Gasoline|GRAY|133281|
+A-0012|9000|No|2019 Ford Edge SEL FWD 4D SUV 2.0 4cyl. Gasoline|GRAY|77442|
+EA-0002|8250|No|2015 Ford Edge SEL FWD 4D SUV 3.5 6cyl. Gasoline|WHITE|103559|
+EA-0009|4000|No|2014 Ford Edge Limited AWD 4D SUV 3.5 6cyl. Gasoline|ORANGE|125883|
+B-0027|5100|No|2014 Ford Edge Sport FWD 4D SUV 3.7 6cyl. Gasoline|RED|135860|
+A-0031|3250|No|2020 Ford Escape SE FWD 4D SUV 1.5 3cyl. Gasoline|SILVER|146205|
+A-0081|7500|No|2019 Ford Escape SE FWD 4D SUV 1.5 4cyl. Gasoline|BLUE|74577|
+A-0109|4750|No|2019 Ford Escape SEL FWD 4D SUV 1.5 4cyl. Gasoline|WHITE|82504|
+EA-0001|6250|No|2018 Ford Escape SE FWD 4D SUV 1.5 4cyl. Gasoline|WHITE|85811|
+A-0041|3500|No|2018 Ford Escape SE FWD 4D SUV 1.5 4cyl. Gasoline|WHITE|141512|
+EA-0012|6000|No|2018 Ford Escape Titanium FWD 4D SUV 2.0 4cyl. Gasoline|BLUE|96338|
+N-0120|3000|No|2017 Ford Escape SE FWD 4D SUV 1.5 4cyl. Gasoline|GRAY|123506|
+A-0026|2000|No|2017 Ford Escape SE FWD 4D SUV 1.5 4cyl. Gasoline|SILVER|183683|
+N-0099|800|No|2013 Ford Escape SE FWD 4D SUV 1.6 4cyl. Gasoline|BLACK|168358|
+C-0027|2700|No|2012 Ford Escape XLS FWD 4D SUV 2.5 4cyl. Gasoline|RED|144933|
+A-0133|20000|Yes|2021 Ford Expedition Limited RWD 4D SUV 3.5 6cyl. Gasoline|GRAY|79300|
+N-0109|7250|Yes|2020 Ford Expedition XLT RWD 4D SUV 3.5 6cyl. Gasoline|BLACK|122966|
+N-0005|4750|Yes|2014 Ford Expedition Limited RWD 4D SUV 5.4 8cyl. Gasoline|BLACK|149093|
+B-0090|700|No|2007 Ford Expedition EL Limited 4WD 4D SUV 5.4 8cyl. Gasoline|BURGUNDY|250637|
+EA-0014|8750|No|2020 Ford Expedition Max Limited MAX RWD 4D SUV 3.5 6cyl. Gasoline|BLACK|171749|
+B-0077|17000|Yes|2025 Ford Explorer ST-Line RWD 4D SUV 2.3 4cyl. Gasoline|BLUE|19778|
+N-0096|5600|No|2017 Ford Explorer XLT FWD 4D SUV 3.5 6cyl. Gasoline|GRAY|138504|
+A-0045|3000|No|2016 Ford Explorer XLT 4WD 4D SUV 3.5 6cyl. Gasoline|BLACK|203353|
+D-0005|700|No|2015 Ford Explorer XLT FWD 4D SUV 3.5 6cyl. Gasoline|BLACK|193236|
+FL-0002|35000|No|2023 Ford F150 Platinum 4WD Supercrew 145 5.0 8cyl. Gasoline|BLACK|63372|1.9
+B-0030|7750|No|2023 Ford F150 XL RWD Supercab 2WD 145 2.7 6cyl. Gasoline|WHITE|119974|
+C-0032|12000|Yes|2022 Ford F150 XL 4WD Supercrew 145 3.5 6cyl. Gasoline|GRAY|144006|
+N-0077|13750|No|2022 Ford F150 XLT RWD Supercrew 2WD 145 2.7 6cyl. Gasoline|GRAY|162516|
+N-0081|25750|Yes|2021 Ford F150 Platinum 4WD Supercrew 145 3.5 6cyl. Gasoline|SILVER|92104|
+N-0053|24000|Yes|2021 Ford F150 XLT RWD Supercrew 2WD 145 5.0 8cyl. Gasoline|BLUE|53467|
+N-0073|8750|No|2020 Ford F150 XLT 4WD Supercrew 145 5.0 8cyl. Gasoline|GRAY|181945|
+B-0041|16250|No|2019 Ford F150 XL RWD Supercrew 2WD 145 2.7 6cyl. Gasoline|GRAY|106056|
+C-0033|9400|No|2019 Ford F150 XL RWD Supercrew 2WD 145 2.7 6cyl. Gasoline|WHITE|134273|
+B-0024|11250|No|2018 Ford F150 XLT RWD Supercrew 2WD 145 5.0 8cyl. Gasoline|GRAY|111630|
+A-0104|11250|No|2018 Ford F150 XLT 4WD Supercrew 145 5.0 8cyl. Gasoline|BLUE|162978|
+B-0003|15500|No|2017 Ford F150 XLT 4WD Supercrew 5.0 8cyl. Gasoline|WHITE|121286|
+EA-0015|6500|No|2016 Ford F150 XLT 4WD Supercrew 5.0 8cyl. Gasoline|GRAY|201030|
+B-0013|9250|No|2016 Ford F150 XLT RWD Supercrew 2.7 6cyl. Gasoline|BLACK|141414|
+N-0013|5100|No|2014 Ford F150 XLT 4WD Supercrew 5.0 8cyl. Gasoline|SILVER|172642|
+A-0009|10000|No|2013 Ford F150 Platinum 4WD Supercrew 3.5 6cyl. Gasoline|SILVER|145836|
+A-0027|4000|No|2013 Ford F150 XLT 4WD Supercrew 3.5 6cyl. Gasoline|WHITE|204583|
+A-0021|3750|Yes|2013 Ford F150 XLT RWD Supercrew 5.0 8cyl. Gasoline|WHITE|289617|
+C-0010|2100|Yes|2013 Ford F150 XLT RWD Supercrew 3.5 6cyl. Gasoline|BLACK|207794|
+B-0029|4100|No|2013 Ford F150 XLT RWD Supercrew 5.0 8cyl. Gasoline|SILVER|239742|
+N-0084|4250|No|2013 Ford F150 XLT RWD Supercab 3.7 6cyl. Gasoline|RED|169254|
+B-0075|4200|Yes|2011 Ford F150 Lariat RWD Supercrew 3.5 6cyl. Gasoline|GRAY|199411|
+N-0076|30000|No|2021 Ford F250SD King Ranch 4WD Crew Cab SWB 6.7 8cyl. Diesel|BLACK|194430|
+N-0024|22500|No|2021 Ford F250SD LARIAT 4WD 6.7 8cyl. Diesel|BLUE|228411|
+C-0007|19000|Yes|2018 Ford F250SD Lariat 4WD Crew Cab SWB 6.7 8cyl. Diesel|GOLD|232898|
+B-0017|20000|No|2018 Ford F250SD Platinum 4WD Crew Cab SWB 6.7 8cyl. Diesel|SILVER|231947|
+C-0022|13200|Yes|2015 Ford F250SD XLT 4WD Crew Cab 6.7 8cyl. Diesel|RED|164663|
+B-0019|13000|No|2014 Ford F250SD Lariat 4WD Crew Cab 6.7 8cyl. Diesel|WHITE|236225|
+B-0018|4000|Yes|2008 Ford F250SD XL 4WD Crew Cab 6.4 8cyl. Diesel|BLACK|448078|
+N-0080|50000|Yes|2024 Ford F350SD Platinum 4WD Crew Cab SWB SRW 6.7 8cyl. Diesel|GRAY|86918|
+A-0032|14250|No|2019 Ford F350SD Lariat 4WD Crew Cab SWB SRW 6.2 8cyl. Gasoline|SILVER|173230|
+C-0012|14800|Yes|2017 Ford F350SD Platinum 4WD Crew Cab 6.7 8cyl. Diesel|SILVER|255762|
+N-0018|13250|Yes|2017 Ford F350SD XLT 4WD Crew Cab DRW 6.7 8cyl. Diesel|SILVER|239725|
+N-0072|24250|No|2016 Ford F450SD LARIAT 4WD 6.7 8cyl. Diesel|SILVER|190336|
+N-0057|2750|No|2018 Ford Focus SE FWD 4D Sedan 1.0 3cyl. Gasoline|GRAY|120956|
+A-0055|3300|No|2018 Ford Focus SEL FWD 4D Hatchback 2.0 4cyl. Gasoline|BLACK|150962|
+A-0121|600|Yes|2014 Ford Focus SE FWD 4D Sedan 2.0 4cyl. Gasoline|BLACK|119121|
+A-0029|700|No|2014 Ford Focus Titanium FWD 4D Hatchback 2.0 4cyl. Gasoline|RED|118324|
+C-0020|4500|No|2018 Ford Fusion SE FWD 4D Sedan 1.5 4cyl. Gasoline|WHITE|133504|
+A-0087|1400|No|2011 Ford Fusion 4dr Sdn Hybrid FWD 4D Sedan 2.5 Hybrid|RED|118948|
+N-0056|2800|No|2010 Ford Fusion Hybrid FWD 4D Sedan 2.5 Hybrid|SILVER|88321|
+B-0014|16000|No|2023 Ford Mustang EcoBoost Fastback RWD 2D Coupe 2.3 4cyl. Gasoline|WHITE|69047|
+B-0055|15000|Yes|2020 Ford Mustang GT Fastback RWD 2D Coupe 5.0 8cyl. Gasoline|WHITE|34355|
+B-0028|3400|No|2012 Ford Mustang V6 RWD 2D Convertible 3.7 6cyl. Gasoline|WHITE|103024|
+A-0015|11250|Yes|2011 Ford Mustang GT RWD 2D Coupe 5.0 8cyl. Gasoline|RED|98601|
+N-0082|14000|Yes|2023 Ford T250 Vans T-250 148" Low Rf 9070 GVWR RWD Cargo Van 148 3.5 6cyl. Gasoline|WHITE|118417|
+FL-0004|900|No|2015 Ford Taurus Limited FWD 4D Sedan 3.5 6cyl. Gasoline|BLACK|161024|1.7
+N-0119|4250|Yes|2005 Ford Thunderbird Deluxe RWD 2D Convertible 3.9 8cyl. Gasoline|RED|89641|
+EA-0007|3750|No|2002 Ford Thunderbird w/Hardtop Premium RWD 2D Convertible 3.9 8cyl. Gasoline|RED|132120|
+A-0073|2500|No|2016 GMC Acadia SLE FWD 4D SUV 3.6 6cyl. Gasoline|GRAY|158083|
+D-0011|500|No|2014 GMC Acadia SLE FWD 4D SUV 3.6 6cyl. Gasoline|BLACK|187623|
+B-0023|16000|No|2020 GMC Sierra 1500 AT4 4WD Crew Cab SWB 3.0 6cyl. Diesel|GRAY|161305|
+N-0090|23500|No|2019 GMC Sierra 1500 AT4 4WD Crew Cab SWB 5.3 8cyl. Gasoline|BROWN|176832|
+A-0053|6100|No|2017 GMC Sierra 1500 Double Cab 143.5" RWD Double Cab 4.3 6cyl. Flex Fuel|GRAY|167074|
+B-0072|8400|No|2013 GMC Sierra 1500 Denali RWD Crew Cab 6.2 8cyl. Flex Fuel|BLACK|215468|
+B-0051|2700|No|2000 GMC Sierra 1500 SL RWD Reg Cab 4.3 6cyl. Gasoline|BLUE|318663|
+B-0059|7500|No|2011 GMC Sierra 3500 3500HD DRW Work Truck 4WD 4 Door Full Rear Door Cab 6.6 8cyl. Diesel|WHITE|166846|
+B-0078|5250|Yes|2019 GMC Terrain SLE FWD 4D SUV 1.5 4cyl. Gasoline|BLACK|43260|
+B-0025|2300|Yes|2013 GMC Terrain Denali FWD 4D SUV 2.4 4cyl. Gasoline|BLACK|101422|
+N-0028|19750|No|2021 GMC Yukon SLT RWD 4D SUV 5.3 8cyl. Gasoline|BLACK|222560|
+B-0007|16250|No|2019 GMC Yukon SLT 4WD 4D SUV 5.3 8cyl. Gasoline|WHITE|119255|
+A-0137|9250|Yes|2018 GMC Yukon Denali RWD 4D SUV 6.2 8cyl. Gasoline|BLACK|197892|
+B-0022|4100|No|2011 GMC Yukon Denali RWD 4D SUV 6.2 8cyl. Flex Fuel|BLACK|176533|
+N-0089|17000|No|2020 GMC Yukon XL Denali RWD 4D SUV 6.2 8cyl. Gasoline|BROWN|100176|
+A-0059|12000|No|2017 GMC Yukon XL Denali RWD 4D SUV 6.2 8cyl. Gasoline|BLACK|123499|
+A-0098|10750|No|2016 GMC Yukon XL SLT RWD 4D SUV 5.3 8cyl. Gasoline|WHITE|126808|
+N-0032|19000|No|2021 Honda Accord Sedan Touring FWD 4D Sedan 2.0L at 2.0 4cyl. Gasoline|RED|57115|
+D-0012|2600|No|2018 Honda Accord Sedan EX-L Navi 1.5T FWD 4D Sdn 1.5L w/Nav 1.5 4cyl. Gasoline|RED|244686|
+B-0067|4500|Yes|2016 Honda Accord Sedan Sport FWD 4D Sedan 2.4 4cyl. Gasoline|GRAY|157162|
+B-0091|3300|No|2015 Honda Accord Sedan Sport FWD 4D Sedan 2.4 4cyl. Gasoline|BLUE|195762|
+A-0113|6000|No|2014 Honda Accord Sedan LX FWD 4D Sedan 2.4 4cyl. Gasoline|GRAY|80780|
+B-0012|3300|No|2010 Honda Accord Sdn LX FWD 4D Sedan 2.4 4cyl. Gasoline|SILVER|166203|
+D-0013|1300|No|2014 Honda Civic Sedan EX FWD 4D Sedan 1.8 4cyl. Gasoline|GRAY|1|
+N-0059|3750|Yes|2014 Honda Civic Sedan LX FWD 4D Sedan 1.8 4cyl. Gasoline|SILVER|1|
+A-0142|2500|No|2012 Honda Civic Sdn EX FWD 4D Sedan 1.8 4cyl. Gasoline|GRAY|217119|
+N-0054|1900|No|2008 Honda Civic Hybrid 4dr Sdn w/Navi FWD 4D Sedan 1.3 Hybrid|GRAY|202853|
+N-0111|7000|No|2017 Honda CR-V EX AWD 4D SUV 1.5 4cyl. Gasoline|GRAY|194548|
+B-0035|7500|No|2017 Honda CR-V Touring FWD 4D SUV 1.5 4cyl. Gasoline|GRAY|196019|
+A-0054|2500|No|2011 Honda CR-V EX-L 4WD 4D SUV 2.4 4cyl. Gasoline|WHITE|219442|
+N-0006|3000|Yes|2010 Honda CR-V EX-L 4WD 4D SUV 2.4 4cyl. Gasoline|WHITE|124353|
+EA-0004|7500|No|2010 Honda CR-V EX-L FWD 4D SUV 2.4 4cyl. Gasoline|WHITE|128442|
+A-0062|3750|No|2018 Honda HR-V LX FWD 4D SUV at 1.8 4cyl. Gasoline|SILVER|197191|
+A-0057|31000|No|2025 Honda Odyssey Touring FWD 4D Wagon 3.5 6cyl. Gasoline|GRAY|29528|3.2
+B-0048|30000|Yes|2025 Honda Pilot Touring FWD 4D SUV 3.5 6cyl. Gasoline|BLACK|36206|
+B-0047|8000|No|2015 Honda Pilot Touring FWD 4D SUV 3.5 6cyl. Gasoline|BLACK|126323|
+A-0065|1100|No|2014 Honda Pilot Touring FWD 4D SUV 3.5 6cyl. Gasoline|WHITE|222661|
+B-0045|3400|No|2013 Honda Pilot EX FWD 4D SUV 3.5 6cyl. Gasoline|WHITE|229579|
+A-0086|1300|No|2009 Honda Pilot EX-L FWD 4D SUV 3.5 6cyl. Gasoline|GRAY|244266|
+A-0048|1500|No|2016 Hyundai Accent SE FWD 4D Hatchback 1.6 4cyl. Gasoline|SILVER|139890|
+A-0044|5750|No|2023 Hyundai Elantra SEL FWD 4D Sedan at 2.0 4cyl. Gasoline|GRAY|219137|
+B-0053|900|No|2013 Hyundai Elantra GLS PZEV FWD 4D Sedan 1.8 4cyl. Gasoline|SILVER|259317|
+N-0088|800|No|2007 Hyundai Entourage Limited FWD 4D Wagon 3.8 6cyl. Gasoline|RED|264210|
+N-0050|14750|No|2020 Hyundai Palisade Limited AWD 4D SUV 3.8 6cyl. Gasoline|RED|81881|
+B-0031|9000|No|2019 Hyundai Santa Fe SE FWD 4D SUV 2.4 4cyl. Gasoline|GRAY|90506|
+A-0042|1800|No|2016 Hyundai Santa Fe SE FWD 4D SUV 3.3 6cyl. Gasoline|GRAY|146997|
+B-0038|1200|No|2009 Hyundai Santa Fe SE FWD 4D SUV 3.3 6cyl. Gasoline|GRAY|99040|
+N-0007|7000|No|2019 Hyundai Sonata SE FWD 4D Sedan 2.4 4cyl. Gasoline|WHITE|92570|
+N-0048|5250|No|2018 Hyundai Tucson Value FWD 4D SUV 1.6 4cyl. Gasoline|BLUE|128400|
+A-0155|1500|No|2015 Hyundai Tucson SE FWD 4D SUV 2.4 4cyl. Gasoline|GRAY|124726|
+B-0074|3000|No|2014 INFINITI Q50 4dr Sdn RWD 4D Sedan 3.7 6cyl. Gasoline|SILVER|223723|
+B-0044|14750|No|2022 INFINITI QX50 Sensory FWD 4D SUV 2.0 4cyl. Gasoline|GRAY|92928|
+N-0002|4750|Yes|2019 INFINITI QX50 Pure FWD 4D SUV 2.0 4cyl. Gasoline|BLUE|133971|
+N-0011|6000|No|2019 Jaguar XE S RWD 4D Sedan 3.0 6cyl. Gasoline|WHITE|115501|
+N-0101|3400|No|2017 Jeep Cherokee Sport FWD 4D SUV 2.4 4cyl. Gasoline|SILVER|122922|
+N-0097|2400|No|2016 Jeep Cherokee Latitude FWD 4D SUV 2.4 4cyl. Gasoline|SILVER|112548|
+A-0131|10000|No|2019 Jeep Grand Cherokee Altitude RWD 4D SUV 3.6 6cyl. Gasoline|WHITE|105945|
+N-0034|3200|No|2014 Jeep Grand Cherokee Limited 4WD 4D SUV 3.6 6cyl. Flex Fuel|RED|239733|
+A-0060|2200|No|2006 Jeep Liberty Limited RWD 4D SUV 3.7 6cyl. Gasoline|BLACK|135653|
+C-0004|17500|No|2023 Jeep Wrangler 4xe Willys 4WD 4D SUV 2.0 Hybrid|WHITE|43297|
+B-0057|14000|Yes|2016 Jeep Wrangler Unlimited Rubicon Hard Rock 4WD 4D SUV 3.6 6cyl. Gasoline|GRAY|53131|
+C-0005|13000|No|2016 Jeep Wrangler Unlimited Sport 4WD 4D SUV 3.6 6cyl. Gasoline|BLACK|48364|
+B-0070|1700|No|2010 Kia Forte EX FWD 4D Sedan 2.0 4cyl. Gasoline|RED|163960|
+FL-0001|1500|No|2019 Kia Optima LX FWD 4D Sedan 2.4 4cyl. Gasoline|BLACK|124583|1.7
+A-0036|2300|No|2015 Kia Optima LX FWD 4D Sedan 2.4 4cyl. Gasoline|BLACK|171617|
+EA-0006|900|No|2015 Kia Optima LX FWD 4D Sedan 2.4 4cyl. Gasoline|WHITE|161935|
+A-0052|1600|No|2013 Kia Optima SX w/Limited Pkg FWD 4D Sedan 2.0 4cyl. Gasoline|WHITE|171586|
+N-0004|3400|No|2014 Kia Sedona LX FWD 4D Wagon 3.5 6cyl. Gasoline|GRAY|131947|
+C-0006|24000|No|2023 Kia Sorento SX AWD 4D SUV 2.5 4cyl. Gasoline|BLACK|13676|
+N-0086|6500|No|2021 Kia Soul LX FWD 4D Wagon at 2.0 4cyl. Gasoline|RED|90473|
+N-0100|3800|No|2020 Kia Soul S FWD 4D Wagon at 2.0 4cyl. Gasoline|SILVER|100574|
+C-0024|2600|Yes|2019 Kia Soul Base FWD 4 Door Sedan 1.6 4cyl. Gasoline|SILVER|75804|
+B-0046|14750|Yes|2022 Kia Telluride S AWD 4D SUV 3.8 6cyl. Gasoline|BLACK|94302|
+A-0006|17250|No|2018 Land Rover Range Rover Sport V8 Supercharged 4WD 4D SUV 5.0 8cyl. Gasoline|WHITE|70420|
+A-0125|7000|Yes|2016 Land Rover Range Rover Sport V8 4WD 4D SUV 5.0 8cyl. Flex Fuel|GRAY|83416|
+N-0094|5000|No|2007 Lexus ES 350 4dr Sdn FWD 4D Sedan 3.5 6cyl. Gasoline|WHITE|154414|
+N-0117|14500|Yes|2015 Lexus GX 460 Luxury 4WD 4D SUV 4.6 8cyl. Gasoline|WHITE|117452|
+N-0067|10000|No|2014 Lexus GX 460 4dr 4WD 4D SUV 4.6 8cyl. Gasoline|SILVER|163151|
+A-0108|7000|Yes|2015 Lexus LS 460 4dr Sdn RWD 4D Sedan 4.6 8cyl. Gasoline|SILVER|138344|
+C-0002|8200|No|2014 Lexus LS 460 4dr Sdn RWD 4D Sedan 4.6 8cyl. Gasoline|BLACK|133691|
+N-0008|13250|Yes|2013 Lexus LX 570 4dr 4WD 4D SUV 5.7 8cyl. Gasoline|GRAY|187120|
+N-0083|1500|No|2009 Lexus RX 350 4dr FWD 4D SUV 3.5 6cyl. Gasoline|BLUE|263663|
+A-0124|30000|Yes|2023 Lincoln Aviator Reserve RWD 4D SUV 3.0 6cyl. Gasoline|RED|53771|
+A-0099|27500|No|2025 Lincoln Corsair Premiere FWD 4D SUV 2.0 4cyl. Gasoline|GRAY|45350|4.5
+A-0082|6000|No|2016 Lincoln MKX Reserve AWD 4D SUV 2.7 6cyl. Gasoline|WHITE|130299|
+A-0127|22500|No|2019 Lincoln Navigator Reserve 4WD 4D SUV 3.5 6cyl. Gasoline|BLACK|65005|
+A-0097|16000|No|2018 Lincoln Navigator Black Label 4WD 4D SUV 3.5 6cyl. Gasoline|WHITE|126124|
+D-0001|500|No|2008 Lincoln Navigator 4dr RWD 4D SUV 5.4 8cyl. Gasoline|WHITE|187481|1.6
+A-0101|2400|No|2010 Lincoln Navigator L 4dr RWD 4D SUV 5.4 8cyl. Gasoline|SILVER|183380|
+C-0003|3200|No|2013 Mazda CX-5 Sport FWD 4D SUV 2.0 4cyl. Gasoline|WHITE|178763|
+C-0028|1100|Yes|2009 Mercedes-Benz C Class 3.0L Sport RWD 4D Sport Sedan 3.0 6cyl. Gasoline|BLACK|103282|
+N-0098|3400|No|2014 Mercedes-Benz E Class E 350 Luxury AWD 4D Luxury Sedan 4M 3.5 6cyl. Gasoline|BLACK|126882|
+A-0078|4000|No|2013 Mercedes-Benz E Class E 350 Luxury RWD 4D Luxury Sedan 3.5 6cyl. Gasoline|SILVER|128337|
+N-0003|7000|No|2012 Mercedes-Benz E Class E 350 Luxury RWD 4D Luxury Sedan 3.5 6cyl. Gasoline|BROWN|102382|
+A-0162|5500|No|2017 Mercedes-Benz E-Class E 300 Luxury Sedan RWD 4D Sedan 2.0 4cyl. Gasoline|WHITE|158038|
+A-0005|17250|No|2022 Mercedes-Benz GLC 300 SUV RWD 4D SUV 2.0 4cyl. Gasoline|WHITE|60673|
+A-0102|14000|No|2020 Mercedes-Benz GLC 300 4MATIC AWD 4D SUV 4Matic 2.0 4cyl. Gasoline|GRAY|79080|4.2
+B-0087|20500|No|2020 Mercedes-Benz GLE 350 4MATIC AWD 4D SAV 4Matic 2.0 4cyl. Gasoline|BLACK|71387|
+A-0096|19750|No|2020 Mercedes-Benz GLE 350 4MATIC AWD 4D SAV 4Matic 2.0 4cyl. Gasoline|BLACK|67888|
+A-0126|13000|Yes|2018 Mercedes-Benz GLS 450 4MATIC AWD 4D SUV 4Matic 3.0 6cyl. Gasoline|SILVER|87942|
+C-0011|7200|Yes|2022 Mitsubishi Outlander SE FWD 4D SUV 2.5 4cyl. Gasoline|BLACK|127673|
+A-0025|5000|No|2018 Nissan Altima 2.5 SV FWD 4D Sedan 2.5 4cyl. Gasoline|BLUE|100954|
+A-0144|2250|No|2017 Nissan Altima 2.5 SL FWD 4D Sedan 2.5 4cyl. Gasoline|BROWN|149958|
+A-0123|600|No|2013 Nissan Altima 2.5 S FWD 4D Sedan 2.5 4cyl. Gasoline|BROWN|268646|
+A-0011|9250|No|2021 Nissan Armada SL RWD 4D SUV 5.6 8cyl. Gasoline|BLUE|146131|
+A-0159|2200|Yes|2012 Nissan Armada SV RWD 4D SUV 5.6 8cyl. Flex Fuel|BLACK|203021|
+EA-0008|9000|No|2016 Nissan Frontier SV 4WD Crew Cab 4X4 V6 4.0 6cyl. Gasoline|BLACK|123619|
+A-0040|1300|No|2013 Nissan JUKE SV FWD 4D Hatchback 1.6 4cyl. Gasoline|BLUE|112599|
+A-0035|6750|Yes|2021 Nissan Kicks SV FWD 4D SUV 1.6 4cyl. Gasoline|BLACK|82823|
+A-0014|6750|Yes|2017 Nissan Maxima SR FWD 4D Sedan 3.5 6cyl. Gasoline|WHITE|136347|
+N-0044|700|No|2014 Nissan Maxima 3.5 SV w/Sport Pkg FWD 4D Sedan 3.5 6cyl. Gasoline|GRAY|179429|
+B-0011|8250|No|2017 Nissan Murano Platinum FWD 4D SUV 3.5 6cyl. Gasoline|GRAY|58935|
+A-0071|4500|No|2016 Nissan Murano SL FWD 4D SUV 3.5 6cyl. Gasoline|BROWN|90176|
+A-0114|4500|No|2015 Nissan Murano SL FWD 4D SUV 3.5 6cyl. Gasoline|GRAY|116300|
+B-0079|4600|No|2015 Nissan Murano SL FWD 4D SUV 3.5 6cyl. Gasoline|BROWN|122172|
+A-0160|1300|Yes|2014 Nissan Murano SL AWD 4D SUV 3.5 6cyl. Gasoline|BLACK|143594|
+A-0037|4250|Yes|2020 Nissan Pathfinder S FWD 4D SUV 3.5 6cyl. Gasoline|GRAY|134194|
+A-0064|4750|No|2018 Nissan Pathfinder SL 4WD 4D SUV 3.5 6cyl. Gasoline|GRAY|116779|
+B-0086|3400|No|2017 Nissan Pathfinder S FWD 4D SUV 3.5 6cyl. Gasoline|GRAY|138210|
+N-0029|2000|Yes|2019 Nissan Rogue S AWD 4D SUV 2.5 4cyl. Gasoline|SILVER|114092|
+A-0111|2250|No|2019 Nissan Rogue SV FWD 4D SUV 2.5 4cyl. Gasoline|GREEN|162821|
+A-0034|7000|Yes|2016 Nissan Rogue SV FWD 4D SUV 2.5 4cyl. Gasoline|GRAY|58619|
+EA-0016|2100|No|2015 Nissan Rogue S FWD 4D SUV 2.5 4cyl. Gasoline|BLACK|175567|
+B-0010|600|No|2013 Nissan Rogue S AWD 4D SUV 2.5 4cyl. Gasoline|GRAY|203027|
+EA-0017|1000|No|2009 Nissan Rogue SL AWD 4D SUV 2.5 4cyl. Gasoline|BLACK|208634|
+A-0128|11000|Yes|2022 Nissan Rogue Sport SL AWD 4D SUV 2.0 4cyl. Gasoline|RED|46745|
+A-0007|4500|No|2019 Nissan Sentra S FWD 4D Sedan at 1.8 4cyl. Gasoline|GRAY|74630|
+A-0152|2800|No|2019 Nissan Sentra SR FWD 4D Sedan 1.8 4cyl. Gasoline|GRAY|136514|
+N-0066|900|No|2012 Nissan Sentra 2.0 S FWD 4D Sedan 2.0 4cyl. Gasoline|WHITE|247214|
+A-0158|2000|No|2012 Nissan Sentra 2.0 S FWD 4D Sedan 2.0 4cyl. Gasoline|SILVER|124165|
+B-0062|400|Yes|2012 Nissan Sentra 2.0 SR FWD 4D Sedan 2.0 4cyl. Gasoline|BLACK|268163|
+B-0052|900|No|2011 Nissan Sentra 2.0 S FWD 4D Sedan 2.0 4cyl. Gasoline|GRAY|179540|
+A-0022|10250|No|2020 Nissan Titan SV RWD Crew Cab 2WD SWB 5.6 8cyl. Gasoline|WHITE|81104|
+A-0116|12500|No|2017 Nissan Titan XD PRO-4X 4WD Crew Cab Diesel 5.0 8cyl. Diesel|YELLOW|113213|
+A-0151|3250|No|2020 Nissan Versa S FWD 4D Sedan at 1.6 4cyl. Gasoline|BLUE|136589|
+A-0047|4750|No|2013 Nissan Versa SV FWD 4D Sedan 1.6 4cyl. Gasoline|WHITE|36864|
+N-0095|1000|No|2015 Nissan Versa Note S Plus FWD 4D Hatchback 1.6 4cyl. Gasoline|SILVER|148285|
+A-0153|2750|No|2013 Nissan Xterra S RWD 4D SUV 4.0 6cyl. Gasoline|BLACK|172586|
+A-0134|24500|No|2020 Ram 1500 Limited 4WD Crew Cab SWB 5.7 8cyl. Gasoline|RED|96623|
+N-0068|10750|No|2019 Ram 1500 Big Horn/Lone Star 4WD Crew Cab SWB 5.7 8cyl. Gasoline|GRAY|255001|
+N-0116|11500|No|2019 Ram 1500 Limited 4WD Crew Cab SWB 5.7 8cyl. Gasoline|WHITE|200733|
+C-0029|7000|Yes|2018 Ram 1500 Express 4WD Quad Cab 3.6 6cyl. Flex Fuel|BLACK|113744|
+A-0117|4250|No|2015 Ram 1500 Laramie Longhorn RWD Crew Cab 5.7 8cyl. Gasoline|RED|191992|
+B-0043|3500|No|2015 Ram 1500 Lone Star RWD Crew Cab 3.0 6cyl. Diesel|GRAY|239191|
+B-0020|1300|No|2014 Ram 1500 Lone Star RWD Crew Cab 5.7 8cyl. Gasoline|WHITE|230027|
+A-0079|4250|No|2011 Ram 1500 Big Horn 4WD Crew Cab 5.7 8cyl. Gasoline|RED|207832|
+C-0013|16000|Yes|2021 Ram 2500 Big Horn 4WD Crew Cab SWB 6.7 6cyl. Diesel|WHITE|114853|
+A-0105|32000|No|2020 Ram 2500 Laramie 4WD Crew Cab SWB 6.7 6cyl. Diesel|WHITE|133730|
+N-0075|41500|No|2020 Ram 2500 Laramie 4WD Mega Cab 6.7 6cyl. Diesel|BLACK|72048|
+N-0019|28000|No|2020 Ram 2500 Longhorn 4WD Crew Cab SWB 6.7 6cyl. Diesel|BLACK|141301|
+B-0021|17000|Yes|2018 Ram 2500 Tradesman 4WD Crew Cab SWB 6.7 6cyl. Diesel|WHITE|111807|
+B-0063|4500|Yes|2015 Ram 2500 Tradesman 4WD Crew Cab 6.4 8cyl. Gasoline|BLUE|169806|
+D-0002|4400|Yes|2015 Ram 3500 Laramie RWD Crew Cab 6.7 6cyl. Diesel|BLACK|477131|
+A-0072|8250|No|2021 Subaru Crosstrek Premium AWD 4D Wagon at 2.0 4cyl. Gasoline|GRAY|100619|
+B-0015|8100|No|2018 Subaru Crosstrek Limited AWD 4D Wagon at 2.0 4cyl. Gasoline|ORANGE|96445|
+B-0064|10000|Yes|2016 Subaru Crosstrek Premium AWD 4D Wagon 2.0 4cyl. Gasoline|WHITE|55373|
+B-0068|3600|Yes|2015 Subaru Forester 2.5i Limited AWD 4D SUV 2.5 4cyl. Gasoline|SILVER|156776|
+A-0076|800|No|2012 Subaru Impreza Wagon 2.0i Sport Limited AWD 4D Wagon 2.0 4cyl. Gasoline|BLUE|204412|
+A-0083|2700|No|2012 Subaru Outback 2.5i Prem AWD 4D Wagon 2.5 4cyl. Gasoline|BLUE|124449|
+D-0004|17000|No|2018 Tesla Model S 75D AWD 4 Door Sedan Electric|BLACK|1|
+A-0017|4000|Yes|2005 Toyota 4Runner Limited V6 RWD 4D SUV V6 4.0 6cyl. Gasoline|BLACK|192827|
+D-0007|800|No|2001 Toyota 4Runner Limited V6 RWD 4D SUV V6 3.4 6cyl. Gasoline|SILVER|272102|
+B-0092|20000|Yes|2025 Toyota Camry LE FWD 4D Sedan 2.5 Hybrid|WHITE|36994|
+B-0058|21250|Yes|2025 Toyota Camry XLE FWD 4D Sedan 2.5 Hybrid|BLACK|32911|
+B-0100|16500|Yes|2024 Toyota Camry XSE V6 FWD 4D Sedan V6 3.5 6cyl. Gasoline|WHITE|110448|
+A-0061|19000|No|2021 Toyota Camry XSE V6 FWD 4D Sedan V6 3.5 6cyl. Gasoline|WHITE|85103|3.6
+EA-0010|7000|No|2018 Toyota Camry XSE FWD 4D Sedan 2.5 4cyl. Gasoline|SILVER|145637|
+A-0016|3750|Yes|2015 Toyota Camry SE FWD 4D Sedan 2.5 4cyl. Gasoline|BLUE|154106|
+C-0021|4200|No|2014 Toyota Camry LE FWD 4D Sedan 2.5 4cyl. Gasoline|GRAY|149104|
+B-0040|1600|Yes|2009 Toyota Camry Hybrid 4dr Sdn (Natl) FWD 4D Sedan 2.4 Hybrid|GRAY|137687|
+B-0093|19000|Yes|2025 Toyota Corolla Hatchback SE FWD 5D Hatchback 2.0 4cyl. Gasoline|BLACK|47038|
+B-0049|14250|Yes|2024 Toyota Corolla LE FWD 4D Sedan 2.0 4cyl. Gasoline|GRAY|3|
+A-0156|9000|No|2019 Toyota Corolla LE FWD 4D Sedan at 1.8 4cyl. Gasoline|GRAY|107837|
+D-0009|2200|Yes|2019 Toyota Corolla LE FWD 4D Sedan at 1.8 4cyl. Gasoline|WHITE|41347|
+C-0040|1600|No|2013 Toyota Corolla LE FWD 4D Sedan 1.8 4cyl. Gasoline|RED|208059|
+C-0042|2900|No|2012 Toyota Corolla LE FWD 4D Sedan 1.8 4cyl. Gasoline|BLACK|155407|
+A-0146|4000|Yes|2017 Toyota Corolla iM CVT (GS) FWD 4D Hatchback 1.8 4cyl. Gasoline|GREEN|51007|
+A-0154|23250|No|2021 Toyota Highlander XSE FWD 4D SUV 3.5 6cyl. Gasoline|GRAY|65581|
+B-0060|11750|Yes|2017 Toyota Highlander XLE FWD 4D SUV 3.5 6cyl. Gasoline|GRAY|86460|
+B-0054|7600|No|2016 Toyota Highlander Hybrid Limited Platinum V6 AWD 4D SUV 3.5 Hybrid|GREEN|158867|
+N-0041|2800|No|2009 Toyota Highlander 4dr L4 Base (Natl) FWD 4D SUV 4cyl 2.7 4cyl. Gasoline|RED|173408|
+B-0061|4500|Yes|2001 Toyota Land Cruiser 4dr (Natl) 4WD 4D SUV 4.7 8cyl. Gasoline|BURGUNDY|222498|
+B-0101|18300|Yes|2024 Toyota RAV4 XLE FWD 4D SUV 2.5 4cyl. Gasoline|SILVER|112446|
+A-0138|10000|Yes|2022 Toyota RAV4 LE FWD 4D SUV 2.5 4cyl. Gasoline|BLACK|224886|
+B-0066|17500|No|2019 Toyota RAV4 LE AWD 4D SUV 2.5 4cyl. Gasoline|GRAY|68312|
+B-0085|5300|Yes|2017 Toyota RAV4 XLE FWD 4D SUV 2.5 4cyl. Gasoline|WHITE|208913|
+C-0031|7400|Yes|2015 Toyota RAV4 Limited FWD 4D SUV 2.5 4cyl. Gasoline|BLUE|110146|
+C-0038|44500|Yes|2023 Toyota Sequoia Platinum 4WD 4D SUV 3.4 Hybrid|WHITE|58354|
+B-0065|1200|Yes|2005 Toyota Sequoia SR5 V8 RWD 4D SUV 4.7 8cyl. Gasoline|BLACK|238801|
+B-0083|4800|No|2015 Toyota Sienna Limited 7 Passenger FWD 5D Wagon 7 Pass 3.5 6cyl. Gasoline|BLACK|198357|
+C-0023|3600|Yes|2014 Toyota Sienna LE V6 8 Passenger FWD 5D Wagon 3.5 6cyl. Gasoline|WHITE|214965|
+A-0115|7000|No|2012 Toyota Sienna XLE V6 8 Passenger FWD 5D Wagon 3.5 6cyl. Gasoline|GRAY|78865|
+A-0094|400|Yes|2007 Toyota Sienna LE FWD 5D Wagon 3.5 6cyl. Gasoline|BLUE|122439|
+C-0056|700|Yes|2002 Toyota Sienna LE FWD 5D Wagon 3.0 6cyl. Gasoline|BEIGE|220444|
+C-0060|30600|No|2024 Toyota Tacoma TRD Off Road 4WD Dbl Cab at 2.4 4cyl. Gasoline|BLACK|43086|
+B-0088|32250|No|2023 Toyota Tundra Hybrid Platinum 4WD Crew Max LWB 3.4 Hybrid|SILVER|95681|
+A-0089|17750|No|2019 Toyota Tundra SR5 4.6L V8 RWD DblCab 2WD 4.6L V8 4.6 8cyl. Gasoline|GRAY|93526|
+A-0008|8500|No|2014 Toyota Tundra Platinum 5.7L V8 RWD Crew Max 5.7 8cyl. Gasoline|WHITE|226659|
+B-0080|8400|No|2013 Toyota Tundra Grade 4.6L V8 RWD Crew Max 4.6 8cyl. Gasoline|BEIGE|157650|
+B-0082|5200|No|2008 Toyota Tundra Base 4.7L V8 RWD Double Cab 4.7 8cyl. Gasoline|GRAY|176142|
+A-0110|5700|No|2020 Volkswagen Jetta S FWD 4D Sedan at 1.4 4cyl. Gasoline|WHITE|178136|
+C-0016|2100|No|2014 Volkswagen Jetta Sedan SEL FWD 4D Sedan 1.8 4cyl. Gasoline|BLACK|159075|
+A-0080|1700|No|2011 Volkswagen Jetta Sedan SE PZEV FWD 4D Sedan 2.5 5cyl. Gasoline|SILVER|131570|
+A-0067|1000|No|2010 Volkswagen Jetta Sedan Limited FWD 4D Sedan 2.5 5cyl. Gasoline|GRAY|180264|
+N-0092|3200|No|2008 Volkswagen New Beetle Convertible SE FWD 2D Convertible 2.5 5cyl. Gasoline|RED|44288|
+A-0046|3500|No|2012 Volkswagen Passat SE FWD 4D Sedan 2.5 5cyl. Gasoline|BLACK|108218|
+N-0108|5100|No|2019 Volkswagen Tiguan S AWD 4D SUV 4Motion 2.0 4cyl. Gasoline|WHITE|135943|
+N-0051|7750|No|2018 Volkswagen Tiguan SEL AWD 4D SUV 4Motion 2.0 4cyl. Gasoline|WHITE|96452|
