@@ -1,0 +1,375 @@
+B-0025||
+B-0020||Superior Subaru of Houston
+B-0001||Mac Haik Chevrolet
+B-0002||Mac Haik Chevrolet
+B-0024|(A)Structural Damage|
+B-0021||Superior Subaru of Houston
+B-0004||Mac Haik Chevrolet
+B-0003||Mac Haik Chevrolet
+B-0031|No Title; Bill Of Sale Only|
+B-0032|No Title; Bill Of Sale Only|
+B-0034|No Title; Bill Of Sale Only|
+B-0033|No Title; Bill Of Sale Only|
+B-0036|No Title; Bill Of Sale Only|
+B-0035|No Title; Bill Of Sale Only|
+B-0037||
+B-0038||
+B-0043||
+B-0044|(A)Total Loss|
+B-0049|Green Light 7 Day Gty; Title Present|Meridian Remarketing
+B-0041|(A)Bonded Title; (A)Total Loss; (A)True Miles Unkn|
+B-0039||
+B-0040||
+B-0050|Yellow Light 7 Day Ltd Gty; Title Present|Meridian Remarketing
+B-0042|(A)Structural Damage|
+B-0054|Structural Damage; Title Present|
+B-0055|Title Present|
+B-0064||AutoNation Financial
+B-0061|Green Light 7 Day Gty; Title Present|AutoNation Financial
+B-0060|Title Present; Yellow Light 7day Ltd Gty|AutoNation Financial
+B-0062|Structural Damage; Title Present|AutoNation Financial
+B-0059|Title Present|AutoNation Financial
+B-0063|Title Present|AutoNation Financial
+B-0069|Title Present|AutoNation Financial
+B-0070|Structural Damage; Green Light 7 Day Gty; Title Present|AutoNation Financial
+B-0067|Title Present|AutoNation Financial
+B-0066|Structure Damage; Title Present|AutoNation Financial
+B-0071|Title Present; Green Light 7 Day Gty|AutoNation Financial
+B-0065|Green Light 7 Day Gty; Title Present|AutoNation Financial
+B-0068|Structural Damage; Title Present|AutoNation Financial
+B-0072|Structural Damage; Yellow Light 7 Day Ltd Gty; Title Present; (A)Theft|AutoNation Financial
+B-0079||AutoNation
+B-0077||AutoNation
+B-0078||
+B-0076||AutoNation
+B-0075|Structural Damage; Title Present; Green Light 7 Day Gty|AutoNation Financial
+B-0073|Structural Damage; Title Present|AutoNation Financial
+B-0074|(A)Structural Damage; Yellow Light 7 Day Ltd Gty|AutoNation Financial
+B-0080||
+B-0087|(A)Rebuilt; (A)Salvage|AutoNation
+B-0084||AutoNation
+B-0083||
+B-0082||
+B-0085||AutoNation
+B-0081||AutoNation
+B-0088|(A)Structural Damage|AutoNation
+B-0086||AutoNation
+B-0090||AutoNation
+B-0091||AutoNation
+B-0095||AutoNation
+B-0096||AutoNation
+B-0089||AutoNation
+B-0093|Green Light 7day Gty; (A)True Miles Unkn|AutoNation
+B-0092||AutoNation
+B-0094||AutoNation
+B-0100||AutoNation
+B-0103|Yellow Light 7day Ltd Gty|AutoNation
+B-0104||AutoNation
+B-0097|Green Light 7day Gty|AutoNation
+B-0099||AutoNation
+B-0101||
+B-0102||AutoNation
+B-0098||AutoNation
+B-0109||AutoNation
+B-0111||AutoNation
+B-0105||AutoNation
+B-0110||
+B-0107|Yellow Light 7 Day Ltd Gty|AutoNation
+B-0112||AutoNation
+B-0106||AutoNation
+B-0108||AutoNation
+B-0120|Structural Damage|
+B-0115||AutoNation
+B-0119||AutoNation
+B-0114||AutoNation
+B-0117||AutoNation
+B-0116||AutoNation
+B-0113||AutoNation
+B-0118||AutoNation
+B-0126||AutoNation
+B-0125|(A)Total Loss|AutoNation
+B-0121||AutoNation
+B-0122|(A)Rebuilt; (A)Salvage; (A)Total Loss|AutoNation
+B-0128||
+B-0127||
+B-0123||AutoNation
+B-0124||AutoNation
+B-0129|(A)Rebuilt; (A)Salvage; (A)Total Loss|AutoNation
+B-0130||AutoNation
+B-0134||AutoNation
+B-0133||
+B-0132||
+B-0136||AutoNation
+B-0135||AutoNation
+B-0131|Canadian Import|AutoNation
+B-0141||AutoNation
+B-0139|(A)Rebuilt; (A)Salvage; (A)Total Loss|AutoNation
+B-0142||AutoNation
+B-0137||AutoNation
+B-0144|(A)Rebuilt; (A)Salvage; (A)Total Loss|AutoNation
+B-0138||AutoNation
+B-0143||AutoNation
+B-0140||AutoNation
+B-0150||AutoNation
+B-0148||AutoNation
+B-0146||AutoNation
+B-0151||AutoNation
+B-0145||AutoNation
+B-0147||
+B-0149||AutoNation
+B-0152|(A)Rebuilt; (A)Salvage; (A)Theft Recovery; (A)Total Loss|AutoNation
+B-0157||AutoNation
+B-0158||AutoNation
+B-0155||AutoNation
+B-0153||AutoNation
+B-0159||AutoNation
+B-0154||
+B-0156||AutoNation
+B-0160||AutoNation
+B-0167|Odometer Inoperable|AutoNation
+B-0163||AutoNation
+B-0161||
+B-0164||AutoNation
+B-0162||AutoNation
+B-0165|Odometer Inoperable|AutoNation
+B-0166||AutoNation
+B-0168||AutoNation
+B-0174|(A)Theft|AutoNation
+B-0170||AutoNation
+B-0169||AutoNation
+B-0172||AutoNation
+B-0176||AutoNation
+B-0173||AutoNation
+B-0175||AutoNation
+B-0171||AutoNation
+B-0179||AutoNation
+B-0177||AutoNation
+B-0178|(A)Structural Damage|AutoNation
+B-0181||AutoNation
+B-0182||AutoNation
+B-0183||AutoNation
+B-0180|(A)True Miles Unkn|AutoNation
+B-0184||AutoNation
+B-0190||
+B-0185||AutoNation
+B-0187||AutoNation
+B-0188||AutoNation
+B-0192||AutoNation
+B-0191||AutoNation
+B-0186||AutoNation
+B-0189||
+B-0195||AutoNation
+B-0200||AutoNation
+B-0196||AutoNation
+B-0199||AutoNation
+B-0193||AutoNation
+B-0197||AutoNation
+B-0198|(A)Total Loss|AutoNation
+B-0194||
+B-0207||
+B-0208||
+B-0203|(A)Rebuilt; (A)Salvage|
+B-0202||AutoNation
+B-0201||AutoNation
+B-0205||
+B-0204||
+B-0206||
+B-0210||AutoNation
+B-0209||
+B-0213||AutoNation
+B-0211||AutoNation
+B-0212||AutoNation
+B-0214|Canadian Import|AutoNation
+C-0002||
+C-0001||
+C-0003|(A)Structural Damage|
+C-0010||Don McGill Toyota
+C-0008||Don McGill Toyota
+C-0007||Don McGill Toyota
+C-0011||Don McGill Toyota
+C-0004|(A)Theft; Green Light; Structural Damage|
+C-0009||Don McGill Toyota
+C-0006|Green Light 7day Gty|Don McGill Toyota
+C-0012||Don McGill Toyota
+C-0051|(A)Theft Recovery; (A)Total Loss|
+C-0048||
+C-0014||Don McGill Toyota
+C-0049||
+C-0015|(A)Structural Damage|Don McGill Toyota
+C-0013|Yellow Light 7day Ltd Gty|Don McGill Toyota
+C-0050||
+C-0052|(A)Rebuilt; (A)Salvage; (A)Total Loss|
+C-0055||
+C-0057||
+C-0053||
+C-0058||
+C-0056||
+C-0054||
+C-0059||
+C-0065||
+C-0064||
+C-0062||
+C-0066||
+C-0061|(A)Structural Damage|
+C-0063|(A)Structural Damage|
+C-0067||
+C-0060||
+C-0075|Yellow Light|
+C-0074|(A)True Miles Unkn|
+C-0070||
+C-0073|(A)Taxi Use|
+C-0069||
+C-0071|No Title (A)True Miles Unkn; Bill Of Sale Only (A)Rebuilt; Parts Only (A)Salvage; Structural Damage (A)Total Loss|
+C-0068|(A)Total Loss|
+C-0072||
+C-0078||AutoNation
+C-0083||AutoNation
+C-0080||
+C-0079||
+C-0077||AutoNation
+C-0082||
+C-0076||AutoNation
+C-0081||AutoNation
+C-0087||AutoNation
+C-0090||AutoNation
+C-0091||AutoNation
+C-0085||
+C-0086||AutoNation
+C-0092||AutoNation
+C-0084||AutoNation
+C-0089||AutoNation
+C-0094||AutoNation
+C-0096||AutoNation
+C-0093||AutoNation
+C-0098|(A)Total Loss|AutoNation
+C-0099|(A)Rebuilt; (A)Salvage; (A)Bonded Title; (A)Total Loss|AutoNation
+C-0097||AutoNation
+C-0100||AutoNation
+C-0095||AutoNation
+C-0107||AutoNation
+C-0104|(A)Junk; (A)Salvage; (A)Total Loss|AutoNation
+C-0102||AutoNation
+C-0101||AutoNation
+C-0103||AutoNation
+C-0106||AutoNation
+C-0105||
+C-0108||AutoNation
+C-0112||AutoNation
+C-0110||AutoNation
+C-0114||AutoNation
+C-0111||AutoNation
+C-0116||AutoNation
+C-0113|(A)Rebuilt; (A)Salvage; (A)Total Loss|AutoNation
+C-0109||AutoNation
+C-0115||AutoNation
+C-0117||AutoNation
+C-0121||AutoNation
+C-0120||AutoNation
+C-0119||AutoNation
+C-0118||AutoNation
+C-0123||AutoNation
+C-0122||AutoNation
+C-0124||AutoNation
+C-0131||AutoNation
+C-0126||AutoNation
+C-0132||AutoNation
+C-0125||AutoNation
+C-0128|(A)Total Loss|AutoNation
+C-0129||AutoNation
+C-0127||AutoNation
+C-0130||AutoNation
+C-0140|(A)Severe Dmg Rptd|AutoNation
+C-0138||AutoNation
+C-0139||AutoNation
+C-0134||AutoNation
+C-0133||AutoNation
+C-0136||AutoNation
+C-0137||AutoNation
+C-0135|Canadian Import|AutoNation
+C-0144||AutoNation
+C-0146||AutoNation
+C-0147||AutoNation
+C-0145|(A)Theft Recovery|AutoNation
+C-0142|(A)Structural Damage|AutoNation
+C-0148||AutoNation
+C-0143||AutoNation
+C-0141||AutoNation
+C-0156||AutoNation
+C-0154||AutoNation
+C-0149||AutoNation
+C-0150|True Miles Unknown|AutoNation
+C-0153||
+C-0155||AutoNation
+C-0152||AutoNation
+C-0151||AutoNation
+C-0158||AutoNation
+C-0161||AutoNation
+C-0159||AutoNation
+C-0160||AutoNation
+C-0157||AutoNation
+C-0163||AutoNation
+C-0164|(A)Rebuilt; (A)Salvage; (A)Total Loss|AutoNation
+C-0162||AutoNation
+C-0170||AutoNation
+C-0172||AutoNation
+C-0166||AutoNation
+C-0167||AutoNation
+C-0169||AutoNation
+C-0168||AutoNation
+C-0165||AutoNation
+C-0171||AutoNation
+C-0176||AutoNation
+C-0175||AutoNation
+C-0174||AutoNation
+C-0180||AutoNation
+C-0179||AutoNation
+C-0177||AutoNation
+C-0173||AutoNation
+C-0178||AutoNation
+C-0186||AutoNation
+C-0181||AutoNation
+C-0184||AutoNation
+C-0188||AutoNation
+C-0187||AutoNation
+C-0185||AutoNation
+C-0182||AutoNation
+C-0183||AutoNation
+C-0194||AutoNation
+C-0192||AutoNation
+C-0193||
+C-0191|(A)Rebuilt; (A)Salvage|AutoNation
+C-0190|(A)True Miles Unknown (A)Scrapped; (A)Rebuilt; (A)Salvage; (A)Unrebuildable|AutoNation
+C-0189||AutoNation
+C-0195||AutoNation
+C-0196||AutoNation
+C-0199||
+C-0203||AutoNation
+C-0197||
+C-0204||
+C-0198||AutoNation
+C-0202||AutoNation
+C-0201||AutoNation
+C-0200||
+C-0211||AutoNation
+C-0208||AutoNation
+C-0207||AutoNation
+C-0209||AutoNation
+C-0206||AutoNation
+C-0210|(A)Bonded Title|AutoNation
+C-0205||AutoNation
+C-0212|(A)Total Loss|
+T-0002|Non-Runner|AutoNation
+T-0001|Non-Runner|
+T-0003|Non-Runner|AutoNation
+C-0213||
+T-0005|Non-Runner|AutoNation
+T-0004|Non-Runner|
+C-0216||AutoNation
+C-0214|(A)Rebuilt (A)Severe Dmg Rptd; (A)Salvage; (A)Total Loss; (A)Flood Damage|
+T-0012||
+T-0007|Non-Runner|AutoNation
+T-0011|Non-Runner|
+T-0010||
+T-0009|Non-Runner|
+T-0006|Non-Runner|AutoNation
+T-0008|Non-Runner|AutoNation
