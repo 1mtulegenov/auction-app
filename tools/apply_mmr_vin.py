@@ -15,7 +15,9 @@ n = 0
 for x in D['lots']:
     if x.get('vin') in M:
         x['mw'], x['mr'], g = M[x['vin']]; n += 1
-        if g: x['mg'] = 1  # Manheim учёл грейд
+        if g:
+            x['mg'] = 1  # Manheim учёл грейд
+            if x.get('w') == x['mw'] and 'с поправкой на пробег;' in (x.get('src') or ''): x['src'] = x['src'].replace('с поправкой на пробег;', 'с поправкой на пробег и грейд;', 1)
         else: x.pop('mg', None)
 json.dump(D, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
 print('mw/mr:', n, 'из', len(D['lots']))
