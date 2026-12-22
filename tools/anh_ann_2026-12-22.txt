@@ -1,0 +1,331 @@
+A-0002||Keating Nissan
+A-0008||Keating Chevrolet
+A-0003||Keating Nissan
+A-0004||Keating Nissan
+A-0007||Keating Chevrolet
+A-0006||Keating Chevrolet
+A-0001||Keating Honda
+A-0005||Keating Nissan
+A-0011||Keating Chevrolet
+A-0014|Rebuilt Slvg Title; As Is No Arb|Keating Chevrolet
+A-0013||Keating Chevrolet
+A-0010||Keating Chevrolet
+A-0012||Keating Chevrolet
+A-0009||Keating Chevrolet
+A-0018||Tom Peacock Nissan
+A-0020||Friendly Ford
+A-0024||Friendly Chrysler Dodge Jeep Ram
+A-0021||Friendly Ford
+A-0023||Friendly Chrysler Dodge Jeep Ram
+A-0027||Friendly Chrysler Dodge Jeep Ram
+A-0022||Friendly Chrysler Dodge Jeep Ram
+A-0025||Friendly Chrysler Dodge Jeep Ram
+A-0026|Rebuilt Slvg Title; As Is No Arb|Group 1 Automotive
+A-0028||Robbins Nissan
+A-0029|History Of Theft; As Is No Arb|Robbins Nissan
+A-0031||Doggett Ford
+A-0034||Classic Chevrolet
+A-0033||Classic Chevrolet
+A-0032||Doggett Ford
+A-0030||Robbins Nissan
+A-0036||Classic Chevrolet
+A-0035||Classic Chevrolet
+A-0040||Joe Myers Ford
+A-0044|Altered For Lift|Cook Chrysler Jeep Dodge Ram
+A-0043|Gooseneck|Cook Chrysler Jeep Dodge Ram
+A-0038||Group 1 Automotive
+A-0037||Classic Chevrolet
+A-0048|Mileage Discrepency|Texan Hyundai
+A-0047||Texan Hyundai
+A-0049||Texan Hyundai
+A-0057||Team Gillman
+A-0051||Team Gillman
+A-0052||Team Gillman
+A-0054||Team Gillman
+A-0056|Top Inop|Team Gillman
+A-0050||Team Gillman
+A-0055||Team Gillman
+A-0053||Team Gillman
+A-0062||Team Gillman
+A-0063||Team Gillman
+A-0058||Team Gillman
+A-0060||Team Gillman
+A-0065|Structural Damage|Team Gillman
+A-0061||Team Gillman
+A-0064||Team Gillman
+A-0059||Team Gillman
+A-0082||Keating Chevrolet
+A-0066||Team Gillman
+A-0070||Team Gillman
+A-0083||Keating Chevrolet
+A-0069||Team Gillman
+A-0067||Team Gillman
+A-0084||Group 1 Automotive
+A-0068||Team Gillman
+A-0085||Group 1 Automotive
+A-0090||
+A-0088||Don McGill Toyota
+A-0095||Group 1 Automotive
+A-0087|Rebuilt Slvg Title; As Is No Arb|Don McGill Toyota
+A-0089||Don McGill Toyota
+A-0086||Don McGill Toyota
+A-0092||West Point Lincol
+A-0096||Group 1 Automotive
+A-0101||Group 1 Automotive
+A-0099|Mileage Discrepency|Group 1 Automotive
+A-0098||Group 1 Automotive
+A-0097||Group 1 Automotive
+A-0102||Group 1 Automotive
+A-0103||Group 1 Automotive
+A-0100||Group 1 Automotive
+A-0107||West Point Lincol
+A-0104||Group 1 Automotive
+A-0106||West Point Lincol
+A-0105||West Point Lincol
+A-0108||West Point Lincol
+A-0109||West Point Lincol
+A-0110||West Point Lincol
+A-0111||West Point Lincol
+A-0112||West Point Lincol
+A-0113||West Point Lincol
+A-0115||West Point Lincol
+A-0120||Group 1 Automotive
+A-0119||Group 1 Automotive
+A-0118||Group 1 Automotive
+A-0117||West Point Lincol
+A-0114||West Point Lincol
+B-0004||Westside Chevrolet
+B-0006||Westside Chevrolet
+A-0121||Group 1 Automotive
+B-0001||Westside Chevrolet
+B-0005||Westside Chevrolet
+B-0003||Westside Chevrolet
+A-0122||Group 1 Automotive
+B-0002|Structural Damage|Westside Chevrolet
+B-0008||Gullo Mazda
+B-0009||Gullo Mazda
+B-0010||Gullo Mazda
+B-0007||Gullo Mazda
+B-0012||Gullo Mazda
+B-0011||Gullo Mazda
+B-0014||Gullo Mazda
+B-0013||Gullo Mazda
+B-0020||Gullo Ford
+B-0018||Gullo Ford
+B-0017|Canadian Import|Gullo Ford
+B-0021||Gullo Ford
+B-0022||Gullo Ford
+B-0023||Gullo Ford
+B-0015||Gullo Mazda
+B-0019||Gullo Ford
+B-0024||Gullo Ford
+B-0025||Gullo Ford
+B-0028||Gullo Ford
+B-0026||Gullo Ford
+B-0032|Rebuilt Slvg Title; As Is No Arb|Fred Haas Toyota World
+B-0027||Gullo Ford
+B-0031||Fred Haas Toyota World
+B-0033||Fred Haas Toyota World
+B-0039||Fred Haas Toyota World
+B-0040|Reported As Insurance Loss|Fred Haas Toyota World
+B-0035||Fred Haas Toyota World
+B-0036||Fred Haas Toyota World
+B-0037|Mileage Discrepency|Fred Haas Toyota World
+B-0034|Mileage Discrepency|Fred Haas Toyota World
+B-0041||Fred Haas Toyota World
+B-0038||Fred Haas Toyota World
+B-0048||Fred Haas Toyota World
+B-0043|Altered For Lift|Fred Haas Toyota World
+B-0044||Fred Haas Toyota World
+B-0049||Fred Haas Toyota World
+B-0046||Fred Haas Toyota World
+B-0047|Rebuilt Slvg Title; As Is No Arb|Fred Haas Toyota World
+B-0042||Fred Haas Toyota World
+B-0045||Fred Haas Toyota World
+B-0054||Fred Haas Toyota World
+B-0056||Fred Haas Toyota World
+B-0057||Fred Haas Toyota World
+B-0052||Fred Haas Toyota World
+B-0051||Fred Haas Toyota World
+B-0050||Fred Haas Toyota World
+B-0053|Mileage Discrepency|Fred Haas Toyota World
+B-0055||Fred Haas Toyota World
+B-0058||Fred Haas Toyota World
+B-0064||Fred Haas Toyota World
+B-0065||Fred Haas Toyota World
+B-0062||Fred Haas Toyota World
+B-0059||Fred Haas Toyota World
+B-0063||Fred Haas Toyota World
+B-0061||Fred Haas Toyota World
+B-0060||Fred Haas Toyota World
+B-0068||Fred Haas Toyota World
+B-0067||Fred Haas Toyota World
+B-0071||Fred Haas Toyota World
+B-0070||Fred Haas Toyota World
+B-0072||Fred Haas Toyota World
+B-0073|Mileage Discrepency|Fred Haas Toyota World
+B-0066|Mileage Discrepency|Fred Haas Toyota World
+B-0069||Fred Haas Toyota World
+B-0080||Fred Haas Toyota World
+B-0077||Fred Haas Toyota World
+B-0074||Fred Haas Toyota World
+B-0081||Fred Haas Toyota World
+B-0079||Fred Haas Toyota World
+B-0078||Fred Haas Toyota World
+B-0076||Fred Haas Toyota World
+B-0075||Fred Haas Toyota World
+B-0086||Wiesner Buick GMC
+B-0085||Wiesner Buick GMC
+B-0088||Wiesner Buick GMC
+B-0089||Wiesner Buick GMC
+B-0090||Wiesner Buick GMC
+C-0002|Rebuilt Slvg Title; Bonded Title; As Is No Arb|DeMontrond Auto Group
+B-0087||Wiesner Buick GMC
+C-0001||DeMontrond Auto Group
+C-0009||Planet Ford
+C-0007||Planet Ford
+C-0008||Planet Ford
+C-0005||Planet Ford
+C-0003||DeMontrond Auto Group
+C-0006||Planet Ford
+C-0004|Gooseneck|DeMontrond Auto Group
+C-0010||Planet Ford
+C-0021||Planet Ford
+C-0011||Planet Ford
+C-0034||ThisCar
+C-0035||ThisCar
+C-0032||ThisCar
+C-0019||Planet Ford
+C-0033||ThisCar
+C-0020|Bonded Title|Planet Ford
+C-0039||ThisCar
+C-0036||ThisCar
+C-0037||ThisCar
+C-0042||ThisCar
+C-0038||ThisCar
+C-0040||ThisCar
+C-0052||America's Auto Auction
+CC-0001|Mileage Discrepency|
+CC-0002||
+D-0006||Lithia Motors
+D-0001|Total Loss; As Is No Arb|
+D-0004|True Miles Unknown|Cowboy KIA
+D-0007|Total Loss; As Is No Arb; Mileage Discrepency|North Houston Mitsubishi
+D-0005||Keating Chevrolet
+D-0003||North Houston Mitsubishi
+D-0002||Team Gillman
+D-0010|True Miles Unknown|Lithia Motors
+D-0009||Lithia Motors
+D-0008|Rebuilt Slvg Title; As Is No Arb; Mileage Discrepency|Lithia Motors
+D-0016||North Houston Mitsubishi
+D-0013|Not Actual Miles|Wiesner Buick GMC
+D-0011||Keating Honda
+D-0012||Friendly Chrysler Dodge Jeep Ram
+D-0014||Aggieland Chevrolet
+D-0018|True Miles Unknown|Lithia Motors
+EA-0004||Keating Honda
+D-0017||Group 1 Automotive
+EA-0001||Keating Honda
+EA-0005||Keating Honda
+EA-0002|Mileage Discrepency|Keating Honda
+D-0019||Fred Haas Toyota World
+EA-0003||Keating Honda
+EA-0006||Keating Nissan
+EA-0009||Keating Nissan
+EA-0008||Keating Nissan
+EA-0012||College Station Ford
+EA-0011||College Station Ford
+EA-0007||Keating Nissan
+EA-0013|Gooseneck|College Station Ford
+EA-0010||College Station Hyundai
+EA-0014||College Station Ford
+EA-0015||Keating Chevrolet
+EA-0017||Keating Chevrolet
+EA-0020||Keating Chevrolet
+EA-0019||Keating Chevrolet
+EA-0016||Keating Chevrolet
+EA-0021||Keating Chevrolet
+EA-0018||Keating Chevrolet
+N-0001||Cowboy KIA
+N-0002||Cowboy KIA
+EA-0023||Keating Chevrolet
+N-0003||Cowboy KIA
+FL-0001|Structural Damage; Altered For Lift|
+FL-0002||
+EA-0024||Keating Chevrolet
+EA-0022||Keating Chevrolet
+N-0009||Cowboy KIA
+N-0010||Cowboy KIA
+N-0008||Cowboy KIA
+N-0005||Cowboy KIA
+N-0012||
+N-0006||Cowboy KIA
+N-0004||Cowboy KIA
+N-0007||Cowboy KIA
+N-0014||Aggieland Chevrolet
+N-0013||College Station Nissan
+N-0016||Aggieland Chevrolet
+N-0020||Aggieland Chevrolet
+N-0015||Aggieland Chevrolet
+N-0017||Aggieland Chevrolet
+N-0019||Aggieland Chevrolet
+N-0018|Utility Bed|Aggieland Chevrolet
+N-0029||Huntsville Toyota
+N-0026|Structural Damage|Kramer Autoplex
+N-0021||Kramer Autoplex
+N-0023|Gooseneck|Kramer Autoplex
+N-0028||Huntsville Toyota
+N-0025||Kramer Autoplex
+N-0022||Kramer Autoplex
+N-0027|Front Cross Memebr Damaged|Kramer Autoplex
+N-0033||Huntsville Toyota
+N-0034||Huntsville Toyota
+N-0035||Huntsville Toyota
+N-0036||Huntsville Toyota
+N-0032||Huntsville Toyota
+N-0037|Structural Damage|Huntsville Toyota
+N-0031|Mileage Discrepency|Huntsville Toyota
+N-0030||Huntsville Toyota
+N-0044||
+N-0038||Huntsville Toyota
+N-0045||North Houston Mitsubishi
+N-0039||Huntsville Toyota
+N-0047|Structural Damage|North Houston Mitsubishi
+N-0046||North Houston Mitsubishi
+N-0040||Huntsville Toyota
+N-0041||Huntsville Toyota
+N-0054||North Houston Mitsubishi
+N-0048||North Houston Mitsubishi
+N-0053|Bonded Title; As Is No Arb|North Houston Mitsubishi
+N-0057||
+N-0050||North Houston Mitsubishi
+N-0049||North Houston Mitsubishi
+N-0052||North Houston Mitsubishi
+N-0051||North Houston Mitsubishi
+N-0059||
+N-0061||
+N-0064||Loving Honda
+N-0060||
+N-0063||Loving Honda
+N-0062||Loving Honda
+N-0058||
+N-0066||Gabriel Jordan Ford
+N-0081||
+N-0070|Reported As Total Loss|Cavender Auto Family
+N-0069||Appel Ford
+N-0082||
+N-0068|Gooseneck|Appel Ford
+N-0067||Gabriel Jordan Ford
+N-0080|Structural Damage|San Augustine Motor Company
+N-0071|Altered For Lift; Gooseneck|Cavender Auto Family
+N-0083||
+N-0087||
+N-0086||
+N-0088||
+N-0085||
+N-0084||
+N-0090||
+N-0089|(A)Structural Damage|
+PS-0001|True Miles Unknown|
+N-0091||San Augustine Motor Company
+PS-0002||
