@@ -1,0 +1,319 @@
+D-0006||
+D-0003||
+D-0007|Not Actual Miles; O.D Does Not Light Up|
+D-0008||
+D-0002||
+D-0005||
+D-0001||
+D-0004||
+D-0013||
+D-0011||
+D-0015||
+D-0012|Hood Latch Broken|
+D-0010||
+D-0009||
+D-0017|Rebuilt Title; (A)Insurance Title; Total Loss|
+D-0016||
+D-0027||
+D-0037||
+D-0025||
+D-0036||
+D-0026||
+D-0019|Structural Damage|
+D-0020||
+D-0018||
+D-0081||
+D-0047||
+D-0041||
+D-0051||
+D-0076||
+D-0053|Structural Damage|
+D-0038||
+D-0052|Canadian Vehicle|
+D-0088||
+D-0084|Hail|
+D-0094||
+D-0087||
+D-0083|Not Actual Miles|
+D-0086||
+D-0082||
+D-0093||
+D-0100|Ins Total Loss; Hail Damage|
+D-0099||
+D-0107||
+D-0097|Structural/Lifted|
+D-0105||
+D-0096||
+D-0098||
+D-0106||
+D-0118||
+D-0117||
+D-0112||
+D-0123|Rebuilt Title; (A)Insurance Title; Ins Total Loss|
+D-0111||
+D-0121||
+D-0119|(A)Bonded; Not Actual Miles|
+D-0116||
+D-0127||
+D-0144||
+D-0141||
+D-0126||
+D-0142||
+D-0143||
+D-0124|Alt Susp|
+D-0125||
+D-0157||
+D-0151||
+D-0152||
+D-0171|Hail Damage|
+D-0156||
+D-0166||
+D-0172||
+D-0145||
+D-0192||
+D-0176||
+D-0180||
+D-0179|Frame Alteration; Roof|
+D-0178||
+D-0177||
+D-0191||
+D-0181|Alt Susp|
+D-0198||
+D-0196||
+D-0199||
+D-0200||
+D-0194||
+D-0195||
+D-0197||
+D-0193||
+D-0201||
+E-0007||
+D-0204|(A)Salvage History|
+D-0202|(A)Structural Damage|
+D-0203||
+E-0006||
+E-0001|(A)Insurance Title|
+E-0008||
+E-0009||
+E-0016||
+E-0012||
+E-0015|(A)Structural Damage|
+E-0010||
+E-0013||
+E-0024||
+E-0011||
+E-0027||
+E-0029||
+E-0031||
+E-0028||
+E-0032||
+E-0026||
+E-0025||
+E-0030|(A)Insurance Title|
+E-0036||
+E-0039||
+E-0037||
+E-0038||
+E-0033|(A)Not Actual Miles|
+E-0035||
+E-0034||
+E-0040||
+E-0042||
+E-0044||
+E-0048||
+E-0041||
+E-0043||
+E-0049||
+E-0045|(A)Not Actual Miles|
+E-0047||
+E-0050|Gray Market Car; No Guarantee Mile/Year; Canadian Vehicle|
+E-0056||
+E-0055||
+E-0059|No Arb|
+E-0057|Susp Alt|
+E-0054||
+E-0058|Total Loss|
+E-0051|Rebuilt Title; Ins Total Loss|
+E-0100||
+E-0060||
+E-0061||
+E-0081||
+E-0062||
+E-0093||
+E-0092||
+E-0099||
+E-0107||
+E-0110||
+E-0102|Bust Head Light|
+E-0103||
+E-0106||
+E-0101||
+E-0109||
+E-0108||
+E-0114||
+E-0117||
+E-0116||
+E-0111||
+E-0119||
+E-0115||
+E-0113||
+E-0118||
+E-0123||
+E-0129||
+E-0126||
+E-0122||
+E-0127||
+E-0124||
+E-0128||
+E-0125||
+E-0136||
+E-0141|Not Actual Miles; No Arb|
+E-0131||
+E-0142||
+E-0137||
+E-0133||
+E-0132||
+E-0130||
+E-0157||
+E-0148||
+E-0149||
+E-0156||
+E-0159||
+E-0158||
+E-0160||
+E-0155||
+E-0166||
+E-0169||
+E-0164||
+E-0168||
+E-0162||
+E-0165||
+E-0167||
+E-0163||
+E-0176||
+E-0171||
+E-0172|(A)Not Actual Miles|
+E-0183||
+E-0177||
+E-0170||
+E-0173||
+E-0175||
+E-0196|Theft; Not Actual Miles|
+E-0198|Rebuilt Title|
+E-0187||
+E-0197|Hail Damage|
+E-0186||
+E-0185||
+E-0199||
+E-0200||
+F-0008||
+F-0007|Green Light|
+F-0002||
+F-0006|Green Light|
+F-0003||
+F-0004||
+E-0201||
+F-0001|Green Light|
+F-0014||
+F-0013||
+F-0009|Green Light|
+F-0015||
+F-0012||
+F-0010|Susp Alt/Green Light|
+F-0016||
+F-0011||
+F-0029||
+F-0017||
+F-0023|No Arb|
+F-0020||
+F-0021||
+F-0022||
+F-0018|(A)Bonded|
+F-0019||
+F-0033||
+F-0034||
+F-0030||
+F-0036||
+F-0037||
+F-0032||
+F-0031||
+F-0038|Not Actual Miles|
+F-0041||
+F-0039||
+F-0046||
+F-0042||
+F-0045||
+F-0044||
+F-0043||
+F-0040||
+F-0063|Theft|
+F-0064|Prev Police Vehicle|
+F-0059||
+F-0062||
+F-0061||
+F-0058|Rebuilt Titlte; (A)Insurance Title|
+F-0057||
+F-0060||
+F-0071||
+F-0075||
+F-0074||
+F-0069||
+F-0065||
+F-0072|New Motor From Kia|
+F-0068|Rebuilt Title; (A)Insurance Title; Ins Total Loss|
+F-0070||
+F-0078||
+F-0076||
+F-0087||
+F-0088|Green Light|
+F-0085||
+F-0089|Green Light|
+F-0077||
+F-0086|Theft|
+F-0105||
+F-0090|Green Light|
+F-0102||
+F-0099|Rust|
+F-0100||
+F-0106||
+F-0107||
+F-0092||
+F-0112|(A)Bonded; Not Actual Miles|
+F-0110||
+F-0111||
+F-0109||
+F-0108||
+F-0113||
+F-0115||
+F-0116||
+F-0120||
+F-0118||
+F-0119|Not Actual Miles|
+F-0124||
+F-0123||
+F-0121||
+F-0122||
+F-0117||
+F-0128||
+F-0126||
+F-0125||
+F-0135||
+F-0137||
+F-0127||
+F-0134||
+F-0136||
+F-0140||
+F-0193||
+F-0139||
+F-0142||
+F-0194||
+F-0141||
+F-0192|(A)Not Actual Miles|
+F-0138||
+F-0199||
+J-0110|Rough|
+F-0198|(A)Rebuilt|
+J-0016||
+F-0196||
+F-0197||
+F-0195||
