@@ -247,7 +247,7 @@ for line in open('tools/%s_raw_%s.txt' % (PFX, date)):
         if items: txt += '. Главное: ' + '; '.join(items)
         if lot.get('floor'): txt += '. Floor price $' + format(lot['floor'], ',')
         if lot.get('book'): txt += ', book value $' + format(lot['book'], ',')
-        if sold_l: txt += '. EDGE: ' + sold_l + (' $' + format(int(sold_p), ',') if sold_p else '')
+        if sold_l: txt += '. EDGE: ' + sold_l + (' $' + format(int(float(sold_p)), ',') if sold_p else '')
         lot['cr'] = txt + '.'
         if drv == 'No': lot['cls'] = 'noinop'; flag = 'не на ходу по отчёту'
         elif re.search(r'Engine: Noise', bad): flag = 'шум двигателя по отчёту'
