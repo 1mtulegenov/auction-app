@@ -885,3 +885,4 @@ ANA|B-0163|2016|Volkswagen|Jetta|Sedan 1.8T Sport FWD 4D Sedan|BLACK|119658|
 ANA|C-0209|2014|Volkswagen|Jetta|Sedan S FWD 4D Sedan|SILVER|98345|
 ANA|C-0190|2015|Volkswagen|Passat|2.0L TDI SE w/Sunroof FWD 4D Sedan TDI|GRAY|121181|
 ANA|B-0200|2019|Volvo|XC90|Inscription AWD 4D SUV|GRAY|61969|
+AAH|V-0200|2004|Mercedes-Benz|SL Class|SL500 RWD 2D Roadster|SILVER|17866|
