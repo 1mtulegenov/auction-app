@@ -1,0 +1,228 @@
+11-0012|As-Is|Mainland Investment
+11-0013|As-Is|Mainland Investment
+11-0015|As-Is|Mainland Investment
+11-0008|As-Is; Structural|Mainland Investment
+11-0010|As-Is|Mainland Investment
+11-0014|As-Is|Mainland Investment
+11-0009|As-Is|Mainland Investment
+11-0011|As-Is|Mainland Investment
+11-0016|As-Is|Mainland Investment
+11-0022|As-Is|Mainland Investment
+11-0023|As-Is|Mainland Investment
+11-0021|As-Is; Diesel|Mainland Investment
+11-0018|As-Is; Structural|Mainland Investment
+11-0019|As-Is; Exempt|Mainland Investment
+11-0020|As-Is|Mainland Investment
+11-0017|As-Is|Mainland Investment
+11-0037|No Key, Airbags Deployed; Prev Titled/Registered To An Insurance Company-No Arb|
+11-0030|As-Is|Emmons Autoplex
+11-0029|As-Is|Emmons Autoplex
+11-0036|Prev Titled/Registered To An Insurance Company -No Arb; Hail|
+11-0033|Drivetrain Guarantee|
+11-0035|Prev Titled/Registered To An Insurance Company-No Arb|
+11-0032|Drivetrain Guarantee; Structural|
+11-0034|Drivetrain Guarantee; Structural Per Autocheck|
+11-0042|As-Is; Prev Titled/Registered To An Insurance Company -No Arb|
+11-0051|As-Is; Structural|Mi Tierra Auto Sales
+11-0040|Structural|
+11-0050|As-Is|Mi Tierra Auto Sales
+11-0049|As Is|
+11-0039|As-Is; Structural; Prev Titled/Registered To An Insurance Company-No Arb|
+11-0038|As-Is Not Drivable; Prev Titled/Registered To An Insurance Company-No Arb|
+11-0043|As-Is; Exempt; Rebuilt Salvage -No Arb; Tmu|
+11-0059|As-Is; Prev Reported As A Total Loss-No Arb|
+11-0067|As Is; Prev Reported As Insurance Loss No Arb; Exempt|
+11-0058|As-Is; Prev Titled/Registered To An Insurance Company No Arb|
+11-0065|As-Is; Exempt|
+11-0064|As-Is|
+11-0060|As-Is; Vehicle Reported As Theft Recovery|
+11-0061||Holman Remarketing
+11-0057|As-Is|
+22-0002||Holman Remarketing
+11-0069|As-Is|
+22-0004|Naaa Platinum Certified|Holman
+22-0005|Naaa Gold Certified|Holman
+22-0001||Holman Remarketing
+22-0003|Naaa Platinum Certified; Prev Theft Reported On History Report|Holman
+11-0072|As-Is; Structural|
+11-0068|Green Light Drivetrain Guarantee|
+22-0009|Structural|Holman Remarketing
+22-0006||Holman Remarketing
+22-0012|Green Light|Holman Remarketing
+22-0007|Structural Per Autocheck; Airbag Deployed|Holman Remarketing
+22-0010|As Is|Holman Remarketing
+22-0008|Naaa Gold Certified|Holman
+22-0013|Green Light|Holman Remarketing
+22-0011|Naaa Silver Certified|Holman Remarketing
+22-0015|Green Light Drivetrain Guarantee Emission Problem|Holman Remarketing
+22-0019|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0014||Holman Remarketing
+22-0018|Green Light; Abs Lt; Structural Alteration Per Autocheck|Holman Remarketing
+22-0020|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0016|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0021|Green Light; Caution Engine|Holman Remarketing
+22-0017|Green Light; Caution Engine; Prev Reported Stolen On History Report|Holman Remarketing
+22-0022|Green Light; Hail; Prev Reported Stolen On History Report|Holman Remarketing
+22-0026||Holman Remarketing
+22-0030|Green Light; Prev Theft Reported On History Report|Holman Remarketing
+22-0029|Green Light; Structural.Caution Engine|Holman Remarketing
+22-0024|Green Light; Mold|Holman Remarketing
+22-0031|Green Light; Structural|Holman Remarketing
+22-0025|Green Light; Caution Transmission|Holman Remarketing
+22-0023|Green Light|Holman Remarketing
+22-0045|Green Light|Holman Remarketing
+22-0032|Green Light|Holman Remarketing
+22-0038|Green Light Drive|Holman Remarketing
+22-0039|Americas Certified|Holman Remarketing
+22-0033|Green Light - Caution Engine; Structural|Holman Remarketing
+22-0040|Green Light; Structural.Caution Engine; Prev Reported Stolen On History Report|Holman Remarketing
+22-0041|Green Light|Holman Remarketing
+22-0044|Green Light|Holman Remarketing
+22-0053|As-Is|Holman Remarketing
+22-0048|Green Light|Holman Remarketing
+22-0049|Green Light; W/O Opened For No Start|Holman Remarketing
+22-0050|Green Light; Caution Transmission|Holman Remarketing
+22-0052|As-Is; Structural|Holman Remarketing
+22-0046|As-Is|Holman Remarketing
+22-0051|As Is; Structural; Airbag Deployed|Holman Remarketing
+22-0047|Green Light; Caution Engine|Holman Remarketing
+22-0061|As-Is|Holman Remarketing
+22-0056|Green Light|Holman Remarketing
+22-0058|Green Light; Caution Adas|Holman Remarketing
+22-0057|Green Light (Caution Engine|Holman Remarketing
+22-0054|Green Light|Holman Remarketing
+22-0055|Green Light; Hail|Holman Remarketing
+22-0059|Green Light; Caution Differential|Holman Remarketing
+22-0060|As-Is; Structural Per Autocheck; Prev Theft Reported On History Report|Holman Remarketing
+22-0069|Structural|Holman Remarketing
+22-0062|As-Is; Structural|Holman Remarketing
+22-0067|As Is|Holman Remarketing
+22-0065|Green Light; Structural|Holman Remarketing
+22-0068||Holman Remarketing
+22-0064|Green Light Drive|Holman Remarketing
+22-0063|Green Light; Structural|Holman Remarketing
+22-0066|Naaa Silver Certified|Holman Remarketing
+22-0076|As Is|Holman Remarketing
+22-0072|Green Light Drivetrain Guarantee|Holman Remarketing
+22-0073||Holman Remarketing
+22-0074|As-Is; Structural|Holman Remarketing
+22-0070|Green Light|Holman Remarketing
+22-0077|As-Is|Holman Remarketing
+22-0071|Green Light|Holman Remarketing
+22-0075|Green Light|Holman Remarketing
+22-0078|As Is|Holman Remarketing
+22-0079|As Is|Holman Remarketing
+22-0089||Holman Remarketing
+22-0080|As-Is|Holman Remarketing
+22-0085|As-Is|Holman Remarketing
+22-0086|As Is|Holman Remarketing
+22-0083|As Is|Holman Remarketing
+22-0084|As-Is|Holman Remarketing
+22-0096|As Is|Holman Remarketing
+22-0097|As-Is|Holman Remarketing
+22-0095|As-Is|Holman Remarketing
+22-0094|As Is|Holman Remarketing
+22-0090|As Is|Holman Remarketing
+22-0092|As-Is|Holman Remarketing
+22-0091|As-Is; Structural; Prev Reported Stolen On History Report|Holman Remarketing
+22-0093|As-Is; Structural|Holman Remarketing
+22-0106|Green Light|Holman Remarketing
+22-0101|As-Is|Holman Remarketing
+22-0104|As-Is|Holman Remarketing
+22-0102|As-Is; Prev Reported Stolen On History Report|Holman Remarketing
+22-0100|Structural|Holman Remarketing
+22-0103|As-Is|Holman Remarketing
+22-0108|As Is|Holman Remarketing
+22-0098|Green Light; Caution Engine|Holman Remarketing
+22-0118|As-Is|Holman Remarketing
+22-0115|As-Is|Holman Remarketing
+22-0119|As-Is|Holman Remarketing
+22-0111|As-Is|Holman Remarketing
+22-0109|As-Is|Holman Remarketing
+22-0117|As-Is|Holman Remarketing
+22-0110|As Is|Holman Remarketing
+22-0116|As-Is|Holman Remarketing
+22-0130|Structural|Holman Remarketing
+22-0126|As Is|Holman Remarketing
+22-0124|As-Is|Holman Remarketing
+22-0125|As Is|Holman Remarketing
+22-0120|As-Is|Holman Remarketing
+22-0129||Holman Remarketing
+22-0128|As-Is|Holman Remarketing
+22-0127|As-Is; Structural; Exempt; Rebuilt Salvage-No Arb|Holman Remarketing
+22-0133|As-Is|Holman Remarketing
+22-0131||Holman Remarketing
+22-0135|As Is; Catalytic Converter In Trunk|Holman Remarketing
+3-0001|Green Light; Caution Adas|Texas Bay Credit Union
+22-0132||Holman Remarketing
+22-0134|Structural; Rebuilt Salvage -No Arb|Holman Remarketing
+3-0002|Pending Mech Check; Possible Cert|Texas Bay Credit Union
+3-0003|Green Light - Caution Trans|Texas Bay Credit Union
+3-0005|As-Is|Texas Bay Credit Union
+3-0004|As-Is|Texas Bay Credit Union
+3-0010|Green Light - Caution Differential|Flexco Fleet Lease Exchange Company
+3-0006|As-Is|Texas Bay Credit Union
+3-0009|Green Light|Flexco Fleet Lease Exchange Company
+3-0011|Green Light Drive; Caution Trans|Element Fleet Management
+3-0007|As-Is|Texas Bay Credit Union
+3-0008|As Is|Flexco Fleet Lease Exchange Company
+3-0037|As-Is|
+3-0034|As-Is|
+3-0012||
+3-0035|Green Light - Engine Noise|
+3-0036|As-Is|
+3-0038|As-Is|
+3-0039|As-Is|
+3-0020|As-Is|
+3-0041|As-Is; Hail|
+3-0040|As-Is|
+3-0044|Green Light|U-Haul Fleet Sales
+3-0042||
+3-0043|Green Light|U-Haul Fleet Sales
+3-0074|Structural|
+3-0075|Naaa Silver Certified|Security First
+3-0047|As-Is|Advanced Remarketing Services
+3-0080|Green Light - Caution Engine|Security First
+3-0083||Security First
+3-0082||Security First
+3-0081|Green Light|Security First
+3-0076|Naaa Silver Certified|Security First
+3-0077|Pending W/S Repair; Possible Cert|Security First
+3-0079|Green Light - Caution Adas|Security First
+3-0078|Green Light - Caution Differential|Security First
+7-0015|As Is|Mainland Investment
+3-0085||Security First
+7-0016|As-Is; Structural; Nam; Rebuilt Salvage -No Arb|
+3-0084||Security First
+7-0014|As-Is|Mainland Investment
+7-0017|As-Is; Prev Titled/Registered To An Insurance Company-No Arb|
+7-0001|As-Is; No Key|
+7-0019|As-Is|
+7-0022||
+7-0023|As-Is.Inop|
+7-0027|As-Is, No Key; Odo No Show. Tmu; Sold On Bos; Exempt|
+7-0025|As-Is, Drivable (Missing 3 Studs Fr); Structural; Nam; Salvage No Arb|
+7-0021|As Is Exempt; Interior Water Damage|Advanced Remarketing Services
+7-0024|As-Is|
+7-0020|As-Is; No Brakes; Starts Smoke Coming From Engine|South Bay Remarketing Services
+7-0026|As-Is,No Start Drive-Shaft Disconnected; Major Rust On Undercarriage; Exempt|
+7-0035|As-Is|
+7-0033|As-Is, Inop; Not Drivable; Ex Police, Structural; Airbags Deployed|
+7-0032|As-Is, No Key, Mold, Front Window Broken; Odo No Show. Structural. Airbags Deployed|
+7-0034|As Is; Structural; Rebuilt Salvage; Nam|
+7-0029|No Battery No Start; As-Is; Exempt|
+7-0028|As-Is, No Start; Nam Per Autocheck; Exempt|
+7-0036|Inop--Remote Sale Aaa New Orleans, No Title Ever Bos, Only Dealer, Only Parts; Exempt|
+7-0031|As-Is; Structural; Exempt|
+7-0039|As-Is; Exempt; Diesel|
+7-0045|As-Is, Transmission Wont Engage; Tmu; Exempt|
+7-0048|As Is|
+7-0038|As-Is|
+7-0049|As-Is; Structural|
+7-0046|As-Is No Start|
+7-0047|As-Is|
+7-0040|As-Is; No Start; Exempt|
+77-0003|Green Light Drivetrain Guarantee; Namper Autocheck|Holman Remarketing
+77-0004|As-Is,|Holman Remarketing
+77-0001|As-Is.Inop. Engine Starts; Structural|Holman Remarketing
+77-0002|As-Is (Inop)|Holman Remarketing
